@@ -1,0 +1,769 @@
+[
+  {
+    "mode": "pooled",
+    "floor": 0.05,
+    "absent_weights": "table6",
+    "n_seeds": 10,
+    "budget": 10100,
+    "exact_front_size": 442,
+    "no_gate": [
+      0.47251874000196015,
+      0.0
+    ],
+    "table6_gate": [
+      0.3279608134855514,
+      2.72
+    ],
+    "all_elements": [
+      0.05000000000000003,
+      4.968
+    ],
+    "knee": {
+      "f": [
+        0.24188247711729557,
+        1.924
+      ],
+      "checklist": {
+        "89": [
+          "PARAM",
+          "SCOPE"
+        ],
+        "79": [
+          "PARAM",
+          "SCOPE"
+        ],
+        "639": [
+          "PARAM",
+          "SCOPE"
+        ],
+        "502": [
+          "PARAM",
+          "SCOPE"
+        ],
+        "327": [
+          "MECH",
+          "PARAM",
+          "SCOPE",
+          "CWEREF"
+        ]
+      }
+    },
+    "best_at_table6_burden": {
+      "f": [
+        0.18251104768466922,
+        2.72
+      ],
+      "checklist": {
+        "89": [
+          "STATUS",
+          "PARAM",
+          "SCOPE",
+          "CWEREF"
+        ],
+        "79": [
+          "MECH",
+          "TRIG",
+          "STATUS",
+          "PARAM",
+          "SCOPE",
+          "CWEREF"
+        ],
+        "639": [
+          "PARAM",
+          "SCOPE"
+        ],
+        "502": [
+          "PARAM",
+          "SCOPE"
+        ],
+        "327": [
+          "MECH",
+          "PARAM",
+          "SCOPE",
+          "CWEREF"
+        ]
+      }
+    },
+    "ga_hv_ratio": [
+      0.9910162681044209,
+      0.001492386942796163
+    ],
+    "rs_hv_ratio": [
+      0.8355493859836433,
+      0.008967561903870507
+    ],
+    "ga_igd": [
+      0.005060062057724497,
+      0.0003321290828094146
+    ],
+    "rs_igd": [
+      0.061343996528091436,
+      0.00454882089993054
+    ],
+    "ga_exact_points_found": [
+      0.11493212669683257,
+      0.009285516724960113
+    ],
+    "ga_runs_full_front": 0,
+    "wilcoxon_hv_p": 0.001953125
+  },
+  {
+    "mode": "pooled",
+    "floor": 0.1,
+    "absent_weights": "table6",
+    "n_seeds": 10,
+    "budget": 10100,
+    "exact_front_size": 450,
+    "no_gate": [
+      0.4768563765856526,
+      0.0
+    ],
+    "table6_gate": [
+      0.33349623191459793,
+      2.72
+    ],
+    "all_elements": [
+      0.09999999999999996,
+      4.968
+    ],
+    "knee": {
+      "f": [
+        0.2683395038680664,
+        2.072
+      ],
+      "checklist": {
+        "89": [
+          "PARAM",
+          "SCOPE"
+        ],
+        "79": [
+          "STATUS",
+          "PARAM",
+          "SCOPE"
+        ],
+        "639": [
+          "PARAM",
+          "SCOPE"
+        ],
+        "502": [
+          "PARAM",
+          "SCOPE"
+        ],
+        "327": [
+          "MECH",
+          "PARAM",
+          "SCOPE",
+          "CWEREF"
+        ]
+      }
+    },
+    "best_at_table6_burden": {
+      "f": [
+        0.22180545234508584,
+        2.72
+      ],
+      "checklist": {
+        "89": [
+          "STATUS",
+          "PARAM",
+          "SCOPE",
+          "CWEREF"
+        ],
+        "79": [
+          "MECH",
+          "TRIG",
+          "STATUS",
+          "PARAM",
+          "SCOPE",
+          "CWEREF"
+        ],
+        "639": [
+          "PARAM",
+          "SCOPE"
+        ],
+        "502": [
+          "PARAM",
+          "SCOPE"
+        ],
+        "327": [
+          "MECH",
+          "PARAM",
+          "SCOPE",
+          "CWEREF"
+        ]
+      }
+    },
+    "ga_hv_ratio": [
+      0.9886556739031495,
+      0.00402954158752417
+    ],
+    "rs_hv_ratio": [
+      0.8367782152024541,
+      0.008678967028495028
+    ],
+    "ga_igd": [
+      0.005451286494194414,
+      0.0008946833780015727
+    ],
+    "rs_igd": [
+      0.05960849746388051,
+      0.004688097820243179
+    ],
+    "ga_exact_points_found": [
+      0.12222222222222223,
+      0.01477773136537778
+    ],
+    "ga_runs_full_front": 0,
+    "wilcoxon_hv_p": 0.001953125
+  },
+  {
+    "mode": "pooled",
+    "floor": 0.2,
+    "absent_weights": "table6",
+    "n_seeds": 10,
+    "budget": 10100,
+    "exact_front_size": 455,
+    "no_gate": [
+      0.485980200223403,
+      0.0
+    ],
+    "table6_gate": [
+      0.34514076577513303,
+      2.72
+    ],
+    "all_elements": [
+      0.19999999999999993,
+      4.968
+    ],
+    "knee": {
+      "f": [
+        0.31576409087372476,
+        2.396
+      ],
+      "checklist": {
+        "89": [
+          "MECH",
+          "TRIG",
+          "STATUS",
+          "SCOPE",
+          "CWEREF"
+        ],
+        "79": [
+          "MECH",
+          "TRIG",
+          "STATUS",
+          "SCOPE",
+          "CWEREF"
+        ],
+        "639": [
+          "SCOPE"
+        ],
+        "502": [
+          "SCOPE"
+        ],
+        "327": [
+          "MECH",
+          "PARAM",
+          "SCOPE",
+          "CWEREF"
+        ]
+      }
+    },
+    "best_at_table6_burden": {
+      "f": [
+        0.29872124080494616,
+        2.686
+      ],
+      "checklist": {
+        "89": [
+          "MECH",
+          "TRIG",
+          "STATUS",
+          "PARAM",
+          "SCOPE",
+          "CWEREF"
+        ],
+        "79": [
+          "MECH",
+          "TRIG",
+          "STATUS",
+          "PARAM",
+          "SCOPE",
+          "CWEREF"
+        ],
+        "639": [
+          "SCOPE"
+        ],
+        "502": [
+          "SCOPE"
+        ],
+        "327": [
+          "MECH",
+          "PARAM",
+          "SCOPE",
+          "CWEREF"
+        ]
+      }
+    },
+    "ga_hv_ratio": [
+      0.9886828407729447,
+      0.0023019495596978985
+    ],
+    "rs_hv_ratio": [
+      0.8388095485971124,
+      0.007577395896496501
+    ],
+    "ga_igd": [
+      0.005544998772301252,
+      0.0006856056469367858
+    ],
+    "rs_igd": [
+      0.05728628636426482,
+      0.003682673098414726
+    ],
+    "ga_exact_points_found": [
+      0.11164835164835166,
+      0.011434205430110872
+    ],
+    "ga_runs_full_front": 0,
+    "wilcoxon_hv_p": 0.001953125
+  },
+  {
+    "mode": "per_cwe",
+    "floor": 0.05,
+    "absent_weights": "table6",
+    "n_seeds": 10,
+    "budget": 10100,
+    "exact_front_size": 258,
+    "no_gate": [
+      0.47705479512291465,
+      0.0
+    ],
+    "table6_gate": [
+      0.32831704470831674,
+      2.72
+    ],
+    "all_elements": [
+      0.05000000000000003,
+      4.968
+    ],
+    "knee": {
+      "f": [
+        0.21544225899850403,
+        1.9379999999999995
+      ],
+      "checklist": {
+        "89": [
+          "MECH",
+          "TRIG",
+          "STATUS",
+          "PARAM",
+          "SCOPE",
+          "CWEREF"
+        ],
+        "79": [
+          "PARAM",
+          "SCOPE"
+        ],
+        "639": [
+          "SCOPE"
+        ],
+        "502": [
+          "PARAM",
+          "SCOPE"
+        ],
+        "327": [
+          "SCOPE"
+        ]
+      }
+    },
+    "best_at_table6_burden": {
+      "f": [
+        0.1411228008645126,
+        2.708
+      ],
+      "checklist": {
+        "89": [
+          "MECH",
+          "TRIG",
+          "STATUS",
+          "PARAM",
+          "SCOPE",
+          "CWEREF"
+        ],
+        "79": [
+          "SCOPE"
+        ],
+        "639": [
+          "MECH",
+          "TRIG",
+          "STATUS",
+          "BODY",
+          "PARAM",
+          "SCOPE",
+          "CWEREF"
+        ],
+        "502": [
+          "PARAM",
+          "SCOPE"
+        ],
+        "327": [
+          "PARAM",
+          "SCOPE"
+        ]
+      }
+    },
+    "ga_hv_ratio": [
+      0.9895504913074553,
+      0.004085484780471889
+    ],
+    "rs_hv_ratio": [
+      0.7979126633912519,
+      0.009369199089901116
+    ],
+    "ga_igd": [
+      0.00443730864125884,
+      0.0010092799874365558
+    ],
+    "rs_igd": [
+      0.07643094131743801,
+      0.0031517938968411434
+    ],
+    "ga_exact_points_found": [
+      0.2624031007751938,
+      0.020019587254295937
+    ],
+    "ga_runs_full_front": 0,
+    "wilcoxon_hv_p": 0.001953125
+  },
+  {
+    "mode": "per_cwe",
+    "floor": 0.1,
+    "absent_weights": "table6",
+    "n_seeds": 10,
+    "budget": 10100,
+    "exact_front_size": 253,
+    "no_gate": [
+      0.4813452276553473,
+      0.0
+    ],
+    "table6_gate": [
+      0.33384508133989377,
+      2.72
+    ],
+    "all_elements": [
+      0.09999999999999996,
+      4.968
+    ],
+    "knee": {
+      "f": [
+        0.22596085728193205,
+        2.198
+      ],
+      "checklist": {
+        "89": [
+          "MECH",
+          "TRIG",
+          "STATUS",
+          "SCOPE",
+          "CWEREF"
+        ],
+        "79": [
+          "SCOPE"
+        ],
+        "639": [
+          "TRIG",
+          "STATUS",
+          "BODY",
+          "SCOPE",
+          "CWEREF"
+        ],
+        "502": [
+          "PARAM",
+          "SCOPE"
+        ],
+        "327": [
+          "SCOPE"
+        ]
+      }
+    },
+    "best_at_table6_burden": {
+      "f": [
+        0.18105470177609567,
+        2.708
+      ],
+      "checklist": {
+        "89": [
+          "MECH",
+          "TRIG",
+          "STATUS",
+          "PARAM",
+          "SCOPE",
+          "CWEREF"
+        ],
+        "79": [
+          "SCOPE"
+        ],
+        "639": [
+          "MECH",
+          "TRIG",
+          "STATUS",
+          "BODY",
+          "PARAM",
+          "SCOPE",
+          "CWEREF"
+        ],
+        "502": [
+          "PARAM",
+          "SCOPE"
+        ],
+        "327": [
+          "PARAM",
+          "SCOPE"
+        ]
+      }
+    },
+    "ga_hv_ratio": [
+      0.9880142172149554,
+      0.005072751029758781
+    ],
+    "rs_hv_ratio": [
+      0.7974171697425219,
+      0.010373039468324036
+    ],
+    "ga_igd": [
+      0.005001230297207832,
+      0.0013028209162466566
+    ],
+    "rs_igd": [
+      0.07736168606068825,
+      0.003423299210901379
+    ],
+    "ga_exact_points_found": [
+      0.29446640316205536,
+      0.01740427511676271
+    ],
+    "ga_runs_full_front": 0,
+    "wilcoxon_hv_p": 0.001953125
+  },
+  {
+    "mode": "per_cwe",
+    "floor": 0.2,
+    "absent_weights": "table6",
+    "n_seeds": 10,
+    "budget": 10100,
+    "exact_front_size": 263,
+    "no_gate": [
+      0.4903724877287751,
+      0.0
+    ],
+    "table6_gate": [
+      0.3454758967556391,
+      2.72
+    ],
+    "all_elements": [
+      0.19999999999999993,
+      4.968
+    ],
+    "knee": {
+      "f": [
+        0.29499227205203804,
+        2.1100000000000003
+      ],
+      "checklist": {
+        "89": [
+          "MECH",
+          "TRIG",
+          "STATUS",
+          "SCOPE",
+          "CWEREF"
+        ],
+        "79": [],
+        "639": [
+          "MECH",
+          "TRIG",
+          "STATUS",
+          "BODY",
+          "SCOPE",
+          "CWEREF"
+        ],
+        "502": [
+          "PARAM",
+          "SCOPE"
+        ],
+        "327": [
+          "SCOPE"
+        ]
+      }
+    },
+    "best_at_table6_burden": {
+      "f": [
+        0.25737633878292554,
+        2.696
+      ],
+      "checklist": {
+        "89": [
+          "MECH",
+          "TRIG",
+          "STATUS",
+          "SCOPE",
+          "CWEREF"
+        ],
+        "79": [
+          "SCOPE"
+        ],
+        "639": [
+          "MECH",
+          "TRIG",
+          "STATUS",
+          "BODY",
+          "SCOPE",
+          "CWEREF"
+        ],
+        "502": [
+          "PARAM",
+          "SCOPE"
+        ],
+        "327": [
+          "MECH",
+          "PARAM",
+          "SCOPE",
+          "CWEREF"
+        ]
+      }
+    },
+    "ga_hv_ratio": [
+      0.9924113291932459,
+      0.0023457654635229883
+    ],
+    "rs_hv_ratio": [
+      0.7930286629390222,
+      0.011485672891072425
+    ],
+    "ga_igd": [
+      0.00430760315178131,
+      0.0007464130009058134
+    ],
+    "rs_igd": [
+      0.08232519676201885,
+      0.0038887778641103024
+    ],
+    "ga_exact_points_found": [
+      0.27794676806083646,
+      0.009218299896561815
+    ],
+    "ga_runs_full_front": 0,
+    "wilcoxon_hv_p": 0.001953125
+  },
+  {
+    "mode": "pooled",
+    "floor": 0.1,
+    "absent_weights": "uniform",
+    "n_seeds": 10,
+    "budget": 10100,
+    "exact_front_size": 574,
+    "no_gate": [
+      0.46709481445116613,
+      0.0
+    ],
+    "table6_gate": [
+      0.3210189648030247,
+      2.72
+    ],
+    "all_elements": [
+      0.09999999999999996,
+      4.968
+    ],
+    "knee": {
+      "f": [
+        0.2801339676494078,
+        2.25
+      ],
+      "checklist": {
+        "89": [
+          "SCOPE"
+        ],
+        "79": [
+          "MECH",
+          "TRIG",
+          "STATUS",
+          "BODY",
+          "PARAM",
+          "SCOPE",
+          "CWEREF"
+        ],
+        "639": [
+          "PARAM",
+          "SCOPE"
+        ],
+        "502": [
+          "PARAM",
+          "SCOPE"
+        ],
+        "327": [
+          "MECH",
+          "PARAM",
+          "CWEREF"
+        ]
+      }
+    },
+    "best_at_table6_burden": {
+      "f": [
+        0.24738242534148486,
+        2.718
+      ],
+      "checklist": {
+        "89": [
+          "TRIG",
+          "STATUS",
+          "BODY",
+          "PARAM",
+          "SCOPE"
+        ],
+        "79": [
+          "TRIG",
+          "STATUS",
+          "BODY",
+          "PARAM",
+          "SCOPE",
+          "CWEREF"
+        ],
+        "639": [
+          "PARAM",
+          "SCOPE"
+        ],
+        "502": [
+          "PARAM",
+          "SCOPE"
+        ],
+        "327": [
+          "MECH",
+          "PARAM",
+          "CWEREF"
+        ]
+      }
+    },
+    "ga_hv_ratio": [
+      0.9850222562859615,
+      0.004648451671179836
+    ],
+    "rs_hv_ratio": [
+      0.8558969199300541,
+      0.0077737479410295365
+    ],
+    "ga_igd": [
+      0.006772920760334702,
+      0.0025335570841045073
+    ],
+    "rs_igd": [
+      0.06002244612352585,
+      0.006724892246474227
+    ],
+    "ga_exact_points_found": [
+      0.08222996515679443,
+      0.008121781062507362
+    ],
+    "ga_runs_full_front": 0,
+    "wilcoxon_hv_p": 0.001953125
+  }
+]
