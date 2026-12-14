@@ -1,4 +1,4 @@
-"""Figure 4 of the paper: exact Pareto front, NSGA-II and random-search fronts
+"""Figure 1 of the paper: exact Pareto front, NSGA-II and random-search fronts
 (seed 0), and the three fixed gates."""
 import csv
 import json
@@ -26,7 +26,7 @@ ax.scatter([p[1] for p in rs], [p[0] for p in rs], s=14, marker="^", facecolor="
            lw=0.8, label="Random search (seed 0)", zorder=2)
 ax.scatter([p[1] for p in ga], [p[0] for p in ga], s=10, marker="o", color="#2E5FA8",
            edgecolor="white", lw=0.4, label="NSGA-II (seed 0)", zorder=3)
-for key, lab, off in (("no_gate", "No gate", (6, 0)), ("table6_gate", "Table 6 gate", (6, 4)),
+for key, lab, off in (("no_gate", "No gate", (6, 0)), ("table6_gate", "Table 3 gate", (6, 4)),
                       ("all_elements", "All elements", (-30, 14))):
     f1, f2 = m[key]
     ax.scatter([f2], [f1 * 100], s=34, marker="s", color="black", zorder=4)

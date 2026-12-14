@@ -1,4 +1,4 @@
-"""Reproduce the pilot statistics (Tables 3/4, ablation, leave-one-CWE-out).
+"""Reproduce the pilot statistics (Tables 2 and 4, ablation, leave-one-CWE-out).
 
 Reads data/SYNTHETIC_pilot_tests.csv by default (per-cell counts identical to
 the paper). Pass another CSV with the same columns to score original data:

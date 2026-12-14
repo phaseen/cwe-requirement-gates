@@ -2,7 +2,7 @@
 
 1. data/SYNTHETIC_pilot_tests.csv
    60 synthetic Given-When-Then security tests whose per-cell hallucination
-   counts match Table 4 of the paper. They are NOT the original model
+   counts match Table 2 of the paper. They are NOT the original model
    outputs; they exist so that pilot_stats.py can be run end to end and the
    scoring format is documented. Replace this file with the original 60
    tests (same columns) to reproduce the pilot from source.
@@ -41,7 +41,7 @@ TRACEABLE = {
 }
 
 # (H-type, unsupported element, Then-clause text) taken from the kinds of
-# elements listed in Table 6 of the paper.
+# elements listed in Table 3 of the paper.
 HALLUCINATED = {
     89: [("H1", "web application firewall", "the WAF blocks the request"),
          ("H2", "lockout duration", "the account is locked for 15 minutes"),

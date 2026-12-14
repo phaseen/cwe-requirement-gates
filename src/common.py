@@ -1,7 +1,7 @@
 """Shared definitions for the replication package.
 
-Element pool, the clear-requirement element sets taken from Table 2 of the
-paper, and the pilot's observed per-cell counts (Table 4).
+Element pool, the clear-requirement element sets taken from Table 1 of the
+paper, and the pilot's observed per-cell counts (Table 2).
 """
 CWES = [89, 79, 639, 502, 327]
 CWE_NAMES = {
@@ -24,7 +24,7 @@ ELEMENT_DESC = {
     "CWEREF": "explicit CWE reference",
 }
 
-# Elements stated in each clear requirement of Table 2.
+# Elements stated in each clear requirement of Table 1.
 CLEAR_SETS = {
     89: {"MECH", "TRIG", "STATUS", "CWEREF"},
     79: {"MECH", "TRIG", "STATUS", "CWEREF"},
@@ -33,7 +33,7 @@ CLEAR_SETS = {
     327: {"MECH", "PARAM", "CWEREF"},
 }
 
-# Observed pilot counts: hallucinated tests out of 6 per cell (Table 4).
+# Observed pilot counts: hallucinated tests out of 6 per cell (Table 2).
 PILOT_COUNTS = {
     89: {"V": 4, "C": 2},
     79: {"V": 3, "C": 2},
@@ -44,7 +44,7 @@ PILOT_COUNTS = {
 N_PER_CELL = 6
 
 # Assumed share of the residual (clear-condition) hallucination attributable to
-# each element when it is absent. Derived from the H1-H4 types in Table 6:
+# each element when it is absent. Derived from the H1-H4 types in Table 3:
 # most unstated elements were out-of-scope components and side processes
 # (SCOPE) or policy values (PARAM). These are modelling assumptions.
 ABSENT_WEIGHTS = {"MECH": 0.1, "TRIG": 0.1, "STATUS": 0.1, "BODY": 0.1,
