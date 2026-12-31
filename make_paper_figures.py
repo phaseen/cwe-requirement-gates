@@ -32,7 +32,14 @@ def label_sets():
     judge = A.load_judge()
     both = {t: dict(r1[t], label="HALLUCINATED" if r1[t]["label"] == r2[t]["label"] == "HALLUCINATED"
                     else "TRACEABLE") for t in r1}
-    return {"Both raters": both, "Rater 1": r1, "Rater 2": r2, "LLM judge (720)": judge}
+    cons = A.load_consensus(key) or {}
+    consensus = {t: (r1[t] if r1[t]["label"] == r2[t]["label"] else dict(r1[t], label=cons[t]))
+                 for t in r1} if cons else None
+    out = {"Both raters": both, "Rater 1": r1, "Rater 2": r2}
+    if consensus:
+        out["Consensus"] = consensus
+    out["LLM judge (720)"] = judge
+    return out
 
 
 def rate(labels, **filt):

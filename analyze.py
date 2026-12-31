@@ -79,6 +79,26 @@ def load_rater(name, key):
     return out
 
 
+def load_consensus(key):
+    """Labels the two raters agreed in discussion for the tests they had labelled differently."""
+    f = BLIND / "consensus_40.filled.xlsx"
+    if not f.exists():
+        return None
+    ws = openpyxl.load_workbook(f)["Consensus"]
+    rows = list(ws.iter_rows(values_only=True))
+    h = rows[0]
+    out = {}
+    for r in rows[1:]:
+        if not r[0]:
+            continue
+        d = dict(zip(h, r))
+        label = norm_label(d["CONSENSUS_label"])
+        if label not in ("HALLUCINATED", "TRACEABLE"):
+            raise SystemExit(f"{d['blind_id']}: consensus label missing or invalid: {d['CONSENSUS_label']!r}")
+        out[key[d["blind_id"]]["test_id"]] = label
+    return out
+
+
 def load_judge():
     return {r["test_id"]: {"label": r["label"], "h_type": norm_htype(r["h_type"]),
                            "vs_clear": r["label_vs_clear"], "model": r["model"], "condition": r["condition"],
@@ -215,6 +235,23 @@ def main():
             gee(comb)
         dis = Counter((r1[t]["condition"], r1[t]["label"], r2[t]["label"]) for t in r1 if r1[t]["label"] != r2[t]["label"])
         print("\nRater disagreements by condition (condition, R1, R2):", dict(dis))
+        cons = load_consensus(key)
+        if cons:
+            # Consensus set: the agreed label where the raters agreed, the jointly resolved label otherwise.
+            comb = {}
+            for t in r1:
+                if r1[t]["label"] == r2[t]["label"]:
+                    comb[t] = r1[t]
+                else:
+                    if t not in cons:
+                        raise SystemExit(f"disagreement {t} has no consensus label")
+                    comb[t] = dict(r1[t], label=cons[t])
+            side = Counter("rater1" if cons[t] == r1[t]["label"] else "rater2" for t in cons)
+            print(f"\nConsensus resolved {len(cons)} disagreements: {dict(side)}")
+            rates(comb, "Two raters, consensus after discussion:")
+            cluster_bootstrap(comb)
+            gee(comb)
+            agreement(comb, judge, "Consensus vs LLM judge")
     else:
         print("  Rater 2: not yet available")
     rates(judge, "LLM judge hallucination rate, all 720 tests:")
