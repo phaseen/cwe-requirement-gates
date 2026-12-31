@@ -147,6 +147,13 @@ def gee(labels):
     for name in ("vague", "nova"):
         print(f"  {name:6s} OR {math.exp(m.params[name]):.2f} [{math.exp(ci.loc[name, 0]):.2f}, "
               f"{math.exp(ci.loc[name, 1]):.2f}], p = {m.pvalues[name]:.4f}")
+    # Does the clarity effect differ between the two models? (condition x model interaction)
+    mi = smf.gee("y ~ vague * nova + C(cwe)", groups="call", data=df, family=sm.families.Binomial(),
+                 cov_struct=sm.cov_struct.Exchangeable()).fit()
+    cii = mi.conf_int()
+    name = "vague:nova"
+    print(f"  interaction vague x nova: ratio of ORs {math.exp(mi.params[name]):.2f} "
+          f"[{math.exp(cii.loc[name, 0]):.2f}, {math.exp(cii.loc[name, 1]):.2f}], p = {mi.pvalues[name]:.4f}")
 
 
 def reference_effect(labels, title):
