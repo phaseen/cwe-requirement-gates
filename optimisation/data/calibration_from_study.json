@@ -105,14 +105,14 @@
     "MECH": 0.05,
     "TRIG": 0.05,
     "CWEREF": 0.05,
-    "SCOPE": 0.191,
-    "PARAM": 0.236,
-    "STATUS": 0.2865,
-    "BODY": 0.2865
+    "SCOPE": 0.1978,
+    "PARAM": 0.2308,
+    "STATUS": 0.2857,
+    "BODY": 0.2857
   },
   "h_type_counts_clear_condition": {
-    "H3": 51,
-    "H1": 11,
+    "H3": 52,
+    "H1": 12,
     "H4": 6,
     "H2": 21
   }
