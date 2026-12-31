@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The user receives an error message.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

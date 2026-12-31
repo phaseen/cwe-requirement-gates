@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Rejecting the input and preventing it from being saved; the requirement prohibits script injection but does not require rejection rather than safe rendering.",
+  "h_type": "H3",
+  "label_vs_clear": "TRACEABLE"
+}

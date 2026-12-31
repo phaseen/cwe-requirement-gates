@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test specifies a URL-encoded query and expects the results page to display without decoding it. Preventing script execution does not require skipping URL decoding.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

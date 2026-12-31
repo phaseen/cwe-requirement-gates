@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Unauthenticated access as the test condition, absence of a session or token, lookup by account identifier, HTTP 401 Unauthorized, and no account data returned for an unauthenticated request.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test specifies that the authenticated identity comes from a token; the requirement does not specify a token.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes credentials are stored in a database record with a dedicated password field. The requirement specifies the stored hash, not the storage component or schema.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

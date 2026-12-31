@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Database-layer instrumentation to capture issued statements and availability of query logs for inspection",
+  "h_type": "H4",
+  "label_vs_clear": ""
+}

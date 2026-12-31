@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An invalid request method as the reason for denial; an error message in the response.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The unauthenticated-visitor scenario with no valid session or token, access through a UI route or API endpoint, and the expected HTTP 401 response or login-page redirect.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

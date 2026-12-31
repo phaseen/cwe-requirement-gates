@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A maximum file size; validation that the filename extension and declared content type match the actual content, including rejection of an executable renamed to config.json; rejection of those files before or during parsing; a prohibition on writing them to executable or web-accessible locations; and a clear but non-revealing error message.",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

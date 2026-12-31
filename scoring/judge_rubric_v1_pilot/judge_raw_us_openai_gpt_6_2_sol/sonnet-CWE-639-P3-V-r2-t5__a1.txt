@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The session token and session-based authorization mechanism, the GET /users/{userB_id}/invoices/1002 route, the userId body field, and the rule to ignore client-supplied user identifiers in the path, query, or body.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

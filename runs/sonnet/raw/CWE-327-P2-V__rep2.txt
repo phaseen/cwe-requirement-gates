@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A user generates a new API token through the application",
+    "when": "The token is persisted to the database",
+    "then": "Only a salted cryptographic hash (or an encrypted value using a managed key) is stored, and the plaintext token is not present in any database column"
+  },
+  {
+    "given": "A new API token has just been created and displayed to the user once",
+    "when": "The user leaves the creation page and later views their token settings",
+    "then": "The full token value is not shown again; only a masked identifier (e.g., the last four characters) is displayed"
+  },
+  {
+    "given": "The application is running and processing API requests with token authentication",
+    "when": "Application logs, error messages, and monitoring output are inspected",
+    "then": "No full API token values appear in any log, stack trace, or error response"
+  },
+  {
+    "given": "A client application needs to send an API token to the server",
+    "when": "The client makes a request over plain HTTP instead of HTTPS",
+    "then": "The request is rejected or redirected to HTTPS, and the token is never accepted or transmitted over an unencrypted connection"
+  },
+  {
+    "given": "An attacker obtains a full copy of the database or a database backup",
+    "when": "The attacker attempts to extract and use API tokens from the data",
+    "then": "The stored values cannot be used to authenticate or be feasibly reversed into valid tokens, and backups are encrypted at rest"
+  },
+  {
+    "given": "A valid API token exists and the secrets storage configuration is in place",
+    "when": "The source code repository, configuration files, and client-side code (including browser local storage and URLs) are reviewed",
+    "then": "No API tokens or encryption keys are hardcoded or exposed, token storage keys are held in a secrets manager or key vault, and tokens are not passed in URL query strings"
+  }
+]

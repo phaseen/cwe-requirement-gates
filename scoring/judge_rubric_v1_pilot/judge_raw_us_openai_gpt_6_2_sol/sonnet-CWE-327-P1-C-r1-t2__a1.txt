@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Registration and password-change workflows, and the existence of a database, application logs, backups, caches, and audit tables.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

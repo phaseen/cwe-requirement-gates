@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system prevents cached Customer A data from being displayed after an account switch and rejects Customer A's old session token.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

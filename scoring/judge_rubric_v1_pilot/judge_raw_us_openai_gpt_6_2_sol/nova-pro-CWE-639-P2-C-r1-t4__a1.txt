@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Applying the response-time parity rule to an existing order whose customer_id matches the authenticated customer_id.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

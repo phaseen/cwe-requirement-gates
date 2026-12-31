@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The authenticated-user precondition, the comment form and comments API, and the assertions that the rejected comment is not stored and that nothing is rendered on the page.",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": ""
+}

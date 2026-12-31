@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify HTTP 401 Unauthorized or that unauthenticated requests for any account record expose no account data.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

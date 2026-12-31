@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The absence of a Content-Disposition header and the absence of invoice metadata anywhere in the response.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

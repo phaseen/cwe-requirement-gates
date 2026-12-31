@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Sanitizing the script within the URL. The requirement calls for XSS protection, and the clear requirement specifies HTML-entity encoding and rejection rather than sanitization of the URL.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

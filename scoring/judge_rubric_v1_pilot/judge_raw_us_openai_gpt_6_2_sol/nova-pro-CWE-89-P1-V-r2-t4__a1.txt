@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The specific username and password fields and the incident logging.",
+  "h_type": "H1;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

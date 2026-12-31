@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"The claim that no object deserialization occurs at all. The requirement mandates discarding the cookie for unexpected keys but does not prohibit deserializing the JSON to inspect those keys.","h_type":"H1","label_vs_clear":""}

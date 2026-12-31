@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The response displays a generic 'invalid credentials' message and contains no SQL error details. Neither response detail is specified or directly entailed.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

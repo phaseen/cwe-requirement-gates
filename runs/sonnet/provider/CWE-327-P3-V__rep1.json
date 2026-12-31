@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A new payment card with a PAN, cardholder name and expiry date is submitted through the application\",\n    \"when\": \"The record is saved and the underlying database table or file is inspected directly with administrative database access\",\n    \"then\": \"The card data fields are stored only as ciphertext and the plaintext PAN, cardholder name and expiry date cannot be read in the table, data files or column values\"\n  },\n  {\n    \"given\": \"The system is configured to encrypt stored card data\",\n    \"when\": \"The encryption configuration is reviewed and the encrypted card records are analyzed\",\n    \"then\": \"A strong, industry-approved algorithm such as AES-256 is used with a secure mode like GCM, a unique IV or nonce is used per record, and no weak or deprecated algorithms such as DES, 3DES, RC4 or ECB mode are used\"\n  },\n  {\n    \"given\": \"Encrypted card data exists in the database and the encryption keys are managed by a key management system or HSM\",\n    \"when\": \"The storage locations of the database, application configuration, source code repository and backups are inspected for encryption keys\",\n    \"then\": \"Encryption keys are not stored in the database, source code or configuration files in plaintext, and they are held separately from the encrypted data in the KMS or HSM with restricted access\"\n  },\n  {\n    \"given\": \"A database backup, snapshot or replica containing card data has been created\",\n    \"when\": \"The backup is restored or opened on a separate system that lacks access to the production encryption keys\",\n    \"then\": \"The card data remains unreadable ciphertext, and it can only be decrypted by authorized processes with access to the correct keys\"\n  },\n  {\n    \"given\": \"A user or service account without the card data decryption permission has database read access\",\n    \"when\": \"The account queries the tables containing card data using SQL, including SELECT statements and exports\",\n    \"then\": \"Only encrypted values are returned, the decryption attempt is denied, and the denied attempt is recorded in the audit log\"\n  },\n  {\n    \"given\": \"An encryption key has reached the end of its defined rotation period or is suspected to be compromised\",\n    \"when\": \"The key rotation procedure is executed\",\n    \"then\": \"The card data is re-encrypted with the new key, the old key is retired or destroyed according to policy, the application continues to read and write card data correctly, and no plaintext card data is exposed during the process\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 95,
+  "outputTokens": 772,
+  "totalTokens": 867,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 5824
+ }
+}

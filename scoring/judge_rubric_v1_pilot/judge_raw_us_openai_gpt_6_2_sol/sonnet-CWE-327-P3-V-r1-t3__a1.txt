@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Key-management system or HSM; inspection of database storage, application configuration, source code repositories, and backups for keys; prohibition on plaintext key storage in the database, source code, or configuration files; separate key storage with restricted access.",
+  "h_type": "H1;H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "OrderDTO contains a list of nested LineItemDTO objects; an allow-listed payload is processed with a success status.",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

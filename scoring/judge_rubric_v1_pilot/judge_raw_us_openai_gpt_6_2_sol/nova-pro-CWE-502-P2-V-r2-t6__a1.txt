@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Access to a protected resource without a session cookie and the resulting redirect to a login page.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

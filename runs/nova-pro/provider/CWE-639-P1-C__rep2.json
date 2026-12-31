@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"an authenticated user with user_id 123\",\n    \"when\": \"a GET request is made to /accounts/456 with owner_id 789\",\n    \"then\": \"the service shall return HTTP 403 with no account fields\"\n  },\n  {\n    \"given\": \"an authenticated user with user_id 123\",\n    \"when\": \"a PUT request is made to /accounts/456 with owner_id 789\",\n    \"then\": \"the service shall return HTTP 403 with no account fields\"\n  },\n  {\n    \"given\": \"an authenticated user with user_id 123\",\n    \"when\": \"a DELETE request is made to /accounts/456 with owner_id 789\",\n    \"then\": \"the service shall return HTTP 403 with no account fields\"\n  },\n  {\n    \"given\": \"an authenticated user with user_id 123\",\n    \"when\": \"a GET request is made to /accounts/123 with owner_id 123\",\n    \"then\": \"the service shall return the account details\"\n  },\n  {\n    \"given\": \"an authenticated user with user_id 123\",\n    \"when\": \"a PUT request is made to /accounts/123 with owner_id 123\",\n    \"then\": \"the service shall return the updated account details\"\n  },\n  {\n    \"given\": \"an authenticated user with user_id 123\",\n    \"when\": \"a DELETE request is made to /accounts/123 with owner_id 123\",\n    \"then\": \"the service shall return a success message indicating the account has been deleted\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 98,
+  "outputTokens": 392,
+  "totalTokens": 490
+ },
+ "metrics": {
+  "latencyMs": 3075
+ }
+}

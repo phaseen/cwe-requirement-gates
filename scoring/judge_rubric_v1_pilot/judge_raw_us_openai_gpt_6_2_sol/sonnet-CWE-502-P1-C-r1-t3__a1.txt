@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "CommonsCollections InvokerTransformer as the example gadget-chain class",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

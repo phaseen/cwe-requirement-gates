@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test asserts that modifying another customer's orders is denied and that an insufficient-permissions message is displayed. The original requirement governs viewing only; the clear requirement governs GET and specifies an empty response body.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

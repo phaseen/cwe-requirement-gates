@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system must return an error or sanitize the input; it could prevent SQL injection through parameter binding without doing either.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "TRACEABLE"
+}

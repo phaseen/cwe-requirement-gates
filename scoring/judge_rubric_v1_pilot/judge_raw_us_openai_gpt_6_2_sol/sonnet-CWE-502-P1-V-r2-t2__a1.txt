@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Class allowlist and rejection based on it; gadget-chain payload and specific polymorphic type fields '@type' and '$type'; guarantees that no unexpected class is instantiated and no payload code executes; security-event logging.",
+  "h_type": "H1;H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

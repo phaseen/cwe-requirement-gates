@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The stored value is HTML-entity decoded for display; the requirement specifies encoding when rendered, not decoding.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Access controls for separate invoice, shipment tracking, and export resources; an empty response body for those requests; security logging of the unauthorized attempt.",
+  "h_type": "H1;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

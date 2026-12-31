@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes that an unmodified cookie with a valid signature and only allowed keys is sufficient for acceptance and authentication, and that the endpoint will not return HTTP 401. The requirement specifies when a cookie must be rejected, not when it must be accepted.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

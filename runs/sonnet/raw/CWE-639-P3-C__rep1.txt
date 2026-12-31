@@ -1,0 +1,32 @@
+[
+  {
+    "given": "An authenticated user whose account_id is 'acct-100' and an existing invoice 'inv-1' whose account_id is 'acct-100'",
+    "when": "The user sends GET /invoices/inv-1/pdf with a valid authentication token",
+    "then": "The service returns HTTP 200 with Content-Type application/pdf and the PDF file content for invoice 'inv-1'"
+  },
+  {
+    "given": "An authenticated user whose account_id is 'acct-100' and an existing invoice 'inv-2' whose account_id is 'acct-200'",
+    "when": "The user sends GET /invoices/inv-2/pdf with a valid authentication token",
+    "then": "The service returns HTTP 403 with the body {\"error\": \"forbidden\"} and no PDF file content"
+  },
+  {
+    "given": "An authenticated user whose account_id is 'acct-100' and sequentially numbered invoices 'inv-1001' (owned by 'acct-100') and 'inv-1002' (owned by 'acct-300')",
+    "when": "The user changes the invoice_id in the URL from inv-1001 to the adjacent identifier inv-1002 and sends GET /invoices/inv-1002/pdf",
+    "then": "The service returns HTTP 403 with the body {\"error\": \"forbidden\"}, and the response contains no file bytes, no Content-Disposition header, and no invoice metadata"
+  },
+  {
+    "given": "An authenticated user whose account_id is 'acct-100' and an invoice 'inv-3' owned by 'acct-200'",
+    "when": "The user sends GET /invoices/inv-3/pdf while also supplying a conflicting account_id of 'acct-200' via a query parameter (?account_id=acct-200) and an X-Account-Id header",
+    "then": "The service ignores the client-supplied account identifiers, compares invoice.account_id to the authenticated account_id from the token, and returns HTTP 403 with the body {\"error\": \"forbidden\"} and no file content"
+  },
+  {
+    "given": "Two authenticated users, user A with account_id 'acct-100' and user B with account_id 'acct-200', and an invoice 'inv-4' owned by 'acct-100'",
+    "when": "User A successfully downloads GET /invoices/inv-4/pdf and then user B sends GET /invoices/inv-4/pdf with user B's valid token",
+    "then": "User A receives HTTP 200 with the PDF, while user B receives HTTP 403 with the body {\"error\": \"forbidden\"} and no file content, with no cached copy of the PDF served to user B"
+  },
+  {
+    "given": "An authenticated user whose account_id is 'acct-100' and an invoice 'inv-5' owned by 'acct-200' that is stored with a valid PDF file",
+    "when": "The user sends GET /invoices/inv-5/pdf with a Range header (bytes=0-99) or an If-None-Match header matching the file's ETag",
+    "then": "The service returns HTTP 403 with the body {\"error\": \"forbidden\"} (not 206 or 304), and no partial or full file content is returned"
+  }
+]

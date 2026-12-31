@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An error shall be thrown. The requirement prohibits 3DES but does not specify how an attempt to use it is rejected.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

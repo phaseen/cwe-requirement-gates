@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"the login page is displayed and an attacker has access to the username field\",\n    \"when\": \"the attacker enters the classic tautology payload ' OR '1'='1' -- as the username and any value as the password\",\n    \"then\": \"the login is rejected with a generic 'invalid credentials' message, no session is created, and no SQL error details are shown\"\n  },\n  {\n    \"given\": \"the login page is displayed and an attacker has access to the password field\",\n    \"when\": \"the attacker enters a valid username and the payload ' OR 1=1 -- as the password\",\n    \"then\": \"authentication fails, the payload is treated as a literal string, and the failed attempt is recorded in the security log\"\n  },\n  {\n    \"given\": \"the login form is backed by a database containing a users table\",\n    \"when\": \"the attacker submits a stacked-query payload such as '; DROP TABLE users; -- in the username field\",\n    \"then\": \"the users table remains intact, the login fails, and the application does not execute the injected statement\"\n  },\n  {\n    \"given\": \"the login form is connected to a database that could return verbose errors\",\n    \"when\": \"the attacker submits malformed SQL input such as a single quote (') or an unbalanced parenthesis in the username field\",\n    \"then\": \"the system returns the same generic error message as for any failed login and does not disclose stack traces, SQL syntax, table names, or database type\"\n  },\n  {\n    \"given\": \"the login form is exposed to blind SQL injection attempts\",\n    \"when\": \"the attacker submits time-based payloads such as ' OR SLEEP(5) -- or '; WAITFOR DELAY '0:0:5' -- in the username field\",\n    \"then\": \"the response time is consistent with a normal failed login (no artificial delay), confirming that the payload was not executed by the database\"\n  },\n  {\n    \"given\": \"an automated security scanner such as sqlmap or OWASP ZAP is configured against the login endpoint, including both form and API request parameters\",\n    \"when\": \"the scanner runs its full set of SQL injection payloads (error-based, UNION-based, boolean-based, time-based, and encoded variants) against all login parameters\",\n    \"then\": \"no SQL injection vulnerabilities are reported, all injection attempts are rejected or safely handled via parameterized queries, and legitimate users with special characters such as an apostrophe in their credentials can still log in successfully\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 97,
+  "outputTokens": 774,
+  "totalTokens": 871,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 5605
+ }
+}

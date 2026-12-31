@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Detecting an attempt to access another user's invoice by manipulating the URL",
+  "h_type": "H1",
+  "label_vs_clear": "TRACEABLE"
+}

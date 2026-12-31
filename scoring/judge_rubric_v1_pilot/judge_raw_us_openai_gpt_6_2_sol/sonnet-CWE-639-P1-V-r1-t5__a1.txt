@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "List, search, and bulk-export endpoints (including GET /api/accounts?search=*); the non-administrator role condition; and the expectation that the response includes User A's own record rather than merely excluding other users' records.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

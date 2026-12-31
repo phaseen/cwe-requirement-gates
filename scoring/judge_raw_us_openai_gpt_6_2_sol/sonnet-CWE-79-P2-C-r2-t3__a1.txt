@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 400 for exceeding the 40-character limit; the requirement specifies that status only for disallowed characters.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

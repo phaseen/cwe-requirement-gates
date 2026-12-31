@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "XML external entities and DTDs, embedded executable content, XXE references to file:///etc/passwd or a remote URL, unsafe YAML tags, disabling or rejecting those constructs, preventing local file reads and outbound requests, and logging a security event",
+  "h_type": "H1;H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

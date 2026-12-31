@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify inspectable encryption metadata identifying the algorithm, key size, and tag length, or require a 128-bit authentication tag.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

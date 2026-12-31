@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The passwords are stored as hashes in a database, and each password is hashed with a unique, randomly generated salt that makes the stored hashes differ.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

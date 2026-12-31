@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 404 with an empty body for a nonexistent order, and indistinguishable response headers. The requirement specifies the status and body only for an existing order owned by another customer, and requires only response timing to be independent of order existence.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

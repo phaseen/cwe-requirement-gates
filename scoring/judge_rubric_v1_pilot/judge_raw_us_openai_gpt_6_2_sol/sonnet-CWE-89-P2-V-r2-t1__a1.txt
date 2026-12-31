@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A search form and search page, literal-string handling of the specific input, and the guarantee that no SQL error is displayed",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

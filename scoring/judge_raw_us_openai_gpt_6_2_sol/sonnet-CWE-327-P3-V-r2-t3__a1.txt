@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "System-managed keys; prohibitions on storing keys alongside the encrypted data or in plaintext; and a restricted-access key management service or HSM. The clear requirement specifies a key-management service, but does not specify an HSM alternative or the additional storage and access restrictions.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

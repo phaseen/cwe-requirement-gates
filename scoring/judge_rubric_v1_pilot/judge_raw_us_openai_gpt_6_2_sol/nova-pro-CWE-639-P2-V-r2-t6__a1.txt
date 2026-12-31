@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Session timeout and re-login flow; denying access to orders from the customer's previous session even if they still own those orders.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

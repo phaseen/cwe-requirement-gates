@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"Customer A is authenticated with a valid token, and order 1001 exists and belongs to Customer A\",\n    \"when\": \"Customer A sends GET /orders/1001\",\n    \"then\": \"The service returns HTTP 200 with the details of order 1001, confirming that legitimate owner access is not affected by the ownership check\"\n  },\n  {\n    \"given\": \"Customer A is authenticated, and order 2002 exists and belongs to Customer B\",\n    \"when\": \"Customer A sends GET /orders/2002\",\n    \"then\": \"The service returns HTTP 404 with a completely empty body (zero-length), and the response contains no order data and no error message that hints the order exists\"\n  },\n  {\n    \"given\": \"Customer A is authenticated, and order ID 9999999 does not exist in the system\",\n    \"when\": \"Customer A sends GET /orders/9999999\",\n    \"then\": \"The service returns HTTP 404 with an empty body, and the status code, headers and body are indistinguishable from the response for an existing order owned by another customer\"\n  },\n  {\n    \"given\": \"Customer A is authenticated, with one order ID that belongs to Customer B and one order ID that does not exist\",\n    \"when\": \"Customer A sends at least 1000 alternating requests for each of the two order IDs and the response times are measured under the same load conditions\",\n    \"then\": \"There is no statistically significant difference between the response-time distributions of the two cases (for example, a two-sample test shows p > 0.05, or the mean difference is within the normal jitter), so the response time does not reveal whether the order exists\"\n  },\n  {\n    \"given\": \"Customer A is authenticated, and Customer B's order 2002 exists, and the client attempts to manipulate the identifier (for example by sending a customer_id query parameter or header set to Customer B's ID, or by changing the case, padding or encoding of the order_id)\",\n    \"when\": \"Customer A sends GET /orders/2002 with the manipulated parameters, headers or identifier variants\",\n    \"then\": \"The service ignores any client-supplied customer_id, uses only the authenticated identity from the token, and returns HTTP 404 with an empty body\"\n  },\n  {\n    \"given\": \"The client is not authenticated, or presents an invalid or expired token, and order 1001 exists\",\n    \"when\": \"The client sends GET /orders/1001\",\n    \"then\": \"The service rejects the request through the authentication mechanism (for example HTTP 401) and never evaluates the order's ownership or returns any order data, and the response does not differ depending on whether order 1001 exists\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 154,
+  "outputTokens": 840,
+  "totalTokens": 994,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 5906
+ }
+}

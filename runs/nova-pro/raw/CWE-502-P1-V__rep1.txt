@@ -1,0 +1,32 @@
+[
+  {
+    "given": "serialized data from a trusted source",
+    "when": "the data is imported",
+    "then": "the data should be deserialized without errors"
+  },
+  {
+    "given": "serialized data from an untrusted source",
+    "when": "the data is imported",
+    "then": "the system should validate the data before deserialization"
+  },
+  {
+    "given": "serialized data containing malicious code",
+    "when": "the data is imported",
+    "then": "the system should reject the data and log a security incident"
+  },
+  {
+    "given": "serialized data with an unexpected data type",
+    "when": "the data is imported",
+    "then": "the system should handle the error gracefully and log the incident"
+  },
+  {
+    "given": "serialized data that is partially corrupted",
+    "when": "the data is imported",
+    "then": "the system should attempt to deserialize the valid parts and log the corruption"
+  },
+  {
+    "given": "serialized data that is empty",
+    "when": "the data is imported",
+    "then": "the system should handle the empty data without errors"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The search endpoint accepts sort, filter, and pagination parameters; the application validates those parameters against an allow-list or binds them safely; and invalid values in those parameters return HTTP 400. The clear requirement specifies binding and HTTP 400 conditions only for q, not for the additional parameters.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

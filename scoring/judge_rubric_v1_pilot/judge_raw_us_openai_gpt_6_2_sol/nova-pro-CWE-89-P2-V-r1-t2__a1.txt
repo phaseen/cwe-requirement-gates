@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"Returning an error or sanitizing the input as the required handling","h_type":"H3","label_vs_clear":"TRACEABLE"}

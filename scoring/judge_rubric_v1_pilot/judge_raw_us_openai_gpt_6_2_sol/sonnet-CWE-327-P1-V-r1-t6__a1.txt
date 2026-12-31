@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A database backup or user table as the source of stolen password data; rainbow-table and dictionary attacks; per-password salts; a configured work factor that makes bulk cracking computationally expensive.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

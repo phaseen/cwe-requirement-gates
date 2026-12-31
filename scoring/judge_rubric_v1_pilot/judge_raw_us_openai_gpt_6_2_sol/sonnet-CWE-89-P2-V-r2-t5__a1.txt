@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The specific SQL time-delay commands, the 10-second delay value, and the expectation that response time matches that of a normal query.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

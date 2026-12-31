@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The server returns a success HTTP status for a valid OrderDTO payload; the requirement only specifies HTTP 422 for non-allow-listed classes.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

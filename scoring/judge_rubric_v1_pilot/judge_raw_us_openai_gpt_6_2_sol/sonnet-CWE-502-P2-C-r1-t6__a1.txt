@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A protected endpoint, support for an `alg` selector such as `alg: none`, and a guarantee that every listed malformed cookie is discarded before any deserialization and returns HTTP 401 even if its HMAC-SHA256 signature verifies.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": ""
+}

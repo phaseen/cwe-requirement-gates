@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The service returns the order details when the order belongs to the authenticated customer.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

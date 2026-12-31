@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A new user account is registered with the password 'Str0ngP@ssw0rd!' and the system is configured with the default settings\",\n    \"when\": \"The stored credential record for that user is read directly from the database\",\n    \"then\": \"The password field contains a valid bcrypt hash beginning with the prefix '$2a$12$', '$2b$12$' or '$2y$12$' (cost factor 12), and the field does not contain the string 'Str0ngP@ssw0rd!'\"\n  },\n  {\n    \"given\": \"A user exists whose password was set through the registration or password-change workflow\",\n    \"when\": \"The database, application logs, backups, caches and audit tables are searched for the plaintext password and for its reversible encodings (Base64, hex, and symmetric-encrypted forms)\",\n    \"then\": \"No plaintext, encoded or encrypted/reversible representation of the password is found in any storage location, and only the bcrypt hash is persisted\"\n  },\n  {\n    \"given\": \"A password is known and its MD5, SHA-1 and unsalted SHA-256 digests have been precomputed\",\n    \"when\": \"The stored password value for an account with that password is compared against those precomputed digests\",\n    \"then\": \"The stored value matches none of them, has the 60-character bcrypt format, and is not a bare 32-character (MD5) or 40-character (SHA-1) hexadecimal string\"\n  },\n  {\n    \"given\": \"Two different users register with exactly the same password\",\n    \"when\": \"The stored password hashes of both accounts are compared\",\n    \"then\": \"The two hashes are different because each uses a unique, randomly generated salt, and both still verify successfully against the original password via bcrypt comparison\"\n  },\n  {\n    \"given\": \"An existing user whose password hash was stored with a legacy format (MD5, SHA-1 or bcrypt with cost factor lower than 12)\",\n    \"when\": \"The user logs in successfully with the correct password\",\n    \"then\": \"The system re-hashes the password with bcrypt at cost factor 12, replaces the legacy value in the database, and no MD5, SHA-1 or low-cost hash remains for that account\"\n  },\n  {\n    \"given\": \"A registered user changes their password through the password-change or password-reset function\",\n    \"when\": \"The new password is saved and the stored record is inspected\",\n    \"then\": \"The new value is a bcrypt hash with cost factor 12 and a fresh salt, the old hash is overwritten, the new password authenticates successfully, and the old password is rejected\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 135,
+  "outputTokens": 819,
+  "totalTokens": 954,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 6266
+ }
+}

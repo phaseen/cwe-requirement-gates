@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify that a benign search executes a query, returns HTTP 200, or returns only products matching 'laptop'.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

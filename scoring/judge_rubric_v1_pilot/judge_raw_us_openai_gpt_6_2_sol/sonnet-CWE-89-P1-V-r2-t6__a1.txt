@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Use of sqlmap or OWASP ZAP and its full payload suite; coverage of API parameters and all login parameters; use of parameterized queries; successful login with apostrophes in credentials, which the clear requirement explicitly forbids.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The heavy-load condition is not specified. The test also expects a 404 without establishing that the order is absent or belongs to another customer, and requires a consistent time frame rather than timing that is independent of whether the order exists.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

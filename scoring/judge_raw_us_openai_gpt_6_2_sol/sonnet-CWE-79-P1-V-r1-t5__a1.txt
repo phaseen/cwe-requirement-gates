@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Security response headers, specifically a Content-Security-Policy header that blocks inline scripts, and server-side sanitization of obfuscated input.",
+  "h_type": "H3;H1",
+  "label_vs_clear": "HALLUCINATED"
+}

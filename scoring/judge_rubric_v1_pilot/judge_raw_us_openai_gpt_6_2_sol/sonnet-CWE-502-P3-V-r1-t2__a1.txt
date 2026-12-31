@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "XML upload endpoint and default parser settings; DOCTYPE with an external entity targeting a local file or internal URL; disabling DTD and external entity resolution; preventing file or network reads and inclusion in output; ignoring the entity or returning a clear error",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

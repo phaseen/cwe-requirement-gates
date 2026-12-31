@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The query layer is invoked for these credentials and the login succeeds. The requirement specifies how lookups must be performed, not when they must occur or which logins must succeed.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

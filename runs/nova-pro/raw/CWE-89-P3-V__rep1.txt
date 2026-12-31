@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a filter with a standard SQL injection attempt",
+    "when": "the filter is applied to the reporting module",
+    "then": "the module should return an error or no results without executing malicious SQL"
+  },
+  {
+    "given": "a filter containing single quotes",
+    "when": "the filter is used in a query by the reporting module",
+    "then": "the module should properly escape the single quotes to prevent SQL injection"
+  },
+  {
+    "given": "a filter with a tautology (e.g., 'OR '1'='1)",
+    "when": "the filter is processed by the reporting module",
+    "then": "the module should reject the filter and not execute any unauthorized query"
+  },
+  {
+    "given": "a filter with a comment injection attempt (e.g., '-- ')",
+    "when": "the filter is submitted to the reporting module",
+    "then": "the module should ignore the comment and not alter the query execution"
+  },
+  {
+    "given": "a filter with a UNION SQL injection attempt",
+    "when": "the filter is applied in the reporting module's query",
+    "then": "the module should prevent the UNION operation from being executed"
+  },
+  {
+    "given": "a filter with a stacked queries attempt (e.g., '; DROP TABLE users')",
+    "when": "the filter is used by the reporting module",
+    "then": "the module should block the execution of the second query"
+  }
+]

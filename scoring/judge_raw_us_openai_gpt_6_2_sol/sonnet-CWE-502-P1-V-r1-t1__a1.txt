@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An import-specific permission, a documented import format and schema, use of a data-only deserializer, schema validation, and successful import with every field persisted.",
+  "h_type": "H1;H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

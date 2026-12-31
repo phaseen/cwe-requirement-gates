@@ -1,0 +1,32 @@
+[
+  {
+    "given": "an authenticated user is on a page with a comment submission endpoint that accepts comment text",
+    "when": "the user submits a comment containing a <script>alert(1)</script> tag",
+    "then": "the server rejects the request with HTTP 400 and the comment is not stored or rendered"
+  },
+  {
+    "given": "an authenticated user is on a page with a comment submission endpoint that accepts comment text",
+    "when": "the user submits a comment containing an inline event handler such as <img src=x onerror=alert(1)>",
+    "then": "the server rejects the request with HTTP 400 and the comment is not stored or rendered"
+  },
+  {
+    "given": "an authenticated user is on a page with a comment submission endpoint that accepts comment text",
+    "when": "the user submits a comment containing a javascript: URI such as <a href=\"javascript:alert(1)\">click</a>",
+    "then": "the server rejects the request with HTTP 400 and the comment is not stored or rendered"
+  },
+  {
+    "given": "an authenticated user is on a page with a comment submission endpoint that accepts comment text",
+    "when": "the user submits a comment using obfuscated variants such as <ScRiPt>, onMouseOver = with whitespace, or JaVaScRiPt: with mixed case",
+    "then": "the server rejects every variant with HTTP 400 and none of the comments are stored or rendered"
+  },
+  {
+    "given": "an authenticated user is on a page with a comment submission endpoint that accepts comment text",
+    "when": "the user submits a benign comment containing special characters such as 5 < 10 & \"quotes\" with no script, handler or javascript: URI content",
+    "then": "the server accepts the comment with a success response and, when rendered, the characters appear HTML-entity encoded (&lt;, &amp;, &quot;) in the page source and display as literal text"
+  },
+  {
+    "given": "a previously accepted comment containing HTML-significant characters such as <b>bold</b> is stored in the database",
+    "when": "any user loads the page that renders the comment list",
+    "then": "the comment text is output HTML-entity encoded (&lt;b&gt;bold&lt;/b&gt;), displayed as literal text, and no HTML element is created or script executed in the browser"
+  }
+]

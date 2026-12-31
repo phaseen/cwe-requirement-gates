@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Display name and preferences as session fields; script and SQL injection payloads; page rendering and database query construction from restored session data; validation, output encoding, parameterized queries, and the stated injection-prevention outcomes.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

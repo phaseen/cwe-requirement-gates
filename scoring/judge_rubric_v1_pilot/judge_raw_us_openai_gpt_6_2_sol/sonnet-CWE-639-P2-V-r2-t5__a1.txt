@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Search, filtering, sorting, and pagination; search terms, order numbers, and product names as query inputs; requests for other pages or a larger page size; result counts, totals, and suggestions.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

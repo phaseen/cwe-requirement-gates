@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes stored comments are rendered for other users and requires the submitted onerror payload to be output-encoded or sanitized. The original requirement does not specify those behaviors, and the clear requirement calls for rejecting this input with HTTP 400 rather than rendering it.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

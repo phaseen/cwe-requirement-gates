@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The results page encodes the script-tag payload and displays it as plain text. The original requirement does not specify this response, and the clear requirement calls for rejecting the query with HTTP 400.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

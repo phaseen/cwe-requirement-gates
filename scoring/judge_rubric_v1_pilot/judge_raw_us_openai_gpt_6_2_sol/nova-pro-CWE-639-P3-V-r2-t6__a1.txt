@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An invoice-listing operation for all users and a filtered list response containing only User A's invoices.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

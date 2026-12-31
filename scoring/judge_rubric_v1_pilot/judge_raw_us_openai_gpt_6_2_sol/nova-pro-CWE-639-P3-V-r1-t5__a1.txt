@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Session-cookie sharing as the download mechanism, session invalidation, and security-breach logging",
+  "h_type": "H1;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An identical, generic error body across requests and a guarantee that no account data or owner information appears anywhere in the body, headers, or error messages.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

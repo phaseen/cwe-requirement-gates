@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a user has a valid session cookie\",\n    \"when\": \"the user accesses a protected resource\",\n    \"then\": \"the session data is restored and the user is granted access\"\n  },\n  {\n    \"given\": \"a user has an expired session cookie\",\n    \"when\": \"the user accesses a protected resource\",\n    \"then\": \"the session data is not restored and the user is denied access\"\n  },\n  {\n    \"given\": \"a user has a tampered session cookie\",\n    \"when\": \"the user accesses a protected resource\",\n    \"then\": \"the session data is not restored and the user is denied access\"\n  },\n  {\n    \"given\": \"a user has a session cookie from a different domain\",\n    \"when\": \"the user accesses a protected resource\",\n    \"then\": \"the session data is not restored and the user is denied access\"\n  },\n  {\n    \"given\": \"a user has a session cookie with invalid format\",\n    \"when\": \"the user accesses a protected resource\",\n    \"then\": \"the session data is not restored and the user is denied access\"\n  },\n  {\n    \"given\": \"a user has no session cookie\",\n    \"when\": \"the user accesses a protected resource\",\n    \"then\": \"the user is redirected to the login page\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 60,
+  "outputTokens": 290,
+  "totalTokens": 350
+ },
+ "metrics": {
+  "latencyMs": 2851
+ }
+}

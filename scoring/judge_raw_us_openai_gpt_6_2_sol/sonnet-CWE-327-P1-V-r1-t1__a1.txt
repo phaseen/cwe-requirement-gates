@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A database that stores user records, a requirement to use a salted hash from the listed approved adaptive algorithms, and a prohibition on plaintext passwords in every column.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

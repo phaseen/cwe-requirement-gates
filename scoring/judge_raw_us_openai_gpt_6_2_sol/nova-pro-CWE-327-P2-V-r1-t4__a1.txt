@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Revoking an API token must remove it from storage; neither requirement specifies a deletion policy.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

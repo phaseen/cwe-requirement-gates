@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test requires every payload variant to be neutralized by output encoding. The requirement does not specify that mechanism, and the clear requirement calls for HTTP 400 rejection of terms containing literal angle brackets, such as <ScRiPt>.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

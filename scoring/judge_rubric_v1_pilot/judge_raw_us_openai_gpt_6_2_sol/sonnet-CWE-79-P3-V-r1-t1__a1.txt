@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Displaying the submitted query as HTML-entity-encoded text and requiring the page source to contain &lt;script&gt;",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Production-like configuration with error handling enabled; the specified special-character and comment-sequence inputs; a generic response that omits SQL errors, stack traces, and schema details; parameterized query processing; and event logging for monitoring.",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

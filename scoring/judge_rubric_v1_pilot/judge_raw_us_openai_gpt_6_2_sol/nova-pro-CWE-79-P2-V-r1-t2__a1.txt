@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The policy that script-containing profile names must not be saved; the requirement only says they must not allow script injection.",
+  "h_type": "H2",
+  "label_vs_clear": "TRACEABLE"
+}

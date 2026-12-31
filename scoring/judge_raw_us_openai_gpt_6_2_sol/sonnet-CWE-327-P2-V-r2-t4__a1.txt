@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The policy of rejecting plain HTTP requests or redirecting them to HTTPS, and the guarantee that API tokens are never accepted or transmitted over unencrypted connections, are unsupported by both requirements.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

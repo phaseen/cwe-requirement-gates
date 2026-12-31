@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Static analysis scanning; timing tests using digests with varying matching-prefix lengths; the named comparison functions and operators; and the requirement that end-to-end response time show no statistically significant correlation with matching-prefix length.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

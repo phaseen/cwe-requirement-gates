@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test asserts a unique random salt for each account and therefore different stored hashes. Bcrypt uses a salt, but the requirement does not specify how salts are generated or guarantee that they are unique.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

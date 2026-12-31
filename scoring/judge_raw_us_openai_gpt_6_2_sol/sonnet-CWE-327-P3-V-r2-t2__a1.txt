@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify AES-256-GCM as an approved option or explicitly prohibit DES, 3DES, RC4, and ECB mode.",
+  "h_type": "H2",
+  "label_vs_clear": "TRACEABLE"
+}

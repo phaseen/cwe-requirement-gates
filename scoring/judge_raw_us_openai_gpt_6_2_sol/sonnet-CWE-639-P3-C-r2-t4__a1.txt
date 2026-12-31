@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test specifies that the authenticated account_id comes from a session or token, but the requirement does not specify how that identity is obtained.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

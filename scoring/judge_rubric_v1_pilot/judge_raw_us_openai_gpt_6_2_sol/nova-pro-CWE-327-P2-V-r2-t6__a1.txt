@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Token expiration date and automatic deletion from storage upon expiration",
+  "h_type": "H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

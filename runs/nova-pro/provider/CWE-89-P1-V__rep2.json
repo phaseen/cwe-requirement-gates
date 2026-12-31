@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a user attempts to log in with a standard username and password\",\n    \"when\": \"the user submits the login form\",\n    \"then\": \"the user is authenticated if the credentials are correct\"\n  },\n  {\n    \"given\": \"a user attempts to log in with an SQL injection payload as the username\",\n    \"when\": \"the user submits the login form\",\n    \"then\": \"the system rejects the login attempt and logs the incident\"\n  },\n  {\n    \"given\": \"a user attempts to log in with an SQL injection payload as the password\",\n    \"when\": \"the user submits the login form\",\n    \"then\": \"the system rejects the login attempt and logs the incident\"\n  },\n  {\n    \"given\": \"a user attempts to log in with an SQL injection payload in both the username and password fields\",\n    \"when\": \"the user submits the login form\",\n    \"then\": \"the system rejects the login attempt and logs the incident\"\n  },\n  {\n    \"given\": \"a user attempts to log in with a very long SQL injection payload\",\n    \"when\": \"the user submits the login form\",\n    \"then\": \"the system rejects the login attempt and logs the incident\"\n  },\n  {\n    \"given\": \"a user attempts to log in with an SQL injection payload disguised as a valid username\",\n    \"when\": \"the user submits the login form\",\n    \"then\": \"the system rejects the login attempt and logs the incident\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 62,
+  "outputTokens": 323,
+  "totalTokens": 385
+ },
+ "metrics": {
+  "latencyMs": 2574
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Application logging, audit logging, and error tracing are enabled at maximum verbosity; request logs and monitoring outputs exist; plaintext tokens are excluded from all telemetry, not just logs.",
+  "h_type": "H2;H4",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Precomputing and comparing against an unsalted SHA-256 digest",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

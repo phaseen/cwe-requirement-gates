@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Treating a missing user_id key as grounds for HTTP 401, and discarding the request rather than the cookie.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

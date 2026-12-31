@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The assertion that the HTTP 401 response leaks no exception details.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

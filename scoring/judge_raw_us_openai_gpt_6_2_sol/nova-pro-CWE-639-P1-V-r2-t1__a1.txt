@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The response includes an error message. Neither requirement specifies a message; the clear requirement specifies HTTP 403 but does not require a message.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

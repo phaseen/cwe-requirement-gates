@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 401 Unauthorized or a redirect to a login page; rejection for unauthenticated requests to any invoice; and the broader guarantee that no invoice data is returned, rather than just no file content.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "API token digests are stored in a database.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

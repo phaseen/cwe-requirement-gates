@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A validly formatted serialized object with a gadget chain or unexpected class type, server signing as a trust condition, refusal to deserialize the payload, and creation of a new anonymous session. The clear requirement also does not authorize creating a new anonymous session as an alternative to returning HTTP 401.",
+  "h_type": "H1;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A new payment record is being created and the key-management service (KMS) holds an active AES-256 data encryption key",
+    "when": "The application saves a card_number value to the database",
+    "then": "The stored card_number is ciphertext and not plaintext, and the encryption metadata identifies the algorithm as AES-256-GCM with a 256-bit key and a 128-bit authentication tag. A raw database query on the column, and a search of backups and logs, do not reveal the original card number."
+  },
+  {
+    "given": "Many card records, for example 100,000, are inserted, including several records with identical card numbers",
+    "when": "The 96-bit (12-byte) nonce stored with each record is extracted and compared across all records encrypted under the same key",
+    "then": "Every nonce is exactly 96 bits long, no nonce is repeated under the same key, and records with identical card numbers produce different ciphertexts."
+  },
+  {
+    "given": "The application's encryption configuration and runtime key-retrieval code are deployed to a test environment",
+    "when": "The configuration, source code, environment variables, container images and database contents are inspected for key material",
+    "then": "No encryption key is hard-coded, stored in the database or kept in configuration files. Keys are only requested by reference from the KMS, and the application identity is authorized through KMS access policies."
+  },
+  {
+    "given": "A static analysis (SAST) scan and a dependency and code review are configured to detect CWE-327 weaknesses",
+    "when": "The scan and review are run against the code base and the cryptographic provider configuration",
+    "then": "No use of DES, 3DES (DESede), RC4 or ECB mode (for example AES/ECB/*, or a default AES transformation that falls back to ECB) is found for card_number. Only AES/GCM/NoPadding or an equivalent is present, and the build fails if a prohibited algorithm is introduced."
+  },
+  {
+    "given": "A stored encrypted card_number record exists with its nonce and authentication tag",
+    "when": "A test modifies one byte of the ciphertext, the nonce, or the tag (or the associated data) and the application attempts to decrypt the record",
+    "then": "Decryption fails with an authentication error, no plaintext is returned, the failure is logged without exposing card data or key material, and the application does not fall back to another algorithm."
+  },
+  {
+    "given": "The application's service identity is denied access to the KMS key, or the key is disabled or unavailable, and a separate scenario has a key rotated to a new version",
+    "when": "The application tries to encrypt a new card_number or decrypt an existing one",
+    "then": "With the key unavailable, the operation fails closed: no plaintext card number is stored or returned, and no local or weaker key is used as a substitute. After rotation, new records are encrypted under the new key version, older records are still decryptable using their recorded key version, and all key use is recorded in the KMS audit log."
+  }
+]

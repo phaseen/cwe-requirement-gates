@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Monitoring the database query log; the specific search term 'laptop'; HTTP 200 with matching products; executing the query exactly once",
+  "h_type": "H4;H2;H3",
+  "label_vs_clear": ""
+}

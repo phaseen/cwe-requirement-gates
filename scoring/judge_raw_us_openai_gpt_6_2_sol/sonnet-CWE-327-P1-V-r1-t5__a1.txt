@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The original requirement does not specify a password reset feature, salted-hash-only storage, a ban on plaintext passwords in emails or messages, or replacement and invalidation of the old hash. The clear requirement entails salted hashing through bcrypt, but does not specify the reset feature, the email or message restriction, or replacement and invalidation of the old hash.",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

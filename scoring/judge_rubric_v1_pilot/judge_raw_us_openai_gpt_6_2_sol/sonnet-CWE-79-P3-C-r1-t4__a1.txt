@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Rejection of unspecified whitespace variants of the javascript: URI and the guarantee that the HTTP 400 response does not return a results page containing the term.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Treating empty, excessively long, and differently encoded tokens as invalid under unspecified input rules; HTTP 200 for the valid token; HTTP 401 with identical bodies for all invalid variants; similar end-to-end response timing across invalid variants; error messages that never reveal partial token correctness.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

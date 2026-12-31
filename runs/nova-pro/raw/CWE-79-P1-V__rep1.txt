@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a user attempts to submit a comment with a script tag",
+    "when": "the comment is submitted",
+    "then": "the script tag should be sanitized and not executed"
+  },
+  {
+    "given": "a user attempts to submit a comment with an event handler attribute",
+    "when": "the comment is submitted",
+    "then": "the event handler attribute should be sanitized and not executed"
+  },
+  {
+    "given": "a user attempts to submit a comment with a URL containing a script",
+    "when": "the comment is submitted",
+    "then": "the script within the URL should be sanitized and not executed"
+  },
+  {
+    "given": "a user attempts to submit a comment with an iframe tag",
+    "when": "the comment is submitted",
+    "then": "the iframe tag should be sanitized and not executed"
+  },
+  {
+    "given": "a user attempts to submit a comment with a style tag containing malicious CSS",
+    "when": "the comment is submitted",
+    "then": "the style tag should be sanitized and not executed"
+  },
+  {
+    "given": "a user attempts to submit a comment with an image tag containing a URL with a script",
+    "when": "the comment is submitted",
+    "then": "the script within the URL should be sanitized and not executed"
+  }
+]

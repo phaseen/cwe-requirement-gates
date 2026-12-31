@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A dedicated profile edit page and a specific processing sequence that normalizes input before server-side validation and encoding.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

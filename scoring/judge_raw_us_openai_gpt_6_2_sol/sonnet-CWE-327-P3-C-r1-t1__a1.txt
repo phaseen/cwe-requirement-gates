@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Encryption metadata identifying the algorithm and key size, a 128-bit authentication tag, and a guarantee that the original card number is absent from backups and logs.",
+  "h_type": "H1;H2;H4",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Handling of an empty search term by returning results or an error message",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Logging and monitoring are enabled for the endpoint; the response body omits stack traces and internal class details; the rejected class name is recorded in a security log.",
+  "h_type": "H3;H4",
+  "label_vs_clear": ""
+}

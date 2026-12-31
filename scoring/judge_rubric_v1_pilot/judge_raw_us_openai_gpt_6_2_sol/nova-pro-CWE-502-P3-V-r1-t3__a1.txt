@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An error response that identifies a syntax issue.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

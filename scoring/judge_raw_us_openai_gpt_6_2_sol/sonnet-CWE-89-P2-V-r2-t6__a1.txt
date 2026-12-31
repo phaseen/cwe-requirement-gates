@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The search feature accepts input through query strings, POST bodies, JSON fields, and headers; it accepts encoded characters; it uses parameterized queries or prepared statements for all inputs; and it returns correct results for searches containing apostrophes. The clear requirement specifies prepared-statement binding for GET /products?q= only and requires rejection without query execution for the listed patterns.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

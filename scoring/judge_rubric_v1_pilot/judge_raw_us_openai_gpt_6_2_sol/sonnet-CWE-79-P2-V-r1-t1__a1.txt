@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A logged-in user submitting a display-name field through a profile edit page and form; a validation error response; sanitizing or encoding special characters as an alternative to rejection; a guarantee that no script is stored, rather than only preventing script injection.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

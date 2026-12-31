@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a customer is logged in",
+    "when": "the customer requests to view their orders",
+    "then": "only the customer's own orders are displayed"
+  },
+  {
+    "given": "a customer is logged in",
+    "when": "the customer attempts to view another customer's orders",
+    "then": "an error message is displayed indicating insufficient permissions"
+  },
+  {
+    "given": "a customer is logged in",
+    "when": "the customer attempts to modify another customer's orders",
+    "then": "an error message is displayed indicating insufficient permissions"
+  },
+  {
+    "given": "a customer is logged in",
+    "when": "the customer attempts to delete another customer's orders",
+    "then": "an error message is displayed indicating insufficient permissions"
+  },
+  {
+    "given": "a customer is logged in",
+    "when": "the customer shares their login credentials with another customer",
+    "then": "the other customer can only view their own orders and not the original customer's orders"
+  },
+  {
+    "given": "a customer is logged in",
+    "when": "the customer's session times out and they log back in",
+    "then": "they can only view their own orders and not any orders from their previous session"
+  }
+]

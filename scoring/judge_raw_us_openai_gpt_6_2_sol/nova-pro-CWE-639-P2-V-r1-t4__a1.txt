@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes the system uses session cookies and prevents another person from viewing the customer's orders with a shared cookie. Neither requirement specifies this behavior; the clear requirement checks the authenticated customer ID, not who presents the cookie.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

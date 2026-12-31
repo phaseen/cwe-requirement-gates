@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An authenticated user as a precondition, acceptance of null and of YAML anchors and aliases, and a success response with no type-tag error",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

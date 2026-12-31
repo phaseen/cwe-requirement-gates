@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A policy of rejecting the unsigned cookie without deserializing its payload, and creation of a new anonymous session as an alternative to denying the request.",
+  "h_type": "H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

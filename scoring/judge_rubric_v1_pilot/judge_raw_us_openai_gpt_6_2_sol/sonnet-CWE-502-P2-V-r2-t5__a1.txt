@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Cookie signature validation, expiration enforcement, revocation after logout or password change, and requiring re-authentication when an expired or revoked cookie is replayed. The clear requirement supports signature validation but does not require these expiration or revocation behaviors.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

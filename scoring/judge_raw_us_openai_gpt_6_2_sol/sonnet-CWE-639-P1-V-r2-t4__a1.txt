@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The account-scoped authentication token, the DELETE /accounts/{id} API endpoint, and recording the attempt in a security audit log. The clear requirement supports the endpoint but not the account-scoped token or audit logging.",
+  "h_type": "H1;H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

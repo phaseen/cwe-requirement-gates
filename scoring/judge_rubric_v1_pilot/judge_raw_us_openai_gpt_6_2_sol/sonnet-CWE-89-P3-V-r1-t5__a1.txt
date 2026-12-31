@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Test environment, verbose logging, automated scanners (sqlmap or OWASP ZAP), error-based, boolean-based, time-based and out-of-band test methods, GET/POST/JSON input channels, absence of database error details and stack traces in responses, and log evidence of parameter binding. Parameter binding itself is unsupported by the original requirement but explicit in the clear requirement.",
+  "h_type": "H1;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The page places the query in inline JavaScript or a client-side template and outputs it using JavaScript escaping or JSON serialization.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

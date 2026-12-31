@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not mandate a dedicated comparison function or prohibit all plain equality operators in the verification path. Constant-time comparison also does not guarantee statistically indistinguishable end-to-end verification times for presented tokens of different lengths.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

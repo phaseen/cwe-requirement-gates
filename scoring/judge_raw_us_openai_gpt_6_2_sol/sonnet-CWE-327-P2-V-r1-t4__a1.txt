@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The server rejects or redirects plain HTTP requests and accepts API tokens only over TLS-encrypted connections.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

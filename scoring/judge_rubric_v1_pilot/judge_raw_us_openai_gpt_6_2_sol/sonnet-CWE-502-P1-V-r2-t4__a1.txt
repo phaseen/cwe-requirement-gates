@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The specified malformed-file and schema validation cases, failure at validation, the guarantee that no partial or corrupt data is persisted, a generic error message without stack traces or internal class details, and the guarantee that the application remains stable.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

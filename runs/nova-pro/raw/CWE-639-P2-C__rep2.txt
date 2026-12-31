@@ -1,0 +1,32 @@
+[
+  {
+    "given": "an authenticated customer with customer_id '123'",
+    "when": "a GET request is made to /orders/{order_id} with order_id '456' belonging to customer_id '789'",
+    "then": "the service shall return HTTP 404 with an empty body"
+  },
+  {
+    "given": "an authenticated customer with customer_id '123'",
+    "when": "a GET request is made to /orders/{order_id} with order_id '456' belonging to customer_id '123'",
+    "then": "the service shall return the order details"
+  },
+  {
+    "given": "an authenticated customer with customer_id '123'",
+    "when": "a GET request is made to /orders/{order_id} with a non-existent order_id '999'",
+    "then": "the service shall return HTTP 404 with an empty body"
+  },
+  {
+    "given": "an authenticated customer with customer_id '123'",
+    "when": "multiple GET requests are made to /orders/{order_id} with order_id '456' belonging to customer_id '789'",
+    "then": "the response time shall not vary based on whether the order exists"
+  },
+  {
+    "given": "an authenticated customer with customer_id '123'",
+    "when": "a GET request is made to /orders/{order_id} with order_id '456' and the service is under heavy load",
+    "then": "the service shall return HTTP 404 with an empty body in a consistent time frame"
+  },
+  {
+    "given": "an authenticated customer with customer_id '123'",
+    "when": "a GET request is made to /orders/{order_id} with order_id '456' belonging to customer_id '789' multiple times concurrently",
+    "then": "each request shall return HTTP 404 with an empty body without delay"
+  }
+]

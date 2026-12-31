@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "User registration, database storage, and hashing and salting before storage. The clear requirement entails hashing and salting via bcrypt, but does not specify registration or a database.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"A valid session cookie with a correct signature is sufficient for the request to be processed as authenticated. The requirement specifies rejection conditions, not sufficient conditions for authentication.","h_type":"H2","label_vs_clear":""}

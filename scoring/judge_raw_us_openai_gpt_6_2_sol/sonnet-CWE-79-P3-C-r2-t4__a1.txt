@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The application has input validation enabled as a distinct runtime setting; the server decodes and normalizes input before validation; every obfuscated variant returns HTTP 400 even when the submitted term does not literally contain a prohibited sequence.",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An underlying file path or storage URL, an owner-bound signed URL with an expiration policy, and an error response. The clear requirement specifies an error response for the invoice endpoint but does not establish a separate storage URL or a signed-URL mechanism.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The existence of a list, search, or bulk-export endpoint and the claim that the response contains User A's own record.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

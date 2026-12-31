@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Session expiration and a prompt to log in again before displaying orders",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

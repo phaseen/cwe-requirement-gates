@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Authenticated-user precondition, page with a comment form, comments API, success status, and exact named entity spellings (&amp;, &lt;, &gt;, &quot;) rather than HTML-entity encoding generally",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": ""
+}

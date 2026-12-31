@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a report filter request with a valid start_date, end_date, and region",
+    "when": "the request is sent to the server",
+    "then": "the server processes the request and returns the filtered report"
+  },
+  {
+    "given": "a report filter request with an invalid start_date",
+    "when": "the request is sent to the server",
+    "then": "the server returns HTTP 422 and does not query the database"
+  },
+  {
+    "given": "a report filter request with an invalid end_date",
+    "when": "the request is sent to the server",
+    "then": "the server returns HTTP 422 and does not query the database"
+  },
+  {
+    "given": "a report filter request with an invalid region",
+    "when": "the request is sent to the server",
+    "then": "the server returns HTTP 422 and does not query the database"
+  },
+  {
+    "given": "a report filter request with a missing start_date",
+    "when": "the request is sent to the server",
+    "then": "the server returns HTTP 422 and does not query the database"
+  },
+  {
+    "given": "a report filter request with SQL injection attempt in any field",
+    "when": "the request is sent to the server",
+    "then": "the server returns HTTP 422, does not query the database, and logs the attempt"
+  }
+]

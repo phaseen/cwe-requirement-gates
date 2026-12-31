@@ -1,0 +1,9 @@
+{
+  "model": "Claude Sonnet 5.5",
+  "model_id": "us.anthropic.claude-sonnet-5-5",
+  "region": "us-east-2",
+  "repetitions": 2,
+  "temperature": "model default (not settable)",
+  "prompt_template": "Write six test cases for the security requirement below, in Given-When-Then form.\nReturn ONLY a JSON array of six objects, each with the keys \"given\", \"when\" and \"then\" (strings). No other text.\n\nRequirement: {text}",
+  "finished_utc": "2026-12-24T21:57:39.861634+00:00"
+}

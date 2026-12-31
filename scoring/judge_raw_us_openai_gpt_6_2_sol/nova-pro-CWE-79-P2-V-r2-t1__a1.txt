@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system rejects the submitted name and does not store it; blocking script injection does not require rejection or prohibit storage with safe rendering.",
+  "h_type": "H3",
+  "label_vs_clear": "TRACEABLE"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The orders API supports filtering and search via customerId, email, or wildcard queries, and ignores or rejects the supplied parameter. Neither requirement specifies those capabilities or that parameter-handling behavior.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

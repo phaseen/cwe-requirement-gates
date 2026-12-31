@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system decodes the payload exactly once and then output-encodes it. The test also makes a broader claim that the attacker cannot access session cookies or the DOM.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

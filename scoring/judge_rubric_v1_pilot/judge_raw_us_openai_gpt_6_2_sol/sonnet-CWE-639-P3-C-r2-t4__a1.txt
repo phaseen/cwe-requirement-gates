@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The specific client-supplied account ID fields (the account_id query parameter, X-Account-Id header, and body field) and the use of a session or token as the source of the authenticated account ID.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Displaying an error message is not required; the clear requirement instead specifies an empty response body.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

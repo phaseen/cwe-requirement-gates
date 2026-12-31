@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not establish that percent escapes within a submitted search term must be decoded before validation or that every listed variant must therefore receive HTTP 400.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

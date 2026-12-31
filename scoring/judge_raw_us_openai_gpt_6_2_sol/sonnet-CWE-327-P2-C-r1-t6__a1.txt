@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 200 for the valid token; HTTP 401 with an identical response body for every invalid variant; similar end-to-end response timing across invalid variants; and a guarantee that error messages never reveal partial token correctness.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

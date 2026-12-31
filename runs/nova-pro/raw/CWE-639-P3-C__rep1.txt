@@ -1,0 +1,32 @@
+[
+  {
+    "given": "an authenticated user with account_id 123",
+    "when": "the user requests GET /invoices/456/pdf with their account_id 123",
+    "then": "the service returns the PDF file"
+  },
+  {
+    "given": "an authenticated user with account_id 123",
+    "when": "the user requests GET /invoices/456/pdf but the invoice.account_id is 789",
+    "then": "the service returns HTTP 403 with the body {\"error\": \"forbidden\"}"
+  },
+  {
+    "given": "an authenticated user with account_id 123",
+    "when": "the user requests GET /invoices/456/pdf and the invoice.account_id is also 123",
+    "then": "the service returns the PDF file"
+  },
+  {
+    "given": "an authenticated user with account_id 123",
+    "when": "the user requests GET /invoices/456/pdf but the invoice does not exist",
+    "then": "the service returns HTTP 404"
+  },
+  {
+    "given": "an unauthenticated user",
+    "when": "the user requests GET /invoices/456/pdf",
+    "then": "the service returns HTTP 401"
+  },
+  {
+    "given": "an authenticated user with account_id 123",
+    "when": "the user requests GET /invoices/456/pdf but the service is down",
+    "then": "the service returns HTTP 500"
+  }
+]

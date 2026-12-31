@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Database query logging is enabled to record executed statements; the response body contains no user data.",
+  "h_type": "H4;H3",
+  "label_vs_clear": ""
+}

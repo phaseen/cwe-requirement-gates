@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A customer-name text filter, literal-string handling of the payload, and the specific response behavior of returning only literal matches and displaying no SQL error.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

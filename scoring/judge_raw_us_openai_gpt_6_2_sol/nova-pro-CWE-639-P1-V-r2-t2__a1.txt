@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "User A is granted access to their own account records; neither requirement guarantees access when the user owns the record.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

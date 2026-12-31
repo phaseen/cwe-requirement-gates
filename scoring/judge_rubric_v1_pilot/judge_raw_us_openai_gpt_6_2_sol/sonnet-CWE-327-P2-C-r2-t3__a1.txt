@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Specific logging, tracing, and monitoring components; the most verbose logging and tracing setting; authenticated requests including failed attempts; and checking telemetry outputs, request headers, query strings, and request bodies beyond the requirement's no-storage and no-logging rules.",
+  "h_type": "H1;H2;H4",
+  "label_vs_clear": ""
+}

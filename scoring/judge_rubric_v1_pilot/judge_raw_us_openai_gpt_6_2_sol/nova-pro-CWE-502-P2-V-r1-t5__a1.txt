@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"Rejecting an invalid-format session cookie when the user requests a protected resource","h_type":"H1","label_vs_clear":"TRACEABLE"}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Submission through an application with cardholder name and expiry date, and direct inspection of the raw database table or file using administrative database access.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

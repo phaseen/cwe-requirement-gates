@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Session-cookie validation, denial based on the cookie being shared, and display of an error message. The clear requirement checks the authenticated account ID, not who presents the cookie, and specifies an HTTP response rather than a displayed message.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

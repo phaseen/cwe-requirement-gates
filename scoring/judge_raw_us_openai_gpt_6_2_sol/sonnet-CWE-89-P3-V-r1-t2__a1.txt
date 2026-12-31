@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The existence of a database table named `reports` and the return of an empty result or a generic validation message.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

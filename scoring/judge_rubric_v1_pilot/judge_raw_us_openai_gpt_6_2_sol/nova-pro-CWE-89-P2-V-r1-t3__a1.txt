@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"The expected outcome of returning an error or sanitizing the input.","h_type":"H3","label_vs_clear":"HALLUCINATED"}

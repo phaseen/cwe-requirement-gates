@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test asserts that logged-out requests are denied for all account records, including the requester's own, and that the service prompts the requester to log in.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

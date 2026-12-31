@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The user registration flow and the database as the password storage component.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

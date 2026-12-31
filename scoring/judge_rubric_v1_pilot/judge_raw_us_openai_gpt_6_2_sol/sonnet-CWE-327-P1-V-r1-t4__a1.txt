@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Application logging, error reporting, and audit trails enabled at maximum verbosity; registration, login, password changes, failed logins, and server errors as test triggers; a ban on password hashes appearing in logs or diagnostics; and checks of error messages, stack traces, monitoring, and analytics data.",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

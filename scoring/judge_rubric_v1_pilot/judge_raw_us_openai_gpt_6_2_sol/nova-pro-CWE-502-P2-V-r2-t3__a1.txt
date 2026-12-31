@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The policy that a tampered session cookie must not be restored and must result in denial of access.",
+  "h_type": "H2",
+  "label_vs_clear": "TRACEABLE"
+}

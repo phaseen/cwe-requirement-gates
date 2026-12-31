@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Front-end validation, a direct profile API (PUT /api/profile), server-side validation, a 400-level response, and an unchanged stored profile name.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

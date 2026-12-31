@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The region filter accepts an array of values, binds all values as parameters, and evaluates the invalid value as data that matches no region.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

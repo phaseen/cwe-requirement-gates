@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A spy or mock monitoring the query layer; the explicit assertion that no authentication session or token is issued.",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

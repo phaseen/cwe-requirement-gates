@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test requires sanitization of the style tag. The original requirement does not specify sanitization, and the clear requirement specifies HTML-entity encoding and rejection of listed inputs, not style-tag sanitization.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A URL query-string parameter for the search term; the specified URL-encoded, double-encoded, and mixed-case variants; decoding exactly once and then output-encoding the payload; and the specific assurance that session cookies and the DOM are inaccessible to the attacker.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "API tokens have an expiration date and are automatically deleted from storage when it is reached.",
+  "h_type": "H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

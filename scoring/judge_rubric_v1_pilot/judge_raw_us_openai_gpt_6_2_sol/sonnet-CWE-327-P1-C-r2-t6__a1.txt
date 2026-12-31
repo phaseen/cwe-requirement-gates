@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An available login endpoint; a check that neither login attempt writes plaintext passwords to logs",
+  "h_type": "H1;H4",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system uses session-based identity for authorization and ignores all client-supplied user identifiers.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

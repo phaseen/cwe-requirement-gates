@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Returning HTTP 422 and skipping the database query when start_date is omitted. The requirement covers invalid values but does not specify that start_date is mandatory.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

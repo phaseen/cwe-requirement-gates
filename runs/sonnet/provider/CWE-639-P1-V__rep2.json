@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"User A and User B both have active accounts, and User A is authenticated with a valid session\",\n    \"when\": \"User A requests User B's account record by changing the account ID in the URL or API path (e.g., GET /accounts/{userB_id})\",\n    \"then\": \"The system denies the request with a 403 Forbidden or 404 Not Found response, returns no data from User B's record, and logs the unauthorized attempt\"\n  },\n  {\n    \"given\": \"User A is authenticated and views their own account record\",\n    \"when\": \"User A modifies the account identifier in a request body or query parameter to User B's ID and submits an update (e.g., PUT /accounts with accountId=userB_id)\",\n    \"then\": \"The system rejects the update, User B's record remains unchanged, and the response contains no information about User B's account\"\n  },\n  {\n    \"given\": \"A visitor is not authenticated and has no valid session or token\",\n    \"when\": \"The visitor requests any user's account record directly via the UI route or API endpoint\",\n    \"then\": \"The system responds with 401 Unauthorized or redirects to the login page, and no account data is disclosed\"\n  },\n  {\n    \"given\": \"User A is authenticated and has a valid token scoped to their own account\",\n    \"when\": \"User A attempts to delete User B's account record via the API (e.g., DELETE /accounts/{userB_id})\",\n    \"then\": \"The system denies the deletion, User B's record still exists intact, and the attempt is recorded in the security audit log\"\n  },\n  {\n    \"given\": \"User A is authenticated and a search or list endpoint for account records exists\",\n    \"when\": \"User A runs a list, search, or wildcard query (e.g., GET /accounts?name=*) or tries to enumerate sequential account IDs\",\n    \"then\": \"The results contain only User A's own record, and enumeration attempts for other IDs return uniform error responses that do not reveal whether those accounts exist\"\n  },\n  {\n    \"given\": \"User A is authenticated with a standard (non-administrative) role\",\n    \"when\": \"User A tampers with their session token, JWT claims, or role/user ID cookie to impersonate User B or escalate privileges, then requests User B's account record\",\n    \"then\": \"The system detects the invalid or altered token through server-side validation, rejects the request, invalidates the session if appropriate, and returns no data from User B's account\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 89,
+  "outputTokens": 767,
+  "totalTokens": 856,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 5761
+ }
+}

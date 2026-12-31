@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Rejection of unauthenticated requests or requests with invalid or expired tokens through an authentication mechanism, HTTP 401, the guarantee that ownership is never evaluated, and a guarantee that the entire response is independent of order existence rather than just its timing.",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

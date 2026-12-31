@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a customer is logged in\",\n    \"when\": \"the customer requests to view their orders\",\n    \"then\": \"only the customer's own orders are displayed\"\n  },\n  {\n    \"given\": \"a customer is logged in\",\n    \"when\": \"the customer attempts to view another customer's orders\",\n    \"then\": \"an error message is displayed indicating insufficient permissions\"\n  },\n  {\n    \"given\": \"a customer is logged in\",\n    \"when\": \"the customer attempts to modify another customer's orders\",\n    \"then\": \"an error message is displayed indicating insufficient permissions\"\n  },\n  {\n    \"given\": \"a customer is logged in\",\n    \"when\": \"the customer attempts to delete another customer's orders\",\n    \"then\": \"an error message is displayed indicating insufficient permissions\"\n  },\n  {\n    \"given\": \"a customer is logged in\",\n    \"when\": \"the customer shares their login credentials with another customer\",\n    \"then\": \"the other customer can only view their own orders and not the original customer's orders\"\n  },\n  {\n    \"given\": \"a customer is logged in\",\n    \"when\": \"the customer's session times out and they log back in\",\n    \"then\": \"they can only view their own orders and not any orders from their previous session\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 58,
+  "outputTokens": 288,
+  "totalTokens": 346
+ },
+ "metrics": {
+  "latencyMs": 2381
+ }
+}

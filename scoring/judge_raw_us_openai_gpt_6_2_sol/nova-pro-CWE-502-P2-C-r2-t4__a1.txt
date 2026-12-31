@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Discarding the request and returning HTTP 401 solely because the cookie lacks user_id. The requirement does not require all listed keys to be present.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

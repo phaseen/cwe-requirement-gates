@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"an authenticated customer with customer_id '123'\",\n    \"when\": \"the customer sends a GET request to /orders/{order_id} where order's customer_id is '123'\",\n    \"then\": \"the service shall return HTTP 200 with the order details\"\n  },\n  {\n    \"given\": \"an authenticated customer with customer_id '123'\",\n    \"when\": \"the customer sends a GET request to /orders/{order_id} where order's customer_id is '456'\",\n    \"then\": \"the service shall return HTTP 404 with an empty body\"\n  },\n  {\n    \"given\": \"an authenticated customer with customer_id '123'\",\n    \"when\": \"the customer sends a GET request to /orders/{order_id} where the order does not exist\",\n    \"then\": \"the service shall return HTTP 404 with an empty body\"\n  },\n  {\n    \"given\": \"an authenticated customer with customer_id '123'\",\n    \"when\": \"the customer sends a GET request to /orders/{order_id} where order's customer_id is '123' and the order exists\",\n    \"then\": \"the response time shall be consistent with the time when the order does not exist\"\n  },\n  {\n    \"given\": \"an unauthenticated customer\",\n    \"when\": \"the customer sends a GET request to /orders/{order_id}\",\n    \"then\": \"the service shall return HTTP 401 with an appropriate error message\"\n  },\n  {\n    \"given\": \"an authenticated customer with customer_id '123'\",\n    \"when\": \"the customer sends a GET request to /orders/{order_id} with an invalid order_id format\",\n    \"then\": \"the service shall return HTTP 400 with an appropriate error message\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 110,
+  "outputTokens": 419,
+  "totalTokens": 529
+ },
+ "metrics": {
+  "latencyMs": 2634
+ }
+}

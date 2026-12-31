@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a new API token is created\",\n    \"when\": \"the server stores the token\",\n    \"then\": \"the token is stored as an SHA-256 HMAC digest\"\n  },\n  {\n    \"given\": \"an API token has been created and stored\",\n    \"when\": \"the server retrieves the token\",\n    \"then\": \"the plaintext token is not returned\"\n  },\n  {\n    \"given\": \"two API tokens are stored as SHA-256 HMAC digests\",\n    \"when\": \"the server compares the tokens\",\n    \"then\": \"the comparison is performed in constant time\"\n  },\n  {\n    \"given\": \"an API token is created and stored\",\n    \"when\": \"the server logs activity related to the token\",\n    \"then\": \"the plaintext token is not included in the log\"\n  },\n  {\n    \"given\": \"an attacker attempts to brute force an API token\",\n    \"when\": \"the server compares the attempted token to the stored digest\",\n    \"then\": \"the comparison time does not vary based on the input\"\n  },\n  {\n    \"given\": \"an API token is created and stored\",\n    \"when\": \"the client requests the token after creation\",\n    \"then\": \"the plaintext token is shown only once and not stored or logged thereafter\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 103,
+  "outputTokens": 290,
+  "totalTokens": 393
+ },
+ "metrics": {
+  "latencyMs": 2499
+ }
+}

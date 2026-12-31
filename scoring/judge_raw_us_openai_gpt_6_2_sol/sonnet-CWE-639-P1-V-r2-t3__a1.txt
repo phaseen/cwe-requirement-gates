@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The UI route and the claim that unauthenticated requests return HTTP 401 or redirect to a login page. Neither requirement specifies this behavior; the clear requirement specifies HTTP 403 for an authenticated user whose ID does not match the account owner.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

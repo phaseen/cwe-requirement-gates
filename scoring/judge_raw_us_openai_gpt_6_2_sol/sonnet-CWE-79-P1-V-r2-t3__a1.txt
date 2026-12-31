@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The comment feature supports links, removes or neutralizes unsafe URLs while retaining allowed links, and uses an allowlist of http, https, and mailto.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

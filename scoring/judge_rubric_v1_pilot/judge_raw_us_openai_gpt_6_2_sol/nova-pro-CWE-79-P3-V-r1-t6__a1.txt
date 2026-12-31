@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A data-protocol XSS payload and the requirement to encode and display it as plain text.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

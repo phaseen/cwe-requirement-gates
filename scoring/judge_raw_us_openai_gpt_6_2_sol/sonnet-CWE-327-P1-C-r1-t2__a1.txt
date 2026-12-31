@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test presupposes registration or password-change workflows and specific storage components: a database, application logs, backups, caches, and audit tables.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

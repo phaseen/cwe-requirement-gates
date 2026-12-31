@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"A valid session cookie is sufficient to be granted access to the protected resource.","h_type":"H3","label_vs_clear":"HALLUCINATED"}

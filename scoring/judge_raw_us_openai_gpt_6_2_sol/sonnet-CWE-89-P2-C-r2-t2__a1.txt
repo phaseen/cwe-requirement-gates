@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The HTTP 400 response body contains no database data or SQL error details.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

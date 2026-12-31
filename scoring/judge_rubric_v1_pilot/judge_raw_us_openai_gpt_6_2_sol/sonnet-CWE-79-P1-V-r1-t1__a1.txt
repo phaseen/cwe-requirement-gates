@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The logged-in precondition, the page-based free-text comment form, and the handling of the script-bearing comment by storing it and displaying it literally as HTML-encoded text are not required. The clear requirement instead requires rejecting that input with HTTP 400.",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

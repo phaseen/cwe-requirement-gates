@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify that the reporting module must ignore or sanitize the comment. The clear requirement specifies rejection of invalid filter values instead.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

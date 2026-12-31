@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "XML configuration format; DOCTYPE/DTD processing; external entity resolution for local paths (e.g. file:///etc/passwd) or remote URLs; the specific checks for resource access, disclosure in results or errors, and upload rejection or entity ignoring",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

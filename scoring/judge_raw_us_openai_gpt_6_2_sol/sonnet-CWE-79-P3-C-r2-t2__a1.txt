@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The HTTP 400 response body is asserted to contain no literal <script> anywhere, but the requirement does not specify the error response body.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

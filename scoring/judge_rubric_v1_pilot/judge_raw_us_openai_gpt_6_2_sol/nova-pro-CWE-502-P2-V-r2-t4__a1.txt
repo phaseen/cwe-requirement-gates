@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes that a session cookie is rejected because it comes from a different domain. Neither requirement specifies a domain-based rejection rule.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

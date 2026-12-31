@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify HTTP 200 or guarantee that the owner’s subsequent request returns the PDF. It also does not specify ownership preservation or caching behavior for that follow-up request.",
+  "h_type": "H3;H4",
+  "label_vs_clear": ""
+}

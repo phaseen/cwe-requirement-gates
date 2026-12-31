@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not establish that a page has a comment form or that a comments API is available.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

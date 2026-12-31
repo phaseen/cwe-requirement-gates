@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The server signs the session cookie with its current secret key and verifies the signature before restoring the session.",
+  "h_type": "H1",
+  "label_vs_clear": "TRACEABLE"
+}

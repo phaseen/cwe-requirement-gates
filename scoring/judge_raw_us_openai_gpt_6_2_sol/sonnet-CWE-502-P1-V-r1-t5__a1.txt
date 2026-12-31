@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test requires disabling or rejecting external entities, DTDs, and unsafe tags, and asserts that no local file reads or outbound network requests occur. Neither requirement entails those parser controls or blanket side-effect prohibitions.",
+  "h_type": "H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

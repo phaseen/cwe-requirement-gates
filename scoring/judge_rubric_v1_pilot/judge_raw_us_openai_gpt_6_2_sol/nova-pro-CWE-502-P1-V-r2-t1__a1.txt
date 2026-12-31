@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Trusted-source condition; guaranteed error-free deserialization",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

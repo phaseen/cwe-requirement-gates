@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The application sets a Content-Security-Policy response header that disallows inline scripts, and no CSP violation originating from the profile name is reported.",
+  "h_type": "H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

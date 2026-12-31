@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Password-change and password-reset workflows; a database record, backups, and caches; application logs and audit trails.",
+  "h_type": "H1;H4",
+  "label_vs_clear": ""
+}

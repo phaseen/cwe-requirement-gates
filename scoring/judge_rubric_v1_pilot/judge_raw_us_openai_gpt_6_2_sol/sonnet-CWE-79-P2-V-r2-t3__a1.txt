@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A profile edit page with a form for submitting the profile name is not specified or entailed by either requirement.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

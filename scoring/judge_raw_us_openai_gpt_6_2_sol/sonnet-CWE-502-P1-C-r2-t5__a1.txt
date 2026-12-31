@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The allow-list matches classes by exact fully qualified class name. The requirement specifies which classes are allowed, not how class identity is checked.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

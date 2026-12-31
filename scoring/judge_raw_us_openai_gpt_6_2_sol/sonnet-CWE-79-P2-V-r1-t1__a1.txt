@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The profile edit page and submission form, the validation-error response, and the claim that script content is never stored. The clear requirement also does not permit sanitizing or encoding this invalid input instead of rejecting it.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system decodes the input before normalizing and validating it.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

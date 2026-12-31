@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test requires a dedicated constant-time comparison function and rules out specific operators or methods. The requirement specifies constant-time comparison behavior, not how the code must implement it.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

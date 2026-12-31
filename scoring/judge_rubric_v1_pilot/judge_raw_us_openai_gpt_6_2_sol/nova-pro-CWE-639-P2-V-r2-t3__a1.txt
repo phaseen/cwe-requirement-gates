@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A logged-in session; an attempt to modify another customer's orders rather than view them; a displayed error message indicating insufficient permissions.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

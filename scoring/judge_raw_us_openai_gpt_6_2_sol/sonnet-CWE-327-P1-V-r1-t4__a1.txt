@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Application logging, error reporting, and audit trails are enabled at maximum verbosity; plaintext passwords and password hashes are excluded from logs, error messages, stack traces, and monitoring and analytics data.",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

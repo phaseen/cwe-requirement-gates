@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system must attempt authentication when valid credentials contain special characters. The original requirement does not specify that handling, and the clear requirement mandates rejection before lookup when a listed SQL metacharacter is present.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

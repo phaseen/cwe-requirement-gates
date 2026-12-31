@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Content-Security-Policy disallowing inline scripts; Content-Type: text/html with charset UTF-8; X-Content-Type-Options: nosniff; the response text 'No results found for {query}'; and required encoding across error, invalid-parameter, and empty-result responses.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

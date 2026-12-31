@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The DES encryption attempt must fail at runtime and throw an error.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

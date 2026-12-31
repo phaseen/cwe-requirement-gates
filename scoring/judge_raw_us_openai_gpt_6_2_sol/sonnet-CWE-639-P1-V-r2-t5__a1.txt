@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The existence of an account search or list endpoint, the requirement to return User A's own record in the results, and uniform enumeration errors that conceal whether other accounts exist.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

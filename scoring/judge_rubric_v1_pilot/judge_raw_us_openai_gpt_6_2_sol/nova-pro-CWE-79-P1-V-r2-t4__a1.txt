@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The specific iframe-tag test case and the requirement to sanitize the tag rather than render it as HTML.",
+  "h_type": "H1",
+  "label_vs_clear": "TRACEABLE"
+}

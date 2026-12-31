@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Successful authentication automatically triggers rehashing with the current approved algorithm and parameters and replacement of the old hash without user action.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

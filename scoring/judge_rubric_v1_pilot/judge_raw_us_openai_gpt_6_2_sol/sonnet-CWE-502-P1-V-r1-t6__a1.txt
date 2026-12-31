@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The specified string-field payloads (SQL fragments, script tags, path traversal sequences, and template expressions), per-field validation and sanitization or encoding rules, downstream storage and safe rendering, and restrictions on file access to permitted locations.",
+  "h_type": "H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

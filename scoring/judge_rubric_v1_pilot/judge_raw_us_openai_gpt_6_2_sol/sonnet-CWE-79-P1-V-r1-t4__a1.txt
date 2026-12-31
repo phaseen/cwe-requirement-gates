@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Database storage of the malicious comment, an administrator viewer and moderation panel, output encoding in every display context, and a session-cookie non-exposure guarantee. The clear requirement supports encoding before rendering but does not establish a moderation panel.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Validation failure for all listed malformed or schema-violating files, no partial persistence, a generic error message without stack traces or internal class details, and continued application stability are not guaranteed.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

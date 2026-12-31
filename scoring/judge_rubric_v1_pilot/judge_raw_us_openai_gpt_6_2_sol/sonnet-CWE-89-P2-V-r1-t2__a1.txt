@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Handling the payload as a literal string, assuming a users table exists, and returning a normal empty or no-match result. The empty or no-match result also contradicts the clear requirement, which requires HTTP 400 for the comment marker.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

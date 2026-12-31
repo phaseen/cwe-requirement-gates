@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The login endpoint accepts API request parameters, uses parameterized queries, and allows legitimate users with apostrophes in their credentials to log in successfully.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An error message is not specified by either requirement; HTTP 403 specifies a status code, not a message.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

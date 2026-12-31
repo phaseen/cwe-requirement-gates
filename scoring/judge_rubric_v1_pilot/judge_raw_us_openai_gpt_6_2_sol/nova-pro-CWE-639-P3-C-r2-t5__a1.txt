@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An empty string as a possible value for invoice.account_id",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

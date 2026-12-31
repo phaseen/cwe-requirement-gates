@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A logged-in user is on a page with a comment form and the comment field accepts free text\",\n    \"when\": \"The user submits a comment containing a script tag such as <script>alert('XSS')</script>\",\n    \"then\": \"The comment is stored and rendered as inert, HTML-encoded text, no script executes in any viewer's browser, and the literal text is displayed\"\n  },\n  {\n    \"given\": \"A comment form accepts text input and comments are displayed to other users\",\n    \"when\": \"The user submits a comment containing an HTML attribute-based payload such as <img src=x onerror=alert(1)>\",\n    \"then\": \"The payload is neutralized through output encoding or sanitization, no onerror handler is present in the rendered DOM, and no JavaScript runs when the page loads\"\n  },\n  {\n    \"given\": \"A comment containing a link is allowed and rendered as a clickable hyperlink\",\n    \"when\": \"The user submits a comment with a link using a dangerous URL scheme such as [click](javascript:alert(1)) or <a href=\\\"javascript:alert(1)\\\">\",\n    \"then\": \"The javascript: URL is removed or blocked, the link is not rendered with that scheme, and clicking the text does not execute any script\"\n  },\n  {\n    \"given\": \"A malicious comment containing an XSS payload has already been saved in the database\",\n    \"when\": \"Another user, such as an administrator, views the page or the moderation panel that lists the comment\",\n    \"then\": \"The stored payload is output-encoded in every context where it is displayed, no script executes in the victim's session, and the session cookie is not exposed\"\n  },\n  {\n    \"given\": \"The application serves the comment page with security headers and an attacker attempts to bypass filters with obfuscated payloads (mixed case, encoded characters, nested tags like <scr<script>ipt>)\",\n    \"when\": \"The attacker submits these payloads as comments and the page is loaded\",\n    \"then\": \"The payloads are not executed, a Content-Security-Policy header blocks inline scripts as a defense in depth, and the server-side sanitization handles the obfuscated input\"\n  },\n  {\n    \"given\": \"The comment API endpoint accepts JSON input and returns comments to a client that renders them dynamically\",\n    \"when\": \"A request is sent directly to the API, bypassing client-side validation, with a comment body containing <svg onload=alert(1)> and the comments are then fetched and rendered\",\n    \"then\": \"The server sanitizes or encodes the input, the API response uses the correct Content-Type (application/json), the client inserts the content as text rather than raw HTML, and no script executes\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 96,
+  "outputTokens": 858,
+  "totalTokens": 954,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 6952
+ }
+}

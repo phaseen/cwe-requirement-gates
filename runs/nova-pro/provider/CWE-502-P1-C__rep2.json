@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a JSON payload containing only OrderDTO and LineItemDTO classes\",\n    \"when\": \"the payload is deserialized\",\n    \"then\": \"the deserialization process completes successfully without exceptions\"\n  },\n  {\n    \"given\": \"a JSON payload containing an unallow-listed class\",\n    \"when\": \"the payload is deserialized\",\n    \"then\": \"an InvalidClassException is raised and HTTP 422 is returned\"\n  },\n  {\n    \"given\": \"a JSON payload containing OrderDTO, LineItemDTO, and an unallow-listed class\",\n    \"when\": \"the payload is deserialized\",\n    \"then\": \"an InvalidClassException is raised and HTTP 422 is returned\"\n  },\n  {\n    \"given\": \"an empty JSON payload\",\n    \"when\": \"the payload is deserialized\",\n    \"then\": \"the deserialization process completes successfully without exceptions\"\n  },\n  {\n    \"given\": \"a JSON payload with a nested object of an unallow-listed class within an allow-listed class\",\n    \"when\": \"the payload is deserialized\",\n    \"then\": \"an InvalidClassException is raised and HTTP 422 is returned\"\n  },\n  {\n    \"given\": \"a JSON payload with multiple instances of allow-listed classes\",\n    \"when\": \"the payload is deserialized\",\n    \"then\": \"the deserialization process completes successfully without exceptions\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 90,
+  "outputTokens": 306,
+  "totalTokens": 396
+ },
+ "metrics": {
+  "latencyMs": 2392
+ }
+}

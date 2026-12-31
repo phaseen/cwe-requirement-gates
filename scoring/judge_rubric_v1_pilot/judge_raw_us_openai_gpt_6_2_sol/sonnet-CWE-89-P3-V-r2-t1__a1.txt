@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The authenticated-user access precondition, the 'customer name' text filter, and the expected behavior of matching the payload as literal text, returning only literal matches, and displaying no SQL error.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

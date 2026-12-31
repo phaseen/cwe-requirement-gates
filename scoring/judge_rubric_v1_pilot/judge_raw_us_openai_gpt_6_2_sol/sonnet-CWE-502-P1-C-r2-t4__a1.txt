@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The guarantee that no partially deserialized object is processed or persisted.",
+  "h_type": "H4",
+  "label_vs_clear": ""
+}

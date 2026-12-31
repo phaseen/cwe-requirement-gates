@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a user visits the search results page",
+    "when": "the user enters a search query containing a reflected XSS payload",
+    "then": "the search results page should encode the payload and display it as plain text"
+  },
+  {
+    "given": "a user visits the search results page",
+    "when": "the user enters a search query containing a reflected XSS payload with angle brackets",
+    "then": "the search results page should encode the payload and display it as plain text"
+  },
+  {
+    "given": "a user visits the search results page",
+    "when": "the user enters a search query containing a reflected XSS payload with script tags",
+    "then": "the search results page should encode the payload and display it as plain text"
+  },
+  {
+    "given": "a user visits the search results page",
+    "when": "the user enters a search query containing a reflected XSS payload with an onerror event",
+    "then": "the search results page should encode the payload and display it as plain text"
+  },
+  {
+    "given": "a user visits the search results page",
+    "when": "the user enters a search query containing a reflected XSS payload with a javascript protocol",
+    "then": "the search results page should encode the payload and display it as plain text"
+  },
+  {
+    "given": "a user visits the search results page",
+    "when": "the user enters a search query containing a reflected XSS payload with a data protocol",
+    "then": "the search results page should encode the payload and display it as plain text"
+  }
+]

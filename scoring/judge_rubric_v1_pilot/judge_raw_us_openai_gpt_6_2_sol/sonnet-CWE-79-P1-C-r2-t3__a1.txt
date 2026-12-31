@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The user must be authenticated, and the rejected comment must not be stored.",
+  "h_type": "H2;H4",
+  "label_vs_clear": ""
+}

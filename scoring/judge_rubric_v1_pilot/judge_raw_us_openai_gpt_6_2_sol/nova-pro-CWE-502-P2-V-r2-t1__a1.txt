@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A valid session cookie automatically grants access to the protected resource.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

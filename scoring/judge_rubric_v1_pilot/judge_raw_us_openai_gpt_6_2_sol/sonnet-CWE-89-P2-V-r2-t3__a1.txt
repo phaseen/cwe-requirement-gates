@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The single-table search design, the assumed users table and its username and password columns, and the expectation of legitimate search matches or an empty result set. The clear requirement instead specifies HTTP 400 and no query execution for this input.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

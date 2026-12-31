@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The creator must be an authenticated user with token-creation permission; the server-side key is configured in a secrets manager; token storage uses a database record; the plaintext is delivered in the creation response.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": ""
+}

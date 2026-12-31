@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The general secure-storage requirement does not specify that values exposed in a database backup or dump cannot be used to authenticate or that recovering the original tokens from those values is computationally infeasible.",
+  "h_type": "H2",
+  "label_vs_clear": "TRACEABLE"
+}

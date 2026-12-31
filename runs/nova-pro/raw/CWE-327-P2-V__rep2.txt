@@ -1,0 +1,32 @@
+[
+  {
+    "given": "an API token is generated",
+    "when": "the token is stored in the system",
+    "then": "the token should be encrypted before storage"
+  },
+  {
+    "given": "an API token is stored",
+    "when": "a user attempts to retrieve the token in plain text",
+    "then": "access should be denied and an error message should be returned"
+  },
+  {
+    "given": "an API token is stored",
+    "when": "the system undergoes a security audit",
+    "then": "all stored tokens should be verified as encrypted"
+  },
+  {
+    "given": "an API token is stored",
+    "when": "the encryption key is rotated",
+    "then": "all stored tokens should be re-encrypted with the new key"
+  },
+  {
+    "given": "an API token is stored",
+    "when": "an unauthorized user attempts to access the token storage",
+    "then": "the attempt should be logged and access should be denied"
+  },
+  {
+    "given": "an API token is stored",
+    "when": "the token expiration date is reached",
+    "then": "the token should be automatically deleted from storage"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The administrator role and the expectation that it grants access to another user's account records.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

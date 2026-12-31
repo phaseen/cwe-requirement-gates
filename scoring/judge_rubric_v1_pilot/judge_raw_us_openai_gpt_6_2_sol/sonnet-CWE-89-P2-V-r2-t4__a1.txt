@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The specific malformed input with unbalanced quotes and punctuation; the generic error or empty result; and the requirement to suppress stack traces, SQL statements, table names, and database engine details.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

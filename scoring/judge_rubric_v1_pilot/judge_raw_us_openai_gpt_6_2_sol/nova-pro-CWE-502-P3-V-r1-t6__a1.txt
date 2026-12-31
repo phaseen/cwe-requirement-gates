@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The expectation that special characters are correctly interpreted and processed without errors.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

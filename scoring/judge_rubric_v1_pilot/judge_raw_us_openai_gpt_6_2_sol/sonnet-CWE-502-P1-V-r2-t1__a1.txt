@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Authenticated user with import permission; a data file in an expected format (e.g., JSON) and schema with allowed fields and valid types; successful deserialization into expected typed objects; field-level whitelisting; logging the successful import",
+  "h_type": "H1;H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

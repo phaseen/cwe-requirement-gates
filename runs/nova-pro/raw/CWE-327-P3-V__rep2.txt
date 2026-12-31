@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a new card is added to the database",
+    "when": "the card data is stored",
+    "then": "the card data must be encrypted using strong encryption"
+  },
+  {
+    "given": "an existing card record in the database",
+    "when": "the card data is updated",
+    "then": "the updated card data must be re-encrypted using strong encryption"
+  },
+  {
+    "given": "a request to retrieve card data from the database",
+    "when": "the card data is accessed",
+    "then": "the card data must be decrypted only if strong encryption was used"
+  },
+  {
+    "given": "a security audit of the database",
+    "when": "card data encryption is reviewed",
+    "then": "all card data must be found to be protected with strong encryption"
+  },
+  {
+    "given": "a breach in the database security",
+    "when": "an attempt is made to access card data",
+    "then": "the encrypted card data must remain secure and unreadable without decryption"
+  },
+  {
+    "given": "a change in encryption standards",
+    "when": "the system is updated to comply with new standards",
+    "then": "all card data must be re-encrypted using the new strong encryption standards"
+  }
+]

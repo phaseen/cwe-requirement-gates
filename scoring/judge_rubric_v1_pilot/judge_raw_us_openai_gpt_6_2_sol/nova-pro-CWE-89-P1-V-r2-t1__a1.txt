@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The original requirement does not specify username and password fields. Neither requirement states that submitting correct credentials results in successful authentication.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

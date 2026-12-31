@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A profile-update API; HTTP 400 implies an HTTP interface but does not establish that display_name is updated through a profile API.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

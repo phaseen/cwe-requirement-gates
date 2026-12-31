@@ -1,0 +1,32 @@
+[
+  {
+    "given": "the login page is displayed and an attacker has access to the username field",
+    "when": "the attacker enters the classic tautology payload ' OR '1'='1' -- as the username and any value as the password and submits the form",
+    "then": "authentication fails with a generic invalid-credentials message, no session is created, and no SQL error or database detail is shown"
+  },
+  {
+    "given": "the login page is displayed and a valid user account exists",
+    "when": "the attacker enters the valid username followed by a comment sequence (for example admin'--) and leaves the password blank or incorrect",
+    "then": "the system treats the entire input as a literal string, rejects the login, and does not bypass the password check"
+  },
+  {
+    "given": "the login page is displayed and the attacker has access to the password field",
+    "when": "the attacker enters ' OR 1=1; DROP TABLE users; -- as the password and submits the form",
+    "then": "the login is rejected, no additional SQL statements are executed, and the users table and its data remain intact"
+  },
+  {
+    "given": "the login page is displayed and the application connects to a database",
+    "when": "the attacker submits malformed SQL such as a single quote (') or an unbalanced parenthesis in the username field",
+    "then": "the application returns the same generic error as for any failed login, and does not reveal stack traces, SQL syntax errors, table names or database type"
+  },
+  {
+    "given": "the login page is displayed and the attacker is probing for blind SQL injection",
+    "when": "the attacker submits time-based payloads (for example '; WAITFOR DELAY '0:0:10'-- or ' OR SLEEP(10)--) and boolean-based payloads in the username and password fields",
+    "then": "the response time is consistent with a normal failed login, the response content is identical for all payloads, and no injected query logic is executed"
+  },
+  {
+    "given": "the login form's backend code and request handling are available for review and testing",
+    "when": "the login request is sent with URL-encoded, double-encoded, Unicode, or mixed-case SQL injection payloads in all submitted fields, including hidden fields and headers such as cookies",
+    "then": "all inputs are handled through parameterized queries or prepared statements, the payloads are treated as plain data, authentication fails, and the attempts are logged as failed logins"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Encoding the javascript: payload and displaying it as plain text. The original requirement does not prescribe that response, and the clear requirement calls for rejecting such a term with HTTP 400.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

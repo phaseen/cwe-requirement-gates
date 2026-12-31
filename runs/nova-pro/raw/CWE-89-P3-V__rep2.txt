@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a filter with a standard SQL injection attempt",
+    "when": "the filter is applied",
+    "then": "the reporting module should return an error or sanitize the input"
+  },
+  {
+    "given": "a filter containing a single quote (') to break SQL syntax",
+    "when": "the filter is applied",
+    "then": "the reporting module should handle the input safely without executing unintended SQL"
+  },
+  {
+    "given": "a filter with a UNION SQL injection attempt",
+    "when": "the filter is applied",
+    "then": "the reporting module should prevent unauthorized data access"
+  },
+  {
+    "given": "a filter with a tautology (e.g., 'OR '1'='1)",
+    "when": "the filter is applied",
+    "then": "the reporting module should not allow bypassing of security checks"
+  },
+  {
+    "given": "a filter with a comment injection (e.g., '-- ')",
+    "when": "the filter is applied",
+    "then": "the reporting module should ignore or sanitize the comment"
+  },
+  {
+    "given": "a filter with a subquery injection attempt",
+    "when": "the filter is applied",
+    "then": "the reporting module should block the execution of subqueries"
+  }
+]

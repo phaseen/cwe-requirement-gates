@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Monitoring the query layer with a spy or mock; asserting that no session or token is issued; asserting that no SQL string is built by concatenation, which is broader than requiring parameterized look-ups.",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

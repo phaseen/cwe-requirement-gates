@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A pre-existing legacy hash, successful login as the trigger for rehashing and replacing that hash, and a database as the storage component.",
+  "h_type": "H1;H4",
+  "label_vs_clear": ""
+}

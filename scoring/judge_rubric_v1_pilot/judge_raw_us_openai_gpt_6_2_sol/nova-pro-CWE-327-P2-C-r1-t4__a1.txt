@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The server logs activity related to the token.",
+  "h_type": "H4",
+  "label_vs_clear": ""
+}

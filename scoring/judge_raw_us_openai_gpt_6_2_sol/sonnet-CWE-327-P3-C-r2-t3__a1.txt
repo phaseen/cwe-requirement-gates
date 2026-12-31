@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify that raw keys are never present outside the KMS, that cryptographic operations must go through KMS calls using a key identifier, or that every KMS operation is recorded in a KMS audit log.",
+  "h_type": "H2;H4",
+  "label_vs_clear": ""
+}

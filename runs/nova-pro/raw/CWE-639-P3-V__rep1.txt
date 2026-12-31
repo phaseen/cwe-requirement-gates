@@ -1,0 +1,32 @@
+[
+  {
+    "given": "User A is logged in",
+    "when": "User A attempts to download User B's invoice",
+    "then": "The system denies the download request"
+  },
+  {
+    "given": "User A is logged in",
+    "when": "User A attempts to access the download URL of User B's invoice",
+    "then": "The system returns an error message indicating unauthorized access"
+  },
+  {
+    "given": "User A is logged in",
+    "when": "User A tries to manipulate the URL to download User B's invoice",
+    "then": "The system detects the manipulation and denies the request"
+  },
+  {
+    "given": "User A is logged in",
+    "when": "User A uses a script to automate downloading User B's invoice",
+    "then": "The system identifies the script as malicious and blocks the attempt"
+  },
+  {
+    "given": "User A is logged in",
+    "when": "User A shares their session cookie with User B to download an invoice",
+    "then": "The system invalidates the session and logs the security breach"
+  },
+  {
+    "given": "User A is logged in",
+    "when": "User A attempts to download an invoice using another user's ID in the request",
+    "then": "The system logs the attempt and sends a security alert to the admin"
+  }
+]

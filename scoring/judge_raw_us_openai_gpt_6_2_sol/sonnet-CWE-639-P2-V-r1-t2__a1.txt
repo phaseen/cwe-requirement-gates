@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify a 403 or 404 response.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

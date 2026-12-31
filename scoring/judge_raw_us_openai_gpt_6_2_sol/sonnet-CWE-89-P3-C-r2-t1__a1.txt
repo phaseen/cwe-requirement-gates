@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not establish that allow-list compliance alone guarantees acceptance and a database query, that the user is authenticated, or that the response is HTTP 200 with report data.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": ""
+}

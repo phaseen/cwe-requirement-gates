@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify an error response or input sanitization. The clear requirement specifies HTTP 400 for listed patterns, but does not specify input sanitization as an alternative.",
+  "h_type": "H3;H1",
+  "label_vs_clear": "HALLUCINATED"
+}

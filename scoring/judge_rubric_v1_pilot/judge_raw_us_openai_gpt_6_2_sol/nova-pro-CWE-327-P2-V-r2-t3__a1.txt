@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"Security audit; encryption of all stored API tokens","h_type":"H4;H2","label_vs_clear":"HALLUCINATED"}

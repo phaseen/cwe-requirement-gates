@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes the user is authenticated; the requirement does not specify an authentication precondition.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

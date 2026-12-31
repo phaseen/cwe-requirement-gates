@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A logged-in user is on a page with a comment form and the comment field accepts free text\",\n    \"when\": \"The user submits a comment containing a script tag such as <script>alert('XSS')</script>\",\n    \"then\": \"The comment is saved and displayed as inert, HTML-encoded text, no script executes in any viewer's browser, and no alert dialog appears\"\n  },\n  {\n    \"given\": \"A comment is already stored and displayed on a page\",\n    \"when\": \"A comment containing an HTML attribute-based payload such as <img src=x onerror=alert(1)> is submitted and the page is rendered for another user\",\n    \"then\": \"The payload is output-encoded or sanitized so no img element with an onerror handler is created in the DOM and no JavaScript runs\"\n  },\n  {\n    \"given\": \"The comment feature allows users to include links in their comments\",\n    \"when\": \"A user submits a comment with a link using a dangerous URL scheme such as [click](javascript:alert(1)) or <a href=\\\"javascript:alert(1)\\\">click</a>\",\n    \"then\": \"The javascript: URL is removed or neutralized, only allowed schemes (http, https, mailto) are kept, and clicking the link does not execute script\"\n  },\n  {\n    \"given\": \"The application accepts comments through both the web form and the REST API endpoint\",\n    \"when\": \"A client sends a comment via the API with a JSON body containing encoded or obfuscated XSS payloads such as %3Cscript%3E, &#x3C;script&#x3E;, or mixed-case <ScRiPt>\",\n    \"then\": \"The payload is handled the same as in the web form: it is validated, sanitized, or encoded on output, and is never rendered as executable markup in any client\"\n  },\n  {\n    \"given\": \"The application sends a Content-Security-Policy header that disallows inline scripts and restricts script sources\",\n    \"when\": \"A page containing user comments is loaded and a stored comment contains an inline script or an event handler attribute\",\n    \"then\": \"The response includes the CSP header, the browser blocks any inline script execution, and no script runs even if the payload were to reach the DOM\"\n  },\n  {\n    \"given\": \"A comment is displayed in multiple contexts, such as the comment list, an edit form's prefilled textarea, an email notification, and a JSON response\",\n    \"when\": \"A comment containing the payload \\\"><script>alert(1)</script> or </textarea><script>alert(1)</script> is viewed or edited in each context\",\n    \"then\": \"The content is encoded appropriately for each context (HTML body, attribute, textarea, JSON, email), the markup is not broken out of, and no script executes in any context\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 96,
+  "outputTokens": 873,
+  "totalTokens": 969,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 6777
+ }
+}

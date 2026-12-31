@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The assumed users table is specified by neither requirement. The username field is specified only by the clear requirement.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

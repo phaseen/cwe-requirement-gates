@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An error message indicating insufficient permissions is displayed.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

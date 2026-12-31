@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify an XML or YAML upload endpoint, parser expansion and depth limits, rejection of files with nested expansions without exhausting memory or CPU, or continued responsiveness to other requests. The clear requirement specifies YAML but not XML, and its type-tag rejection rule does not entail the asserted expansion controls or resource guarantees.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

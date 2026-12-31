@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test expects the system to successfully deserialize a JSON payload containing multiple instances. The requirement specifies which classes may be deserialized, but does not guarantee support for that payload format or structure.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

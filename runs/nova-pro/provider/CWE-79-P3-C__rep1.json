@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a search term containing '<'\",\n    \"when\": \"the search term is submitted\",\n    \"then\": \"the server rejects the request with HTTP 400\"\n  },\n  {\n    \"given\": \"a search term containing '>'\",\n    \"when\": \"the search term is submitted\",\n    \"then\": \"the server rejects the request with HTTP 400\"\n  },\n  {\n    \"given\": \"a search term containing 'javascript:'\",\n    \"when\": \"the search term is submitted\",\n    \"then\": \"the server rejects the request with HTTP 400\"\n  },\n  {\n    \"given\": \"a valid search term\",\n    \"when\": \"the search term is submitted\",\n    \"then\": \"the echoed search term on the results page is HTML-entity encoded\"\n  },\n  {\n    \"given\": \"a valid search term\",\n    \"when\": \"the results page is loaded\",\n    \"then\": \"the header 'Content-Security-Policy: script-src \\'self\\'' is present\"\n  },\n  {\n    \"given\": \"a search term containing mixed valid and invalid characters (e.g., 'valid<term')\",\n    \"when\": \"the search term is submitted\",\n    \"then\": \"the server rejects the request with HTTP 400\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 111,
+  "outputTokens": 285,
+  "totalTokens": 396
+ },
+ "metrics": {
+  "latencyMs": 1590
+ }
+}

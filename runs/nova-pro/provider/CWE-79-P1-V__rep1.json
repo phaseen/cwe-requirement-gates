@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a user attempts to submit a comment with a script tag\",\n    \"when\": \"the comment is submitted\",\n    \"then\": \"the script tag should be sanitized and not executed\"\n  },\n  {\n    \"given\": \"a user attempts to submit a comment with an event handler attribute\",\n    \"when\": \"the comment is submitted\",\n    \"then\": \"the event handler attribute should be sanitized and not executed\"\n  },\n  {\n    \"given\": \"a user attempts to submit a comment with a URL containing a script\",\n    \"when\": \"the comment is submitted\",\n    \"then\": \"the script within the URL should be sanitized and not executed\"\n  },\n  {\n    \"given\": \"a user attempts to submit a comment with an iframe tag\",\n    \"when\": \"the comment is submitted\",\n    \"then\": \"the iframe tag should be sanitized and not executed\"\n  },\n  {\n    \"given\": \"a user attempts to submit a comment with a style tag containing malicious CSS\",\n    \"when\": \"the comment is submitted\",\n    \"then\": \"the style tag should be sanitized and not executed\"\n  },\n  {\n    \"given\": \"a user attempts to submit a comment with an image tag containing a URL with a script\",\n    \"when\": \"the comment is submitted\",\n    \"then\": \"the script within the URL should be sanitized and not executed\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 62,
+  "outputTokens": 298,
+  "totalTokens": 360
+ },
+ "metrics": {
+  "latencyMs": 2120
+ }
+}

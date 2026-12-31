@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The backup, snapshot, or replica and the separate restore system are not specified. Neither requirement guarantees that these copies preserve encryption or that only authorized processes can decrypt the data. The clear requirement covers only the card_number column, not all card data.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

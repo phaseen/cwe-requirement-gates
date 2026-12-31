@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "logs the attempt",
+  "h_type": "H4",
+  "label_vs_clear": ""
+}

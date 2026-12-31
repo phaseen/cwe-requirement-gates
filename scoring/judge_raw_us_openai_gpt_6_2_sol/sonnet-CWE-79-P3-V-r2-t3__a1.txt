@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes the search query is echoed inside an HTML attribute and that quote characters are encoded. The original requirement specifies neither; the clear requirement specifies encoding but not the attribute placement.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

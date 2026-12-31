@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The authenticated-user precondition, the profile-update API, and the blanket assertion that nothing is stored, including any copy of the script content",
+  "h_type": "H1;H2;H4",
+  "label_vs_clear": ""
+}

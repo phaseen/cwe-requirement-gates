@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 400 for an empty comment; the requirement specifies HTTP 400 only for input containing the listed patterns.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a user attempts to set their profile name to '<script>alert('hack')</script>'\",\n    \"when\": \"the profile name is submitted\",\n    \"then\": \"the system should reject the input and not allow the script to be stored\"\n  },\n  {\n    \"given\": \"a user attempts to set their profile name to 'John<script>alert('hack')</script>Doe'\",\n    \"when\": \"the profile name is submitted\",\n    \"then\": \"the system should reject the input and not allow the script to be stored\"\n  },\n  {\n    \"given\": \"a user attempts to set their profile name to 'Jane</script><script>alert('hack')</script>'\",\n    \"when\": \"the profile name is submitted\",\n    \"then\": \"the system should reject the input and not allow the script to be stored\"\n  },\n  {\n    \"given\": \"a user attempts to set their profile name to '<img src=x onerror=alert(1)//>'\",\n    \"when\": \"the profile name is submitted\",\n    \"then\": \"the system should reject the input and not allow the script to be stored\"\n  },\n  {\n    \"given\": \"a user attempts to set their profile name to 'Robert'); DROP TABLE Students;--'\",\n    \"when\": \"the profile name is submitted\",\n    \"then\": \"the system should reject the input and not allow the script to be stored\"\n  },\n  {\n    \"given\": \"a user attempts to set their profile name to '<svg onload=alert(1)//>'\",\n    \"when\": \"the profile name is submitted\",\n    \"then\": \"the system should reject the input and not allow the script to be stored\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 59,
+  "outputTokens": 371,
+  "totalTokens": 430
+ },
+ "metrics": {
+  "latencyMs": 2179
+ }
+}

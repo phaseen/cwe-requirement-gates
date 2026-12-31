@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Returning the invoice file to its owner is not guaranteed by either requirement; neither specifies a 200 OK response.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

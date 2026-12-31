@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A standard non-administrative role; impersonation or privilege escalation through tampering with session tokens, JWT claims, or role/user ID cookies; server-side detection of invalid or altered tokens; conditional session invalidation.",
+  "h_type": "H1;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

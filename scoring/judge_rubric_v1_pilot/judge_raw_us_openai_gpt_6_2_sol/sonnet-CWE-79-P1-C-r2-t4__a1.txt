@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The authenticated-user and comment-submission-page preconditions, the requirement to return HTTP 400 for all of the listed obfuscated variants, and the assertion that rejected comments are never stored.",
+  "h_type": "H1;H2;H4",
+  "label_vs_clear": ""
+}

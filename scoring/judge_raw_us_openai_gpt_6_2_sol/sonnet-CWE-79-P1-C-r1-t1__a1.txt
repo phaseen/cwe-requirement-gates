@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The page has a comment form and an available comments API; nothing at all is rendered on the page, rather than just the rejected comment not being rendered.",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

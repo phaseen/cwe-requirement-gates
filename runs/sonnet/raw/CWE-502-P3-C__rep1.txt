@@ -1,0 +1,32 @@
+[
+  {
+    "given": "an authenticated user with access to the configuration upload endpoint and a valid YAML file containing only nested maps, lists, strings, integers, floats and booleans",
+    "when": "the user uploads the file",
+    "then": "the server parses it with the safe loader, constructs only plain maps, lists, strings, numbers and booleans, and returns a success response (HTTP 200 or 201)"
+  },
+  {
+    "given": "a YAML file containing the tag '!!python/object/apply:os.system [\"touch /tmp/pwned\"]'",
+    "when": "the user uploads the file to the configuration upload endpoint",
+    "then": "the server rejects the upload with HTTP 422 and the message 'unsupported type tag', and the file /tmp/pwned is not created, which shows that no code was executed"
+  },
+  {
+    "given": "a YAML file in which a language-specific tag such as '!!python/object:module.Class' or '!!java.lang.ProcessBuilder' appears on a deeply nested value, inside a list under a map key",
+    "when": "the user uploads the file",
+    "then": "the server rejects the whole file with HTTP 422 and the message 'unsupported type tag', does not instantiate any object, and does not store or apply any part of the configuration"
+  },
+  {
+    "given": "a YAML file that uses other language-specific tags, such as '!!python/name:os.system', '!!python/module:os', '!!ruby/object:Gem::Installer' and '!!js/function'",
+    "when": "each file is uploaded separately",
+    "then": "every upload is rejected with HTTP 422 and the message 'unsupported type tag', and no class, function or module is resolved or loaded"
+  },
+  {
+    "given": "a YAML file that uses anchors and aliases for ordinary data, plus standard scalar values such as quoted strings, 'true', 'false', '42' and '3.14'",
+    "when": "the user uploads the file",
+    "then": "the file is parsed successfully, the values are returned as the matching string, boolean, integer and float types, and no rejection occurs because no language-specific tag is present"
+  },
+  {
+    "given": "a rejected upload caused by a '!!python/object' tag, and the application's logs and response handling",
+    "when": "the server builds the error response and writes the log entry",
+    "then": "the response body contains only the message 'unsupported type tag' with no stack trace, class names or file contents, the content-type is correct, and no partially parsed configuration persists in storage or in the running application state"
+  }
+]

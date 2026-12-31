@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Denial based on an invalid method and receipt of an error message",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

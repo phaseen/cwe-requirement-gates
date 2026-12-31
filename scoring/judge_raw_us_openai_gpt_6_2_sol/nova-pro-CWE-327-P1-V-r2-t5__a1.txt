@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Generating and sending a temporary password during reset, requiring secure transmission, and requiring the temporary password to expire after a short period.",
+  "h_type": "H4;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

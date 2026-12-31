@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"an API token is generated\",\n    \"when\": \"the token is stored in the system\",\n    \"then\": \"the token should be encrypted before storage\"\n  },\n  {\n    \"given\": \"an API token is stored\",\n    \"when\": \"a user attempts to retrieve the token in plain text\",\n    \"then\": \"access should be denied and an error message should be returned\"\n  },\n  {\n    \"given\": \"an API token is stored\",\n    \"when\": \"the system undergoes a security audit\",\n    \"then\": \"all stored tokens should be verified as encrypted\"\n  },\n  {\n    \"given\": \"an API token is stored\",\n    \"when\": \"the encryption key is rotated\",\n    \"then\": \"all stored tokens should be re-encrypted with the new key\"\n  },\n  {\n    \"given\": \"an API token is stored\",\n    \"when\": \"an unauthorized user attempts to access the token storage\",\n    \"then\": \"the attempt should be logged and access should be denied\"\n  },\n  {\n    \"given\": \"an API token is stored\",\n    \"when\": \"the token expiration date is reached\",\n    \"then\": \"the token should be automatically deleted from storage\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 57,
+  "outputTokens": 264,
+  "totalTokens": 321
+ },
+ "metrics": {
+  "latencyMs": 1633
+ }
+}

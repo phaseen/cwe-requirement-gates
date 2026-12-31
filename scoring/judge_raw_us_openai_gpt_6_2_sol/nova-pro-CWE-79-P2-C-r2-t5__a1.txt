@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test expects a display_name containing HTML tags to be rendered as HTML entities, but the tag delimiters are disallowed and require HTTP 400. Encoding applies only to stored values.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

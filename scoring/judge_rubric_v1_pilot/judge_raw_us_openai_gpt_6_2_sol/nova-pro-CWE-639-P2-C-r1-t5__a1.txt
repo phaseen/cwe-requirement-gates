@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Unauthenticated customer as the test precondition; HTTP 401; error message in the response body",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

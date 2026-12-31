@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Echoing the query in a heading formatted as 'Results for: {query}' and HTML-entity encoding the quote and angle brackets in the response.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

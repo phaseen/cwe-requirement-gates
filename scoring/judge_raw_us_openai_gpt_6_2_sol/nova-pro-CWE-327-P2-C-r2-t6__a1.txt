@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The stored token digest is updated to use the new key after the server-side HMAC key changes.",
+  "h_type": "H4",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A storage policy that forbids storing the submitted value; preventing script injection does not require this.",
+  "h_type": "H2",
+  "label_vs_clear": "TRACEABLE"
+}

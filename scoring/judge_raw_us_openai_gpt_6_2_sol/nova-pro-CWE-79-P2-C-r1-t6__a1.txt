@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The server trims leading or trailing spaces; the requirement permits spaces but does not specify trimming.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

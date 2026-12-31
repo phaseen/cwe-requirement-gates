@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The specific PAN, cardholder-name, and expiry-date fields, the application submission path, and direct inspection of database tables or files using administrative access are not specified.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A JSON comment API, client-side validation, dynamic client rendering, server-side sanitization or encoding of the input, an application/json response Content-Type, and client-side insertion as text rather than raw HTML.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

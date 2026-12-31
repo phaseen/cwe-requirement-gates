@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A dedicated profile edit page is not stated or entailed by either requirement.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

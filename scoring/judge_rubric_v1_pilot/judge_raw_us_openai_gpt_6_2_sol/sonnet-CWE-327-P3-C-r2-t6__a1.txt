@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A separately configurable encryption service with attacker-controlled or legacy settings, refusal to start as an enforcement behavior, and security-error logging.",
+  "h_type": "H1;H3;H4",
+  "label_vs_clear": ""
+}

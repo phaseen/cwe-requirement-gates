@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The PUT /accounts endpoint and the accountId field in a request body or query parameter are not specified; the requirement also does not specify that the rejection response contains no information about User B's account.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The search query is reflected in a JavaScript context (an inline script variable or JSON data block), the system uses JavaScript escaping or safe JSON serialization, and the script block cannot be terminated early. Neither requirement specifies this response context or these guarantees.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

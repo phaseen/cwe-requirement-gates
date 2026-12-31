@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"The requirement does not guarantee that a metacharacter-free request reaches the query layer or that valid credentials result in a successful login.","h_type":"H3","label_vs_clear":""}

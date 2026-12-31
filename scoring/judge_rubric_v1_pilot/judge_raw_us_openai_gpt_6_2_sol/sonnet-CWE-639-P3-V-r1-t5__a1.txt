@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An invoice ID in the URL; a separate client-supplied user ID or customer ID in the query string, body, or header; and the specific mechanism of ignoring those parameters and relying on session identity. The clear requirement specifies the URL invoice ID and authenticated account check, but not the separate ownership parameters, how they are handled, or a session-based mechanism.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

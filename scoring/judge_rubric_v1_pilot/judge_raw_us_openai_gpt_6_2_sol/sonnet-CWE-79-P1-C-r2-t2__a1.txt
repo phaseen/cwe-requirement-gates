@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The user is authenticated and submits through a page with a comment submission endpoint; the rejected comment is not stored.",
+  "h_type": "H1;H2;H4",
+  "label_vs_clear": ""
+}

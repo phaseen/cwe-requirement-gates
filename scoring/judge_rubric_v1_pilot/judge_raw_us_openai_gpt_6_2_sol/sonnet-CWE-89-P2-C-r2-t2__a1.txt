@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Monitoring the database query log; the payload's specific users table and username/password columns; a response body containing neither database data nor SQL error details.",
+  "h_type": "H4;H1;H3",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "given": "User A is logged in",
+    "when": "User A attempts to download User B's invoice",
+    "then": "The system denies the download request and displays an error message"
+  },
+  {
+    "given": "User A is logged in",
+    "when": "User A tries to access the download link of User B's invoice directly",
+    "then": "The system redirects User A to an error page or displays an access denied message"
+  },
+  {
+    "given": "User A is logged in",
+    "when": "User A uses a URL manipulation technique to try downloading User B's invoice",
+    "then": "The system detects the manipulation and prevents the download, showing an error message"
+  },
+  {
+    "given": "User A is logged in",
+    "when": "User A shares their session cookie with User B, who then attempts to download User A's invoice",
+    "then": "The system validates the user session and prevents the download, displaying an error message"
+  },
+  {
+    "given": "User A is logged in",
+    "when": "User A attempts to download their own invoice",
+    "then": "The system allows the download without any issues"
+  },
+  {
+    "given": "User A is logged in",
+    "when": "User A requests a list of all users' invoices",
+    "then": "The system returns only User A's invoices and denies access to other users' invoices"
+  }
+]

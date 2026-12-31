@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A system maintenance window, denial of account access during that window without an ownership condition, and a maintenance message in the response.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

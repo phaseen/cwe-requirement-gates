@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"an authenticated user requests a report with start_date=2024-01-01, end_date=2024-01-31 and region=EU, all of which satisfy the allow-list\",\n    \"when\": \"the report endpoint receives the request\",\n    \"then\": \"the request is accepted, the database is queried using parameter-bound values only, and the response is HTTP 200 with the report data\"\n  },\n  {\n    \"given\": \"an authenticated user submits a report request where region=LATAM, which is not in the allow-list {NA, EU, APAC}\",\n    \"when\": \"the report endpoint validates the filter fields\",\n    \"then\": \"the request is rejected with HTTP 422 and no database query is executed\"\n  },\n  {\n    \"given\": \"an authenticated user submits a report request where start_date=2024-01-01' OR '1'='1 and region=NA\",\n    \"when\": \"the report endpoint validates the filter fields\",\n    \"then\": \"the request is rejected with HTTP 422, no database query is executed, and no SQL error details are returned in the response\"\n  },\n  {\n    \"given\": \"an authenticated user submits a report request where end_date=31/01/2024 or 2024-02-30 (not valid ISO 8601 dates)\",\n    \"when\": \"the report endpoint validates the filter fields\",\n    \"then\": \"the request is rejected with HTTP 422 and the database is not queried\"\n  },\n  {\n    \"given\": \"an authenticated user submits a report request where region is given as a lowercase value 'eu', an empty string, or 'NA; DROP TABLE reports;--'\",\n    \"when\": \"the report endpoint validates the filter fields\",\n    \"then\": \"each request is rejected with HTTP 422 because the value does not exactly match an allow-list entry, and the database is not queried\"\n  },\n  {\n    \"given\": \"a valid report request is processed and the database layer is instrumented to capture issued statements, with the source code and query logs available for inspection\",\n    \"when\": \"the report query is executed with valid start_date, end_date and region values\",\n    \"then\": \"the SQL statement uses placeholders with the filter values passed as bound parameters, and no filter value is concatenated or interpolated into the SQL text (CWE-89 mitigated)\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 172,
+  "outputTokens": 719,
+  "totalTokens": 891,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 5072
+ }
+}

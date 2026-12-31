@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A logged-in user is on the profile edit page\",\n    \"when\": \"They enter a display name containing a script tag such as <script>alert('XSS')</script> and submit the form\",\n    \"then\": \"The input is rejected with a validation error, or the special characters are sanitized or encoded, and no script is stored or executed\"\n  },\n  {\n    \"given\": \"A user has saved a profile name containing characters like < > \\\" ' &\",\n    \"when\": \"Another user views the profile page, comments, or search results where that name is displayed\",\n    \"then\": \"The name is output HTML-encoded and displayed as literal text, and no script executes in the viewer's browser\"\n  },\n  {\n    \"given\": \"A user is on the profile edit page\",\n    \"when\": \"They enter a name containing an HTML event handler payload such as <img src=x onerror=alert(1)> and submit\",\n    \"then\": \"The payload is rejected or neutralized, no HTML element is created from the name, and the onerror handler never fires\"\n  },\n  {\n    \"given\": \"A user is on the profile edit page\",\n    \"when\": \"They enter a name using obfuscated payloads such as JaVaScRiPt:alert(1), URL-encoded or HTML-entity-encoded script tags, or Unicode lookalike characters\",\n    \"then\": \"The server-side validation and encoding handle the input after normalization, and no script is executed on any page showing the name\"\n  },\n  {\n    \"given\": \"An attacker bypasses client-side validation by sending a direct API request (for example, PUT /api/profile) with a name field containing <script>alert(1)</script>\",\n    \"when\": \"The server processes the request\",\n    \"then\": \"The server enforces validation, returns a 400-level error or sanitizes the value, and the malicious payload is not persisted in the database\"\n  },\n  {\n    \"given\": \"The application sets a Content-Security-Policy header that disallows inline scripts, and a profile name containing an injection payload was submitted\",\n    \"when\": \"Any page that renders the profile name is loaded in a browser\",\n    \"then\": \"No inline script runs, the name appears as inert text, and no CSP violation originating from the profile name is reported\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 90,
+  "outputTokens": 699,
+  "totalTokens": 789,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 5109
+ }
+}

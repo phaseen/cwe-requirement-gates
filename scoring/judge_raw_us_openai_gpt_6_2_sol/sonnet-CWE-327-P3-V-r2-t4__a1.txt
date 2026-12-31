@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify that direct queries return only ciphertext or that access attempts are logged.",
+  "h_type": "H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

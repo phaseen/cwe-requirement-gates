@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Password submission over the network during registration, login, or password changes; TLS-only transmission; rejection or HTTPS redirection of HTTP requests; exclusion of passwords from URLs, query strings, and browser-cached responses.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Encoding and displaying the angle-bracket payload as plain text. The original requirement does not prescribe that response, and the clear requirement specifies HTTP 400 rejection for terms containing angle brackets.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

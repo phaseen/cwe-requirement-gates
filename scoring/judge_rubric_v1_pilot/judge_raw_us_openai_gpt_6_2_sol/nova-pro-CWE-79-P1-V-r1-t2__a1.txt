@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"The event-handler attribute as a specific input and sanitization of that attribute as the required handling.","h_type":"","label_vs_clear":"HALLUCINATED"}

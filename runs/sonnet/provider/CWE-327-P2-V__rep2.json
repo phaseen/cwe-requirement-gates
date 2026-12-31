@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user generates a new API token through the application\",\n    \"when\": \"The token is persisted to the database\",\n    \"then\": \"Only a salted cryptographic hash (or an encrypted value using a managed key) is stored, and the plaintext token is not present in any database column\"\n  },\n  {\n    \"given\": \"A new API token has just been created and displayed to the user once\",\n    \"when\": \"The user leaves the creation page and later views their token settings\",\n    \"then\": \"The full token value is not shown again; only a masked identifier (e.g., the last four characters) is displayed\"\n  },\n  {\n    \"given\": \"The application is running and processing API requests with token authentication\",\n    \"when\": \"Application logs, error messages, and monitoring output are inspected\",\n    \"then\": \"No full API token values appear in any log, stack trace, or error response\"\n  },\n  {\n    \"given\": \"A client application needs to send an API token to the server\",\n    \"when\": \"The client makes a request over plain HTTP instead of HTTPS\",\n    \"then\": \"The request is rejected or redirected to HTTPS, and the token is never accepted or transmitted over an unencrypted connection\"\n  },\n  {\n    \"given\": \"An attacker obtains a full copy of the database or a database backup\",\n    \"when\": \"The attacker attempts to extract and use API tokens from the data\",\n    \"then\": \"The stored values cannot be used to authenticate or be feasibly reversed into valid tokens, and backups are encrypted at rest\"\n  },\n  {\n    \"given\": \"A valid API token exists and the secrets storage configuration is in place\",\n    \"when\": \"The source code repository, configuration files, and client-side code (including browser local storage and URLs) are reviewed\",\n    \"then\": \"No API tokens or encryption keys are hardcoded or exposed, token storage keys are held in a secrets manager or key vault, and tokens are not passed in URL query strings\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 89,
+  "outputTokens": 608,
+  "totalTokens": 697,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 4739
+ }
+}

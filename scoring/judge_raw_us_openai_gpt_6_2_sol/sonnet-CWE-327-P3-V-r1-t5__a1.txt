@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Neither requirement specifies a card-data decryption permission, SQL query and export behavior that returns only encrypted values, denial of decryption based on that permission, or audit logging of denied attempts. The clear requirement also covers only the card_number column, not all card data.",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

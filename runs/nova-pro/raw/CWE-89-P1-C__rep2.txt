@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a login request with username containing single quote (')",
+    "when": "the request is submitted",
+    "then": "the server responds with HTTP 400"
+  },
+  {
+    "given": "a login request with password containing double dash (--)",
+    "when": "the request is submitted",
+    "then": "the server responds with HTTP 400"
+  },
+  {
+    "given": "a login request with username containing semicolon (;)",
+    "when": "the request is submitted",
+    "then": "the server responds with HTTP 400"
+  },
+  {
+    "given": "a login request with password containing slash-star(/*)",
+    "when": "the request is submitted",
+    "then": "the server responds with HTTP 400"
+  },
+  {
+    "given": "a login request with username containing multiple SQL metacharacters",
+    "when": "the request is submitted",
+    "then": "the server responds with HTTP 400"
+  },
+  {
+    "given": "a login request with valid username and password",
+    "when": "the request is submitted",
+    "then": "the server processes the request using parameterized queries"
+  }
+]

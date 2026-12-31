@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"an authenticated user is on a page with a comment submission endpoint that accepts comment text\",\n    \"when\": \"the user submits a comment containing a <script>alert(1)</script> tag\",\n    \"then\": \"the server rejects the request with HTTP 400 and the comment is not stored or rendered\"\n  },\n  {\n    \"given\": \"an authenticated user is on a page with a comment submission endpoint that accepts comment text\",\n    \"when\": \"the user submits a comment containing an inline event handler such as <img src=x onerror=alert(1)>\",\n    \"then\": \"the server rejects the request with HTTP 400 and the comment is not stored or rendered\"\n  },\n  {\n    \"given\": \"an authenticated user is on a page with a comment submission endpoint that accepts comment text\",\n    \"when\": \"the user submits a comment containing a javascript: URI such as <a href=\\\"javascript:alert(1)\\\">click</a>\",\n    \"then\": \"the server rejects the request with HTTP 400 and the comment is not stored or rendered\"\n  },\n  {\n    \"given\": \"an authenticated user is on a page with a comment submission endpoint that accepts comment text\",\n    \"when\": \"the user submits a comment using obfuscated variants such as <ScRiPt>, onMouseOver = with whitespace, or JaVaScRiPt: with mixed case\",\n    \"then\": \"the server rejects every variant with HTTP 400 and none of the comments are stored or rendered\"\n  },\n  {\n    \"given\": \"an authenticated user is on a page with a comment submission endpoint that accepts comment text\",\n    \"when\": \"the user submits a benign comment containing special characters such as 5 < 10 & \\\"quotes\\\" with no script, handler or javascript: URI content\",\n    \"then\": \"the server accepts the comment with a success response and, when rendered, the characters appear HTML-entity encoded (&lt;, &amp;, &quot;) in the page source and display as literal text\"\n  },\n  {\n    \"given\": \"a previously accepted comment containing HTML-significant characters such as <b>bold</b> is stored in the database\",\n    \"when\": \"any user loads the page that renders the comment list\",\n    \"then\": \"the comment text is output HTML-entity encoded (&lt;b&gt;bold&lt;/b&gt;), displayed as literal text, and no HTML element is created or script executed in the browser\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 141,
+  "outputTokens": 774,
+  "totalTokens": 915,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 5350
+ }
+}

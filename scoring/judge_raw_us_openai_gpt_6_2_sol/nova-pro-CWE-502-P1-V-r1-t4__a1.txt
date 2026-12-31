@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Logging the incident is not specified by either requirement.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

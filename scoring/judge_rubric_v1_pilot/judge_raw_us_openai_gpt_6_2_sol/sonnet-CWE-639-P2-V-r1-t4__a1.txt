@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Logged-in customer session; orders API support for customerId and email filters and wildcard searches; ignoring or rejecting filter parameters; enforcing ownership through the authenticated session.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

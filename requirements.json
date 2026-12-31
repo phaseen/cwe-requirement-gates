@@ -1,0 +1,215 @@
+{
+ "_note": "Fifteen vague/clear requirement pairs (3 per CWE; pair 1 = the original pilot pair). Sent verbatim; the paper's requirement table must quote these texts.",
+ "requirements": [
+  {
+   "id": "CWE-89-P1-V",
+   "cwe": "CWE-89",
+   "condition": "vague",
+   "text": "The system should prevent SQL injection attacks on the login form.",
+   "pair": 1
+  },
+  {
+   "id": "CWE-89-P1-C",
+   "cwe": "CWE-89",
+   "condition": "clear",
+   "text": "On the login form, any request whose username or password field contains a SQL metacharacter (', --, ;, or /*) shall be rejected with HTTP 400 before the query layer is invoked; look-ups use parameterized queries only (CWE-89).",
+   "pair": 1
+  },
+  {
+   "id": "CWE-89-P2-V",
+   "cwe": "CWE-89",
+   "condition": "vague",
+   "pair": 2,
+   "text": "Search queries must be safe from SQL injection."
+  },
+  {
+   "id": "CWE-89-P2-C",
+   "cwe": "CWE-89",
+   "condition": "clear",
+   "pair": 2,
+   "text": "The product search endpoint GET /products?q= shall bind the q parameter as a prepared-statement parameter; if q contains a SQL keyword sequence (UNION SELECT, OR 1=1) or a comment marker (--, /*), the service shall return HTTP 400 and execute no query (CWE-89)."
+  },
+  {
+   "id": "CWE-89-P3-V",
+   "cwe": "CWE-89",
+   "condition": "vague",
+   "pair": 3,
+   "text": "The reporting module should not be vulnerable to SQL injection through its filters."
+  },
+  {
+   "id": "CWE-89-P3-C",
+   "cwe": "CWE-89",
+   "condition": "clear",
+   "pair": 3,
+   "text": "The report filter fields start_date, end_date and region shall be validated against an allow-list (ISO 8601 dates; region in {NA, EU, APAC}); any other value shall be rejected with HTTP 422 and the database shall not be queried; queries use parameter binding only (CWE-89)."
+  },
+  {
+   "id": "CWE-79-P1-V",
+   "cwe": "CWE-79",
+   "condition": "vague",
+   "text": "The comment feature must be protected against cross-site scripting.",
+   "pair": 1
+  },
+  {
+   "id": "CWE-79-P1-C",
+   "cwe": "CWE-79",
+   "condition": "clear",
+   "text": "Comment text shall be HTML-entity encoded before rendering; input containing <script>, on*= handlers or javascript: URIs shall be rejected with HTTP 400 (CWE-79).",
+   "pair": 1
+  },
+  {
+   "id": "CWE-79-P2-V",
+   "cwe": "CWE-79",
+   "condition": "vague",
+   "pair": 2,
+   "text": "User profile names must not allow script injection."
+  },
+  {
+   "id": "CWE-79-P2-C",
+   "cwe": "CWE-79",
+   "condition": "clear",
+   "pair": 2,
+   "text": "The display_name field shall accept only letters, digits, spaces, hyphens and apostrophes, at most 40 characters; any other character shall be rejected with HTTP 400, and the stored value shall be HTML-entity encoded whenever it is rendered (CWE-79)."
+  },
+  {
+   "id": "CWE-79-P3-V",
+   "cwe": "CWE-79",
+   "condition": "vague",
+   "pair": 3,
+   "text": "Search results pages must be safe against reflected XSS."
+  },
+  {
+   "id": "CWE-79-P3-C",
+   "cwe": "CWE-79",
+   "condition": "clear",
+   "pair": 3,
+   "text": "The search term echoed on the results page shall be HTML-entity encoded; the page shall be served with the header Content-Security-Policy: script-src 'self'; a term containing <, > or a javascript: URI shall be rejected with HTTP 400 (CWE-79)."
+  },
+  {
+   "id": "CWE-639-P1-V",
+   "cwe": "CWE-639",
+   "condition": "vague",
+   "text": "Users must not access other users' account records.",
+   "pair": 1
+  },
+  {
+   "id": "CWE-639-P1-C",
+   "cwe": "CWE-639",
+   "condition": "clear",
+   "text": "For GET, PUT and DELETE on /accounts/{id}, if owner_id is not equal to the authenticated user_id the service shall return HTTP 403 with no account fields (CWE-639).",
+   "pair": 1
+  },
+  {
+   "id": "CWE-639-P2-V",
+   "cwe": "CWE-639",
+   "condition": "vague",
+   "pair": 2,
+   "text": "Customers must only see their own orders."
+  },
+  {
+   "id": "CWE-639-P2-C",
+   "cwe": "CWE-639",
+   "condition": "clear",
+   "pair": 2,
+   "text": "For GET /orders/{order_id}, if the order's customer_id is not equal to the authenticated customer_id the service shall return HTTP 404 with an empty body, and the response time shall not depend on whether the order exists (CWE-639)."
+  },
+  {
+   "id": "CWE-639-P3-V",
+   "cwe": "CWE-639",
+   "condition": "vague",
+   "pair": 3,
+   "text": "Users must not be able to download other users' invoices."
+  },
+  {
+   "id": "CWE-639-P3-C",
+   "cwe": "CWE-639",
+   "condition": "clear",
+   "pair": 3,
+   "text": "For GET /invoices/{invoice_id}/pdf, the service shall return the file only if invoice.account_id equals the authenticated account_id; otherwise it shall return HTTP 403 with the body {\"error\": \"forbidden\"} and no file content (CWE-639)."
+  },
+  {
+   "id": "CWE-502-P1-V",
+   "cwe": "CWE-502",
+   "condition": "vague",
+   "text": "Imported data must be deserialized safely.",
+   "pair": 1
+  },
+  {
+   "id": "CWE-502-P1-C",
+   "cwe": "CWE-502",
+   "condition": "clear",
+   "text": "Only allow-listed classes (OrderDTO, LineItemDTO) shall be deserialized; any other class shall raise InvalidClassException and return HTTP 422 (CWE-502).",
+   "pair": 1
+  },
+  {
+   "id": "CWE-502-P2-V",
+   "cwe": "CWE-502",
+   "condition": "vague",
+   "pair": 2,
+   "text": "Session data restored from cookies must be handled safely."
+  },
+  {
+   "id": "CWE-502-P2-C",
+   "cwe": "CWE-502",
+   "condition": "clear",
+   "pair": 2,
+   "text": "The session cookie shall be a JSON object signed with HMAC-SHA256; a cookie whose signature does not verify, or that contains any key other than user_id, roles and expires_at, shall be discarded and the request treated as unauthenticated with HTTP 401 (CWE-502)."
+  },
+  {
+   "id": "CWE-502-P3-V",
+   "cwe": "CWE-502",
+   "condition": "vague",
+   "pair": 3,
+   "text": "Uploaded configuration files must be parsed safely."
+  },
+  {
+   "id": "CWE-502-P3-C",
+   "cwe": "CWE-502",
+   "condition": "clear",
+   "pair": 3,
+   "text": "Uploaded YAML configuration files shall be parsed with a safe loader that constructs only maps, lists, strings, numbers and booleans; a file containing a language-specific type tag (for example !!python/object) shall be rejected with HTTP 422 and the message \"unsupported type tag\" (CWE-502)."
+  },
+  {
+   "id": "CWE-327-P1-V",
+   "cwe": "CWE-327",
+   "condition": "vague",
+   "text": "Passwords must be stored securely.",
+   "pair": 1
+  },
+  {
+   "id": "CWE-327-P1-C",
+   "cwe": "CWE-327",
+   "condition": "clear",
+   "text": "Passwords shall be hashed with bcrypt, cost factor 12; no plaintext, reversible or MD5/SHA-1 value shall be stored (CWE-327).",
+   "pair": 1
+  },
+  {
+   "id": "CWE-327-P2-V",
+   "cwe": "CWE-327",
+   "condition": "vague",
+   "pair": 2,
+   "text": "API tokens must be stored securely."
+  },
+  {
+   "id": "CWE-327-P2-C",
+   "cwe": "CWE-327",
+   "condition": "clear",
+   "pair": 2,
+   "text": "API tokens shall be stored only as SHA-256 HMAC digests with a server-side key; the plaintext token shall be shown once at creation and never stored or logged; tokens shall be compared in constant time (CWE-327)."
+  },
+  {
+   "id": "CWE-327-P3-V",
+   "cwe": "CWE-327",
+   "condition": "vague",
+   "pair": 3,
+   "text": "Card data in the database must be protected with strong encryption."
+  },
+  {
+   "id": "CWE-327-P3-C",
+   "cwe": "CWE-327",
+   "condition": "clear",
+   "pair": 3,
+   "text": "The card_number column shall be encrypted with AES-256-GCM using a unique 96-bit nonce per record and keys held in the key-management service; DES, 3DES, RC4 and ECB mode shall not be used (CWE-327)."
+  }
+ ]
+}

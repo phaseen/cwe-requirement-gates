@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Database storage and the use of either a salted cryptographic hash or encryption with a managed key.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

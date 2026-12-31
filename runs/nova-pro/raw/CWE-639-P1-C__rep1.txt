@@ -1,0 +1,32 @@
+[
+  {
+    "given": "an authenticated user with user_id 123",
+    "when": "a GET request is made to /accounts/456 with owner_id 789",
+    "then": "the service shall return HTTP 403 with no account fields"
+  },
+  {
+    "given": "an authenticated user with user_id 456",
+    "when": "a PUT request is made to /accounts/456 with owner_id 123",
+    "then": "the service shall return HTTP 403 with no account fields"
+  },
+  {
+    "given": "an authenticated user with user_id 789",
+    "when": "a DELETE request is made to /accounts/123 with owner_id 456",
+    "then": "the service shall return HTTP 403 with no account fields"
+  },
+  {
+    "given": "an authenticated user with user_id 321",
+    "when": "a GET request is made to /accounts/654 with owner_id 321",
+    "then": "the service shall NOT return HTTP 403 and shall return the account fields"
+  },
+  {
+    "given": "an authenticated user with user_id 987",
+    "when": "a PUT request is made to /accounts/987 with owner_id 987",
+    "then": "the service shall NOT return HTTP 403 and shall process the request"
+  },
+  {
+    "given": "an authenticated user with user_id 654",
+    "when": "a DELETE request is made to /accounts/654 with owner_id 654",
+    "then": "the service shall NOT return HTTP 403 and shall process the request"
+  }
+]

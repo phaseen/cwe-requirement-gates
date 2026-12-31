@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user is on the search page and the application is running with output encoding enabled\",\n    \"when\": \"The user submits the search term <b>hello</b> to the search endpoint\",\n    \"then\": \"The server rejects the request with HTTP 400 because the term contains the characters < and >, and no results page echoing the raw term is rendered\"\n  },\n  {\n    \"given\": \"A user is on the search page and the application is running with output encoding enabled\",\n    \"when\": \"The user submits the search term <script>alert(1)</script>\",\n    \"then\": \"The server responds with HTTP 400, no script is executed in the browser, and the response body does not contain the unencoded string <script>\"\n  },\n  {\n    \"given\": \"A user is on the search page and the application is running with input validation enabled\",\n    \"when\": \"The user submits the search term javascript:alert(document.cookie)\",\n    \"then\": \"The server responds with HTTP 400 and does not render the term in any href, src or other attribute or element of a results page\"\n  },\n  {\n    \"given\": \"A user is on the search page and the application is running with input validation enabled\",\n    \"when\": \"The user submits obfuscated javascript: URI variants such as JaVaScRiPt:alert(1), a URL-encoded form like java%73cript:alert(1), or the term %3Cscript%3Ealert(1)%3C/script%3E (which decodes to < and >)\",\n    \"then\": \"The server decodes and normalizes the input before validation and responds with HTTP 400 for each variant\"\n  },\n  {\n    \"given\": \"A user is on the search page and the application is running with output encoding enabled\",\n    \"when\": \"The user submits a permitted search term containing HTML-significant characters that are not rejected, such as Tom & Jerry's \\\"best\\\" shows\",\n    \"then\": \"The server responds with HTTP 200 and the results page displays the term HTML-entity encoded (&amp;, &#39; or &#x27;, &quot;) in the page source, so the browser shows the text literally and no markup is interpreted\"\n  },\n  {\n    \"given\": \"The application is deployed and serving the search results page\",\n    \"when\": \"A client requests the results page with a valid search term such as laptop, and the response headers are inspected\",\n    \"then\": \"The response has HTTP status 200 and includes the header Content-Security-Policy: script-src 'self', and an injected inline script or a script loaded from an external origin is blocked by the browser and does not execute\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 164,
+  "outputTokens": 785,
+  "totalTokens": 949,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 5894
+ }
+}

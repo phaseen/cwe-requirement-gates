@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify an orders API, session-token authentication, or a response that returns Customer A's orders or an authorization error. It restricts visibility of other customers' orders, not all Customer B data.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

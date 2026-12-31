@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "User-initiated token generation through the application; persistence in a database; storage as a salted cryptographic hash or as ciphertext encrypted with a managed key; and the absence of plaintext from every database column.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

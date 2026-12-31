@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Both requirements leave unspecified the debug/trace logging configuration and the asserted exclusion of plaintext and hashed passwords from application logs, error messages, audit trails, stack traces, and API responses.",
+  "h_type": "H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

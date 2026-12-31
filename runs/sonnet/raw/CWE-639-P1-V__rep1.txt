@@ -1,0 +1,32 @@
+[
+  {
+    "given": "User A and User B each have an account, and User A is logged in with a valid session",
+    "when": "User A requests their own account record by its identifier",
+    "then": "The system returns User A's account record with a 200 OK response"
+  },
+  {
+    "given": "User A is logged in and knows the account identifier of User B",
+    "when": "User A requests User B's account record directly, for example GET /api/accounts/{userB_id}",
+    "then": "The system denies the request with a 403 Forbidden or 404 Not Found response and returns none of User B's data"
+  },
+  {
+    "given": "User A is logged in and has a valid session token",
+    "when": "User A modifies the account identifier in a request to update or delete, such as PUT or DELETE /api/accounts/{userB_id}",
+    "then": "The system rejects the request, leaves User B's record unchanged, and records the unauthorized attempt in the security log"
+  },
+  {
+    "given": "A user is not authenticated and has no session or token",
+    "when": "The user requests any account record by its identifier",
+    "then": "The system returns 401 Unauthorized and exposes no account data"
+  },
+  {
+    "given": "User A is logged in and has no administrative role",
+    "when": "User A calls a list, search, or bulk-export endpoint, such as GET /api/accounts?search=*",
+    "then": "The response contains only User A's own record and none of the records of other users"
+  },
+  {
+    "given": "User A is logged in and submits a request with a tampered parameter, such as a changed user_id in the body, query string, or JWT claim, that points to User B",
+    "when": "The server processes the request",
+    "then": "The server ignores the client-supplied identity, authorizes the request against the authenticated session's user, and denies access to User B's record"
+  }
+]

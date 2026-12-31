@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The module ignores the comment and proceeds with unchanged query execution. The original requirement does not specify that behavior, and the clear requirement calls for rejecting the invalid value without querying the database.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

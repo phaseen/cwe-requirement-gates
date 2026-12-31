@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes invoice.account_id can be non-integer; the requirement specifies an equality check but does not establish that such a value is possible.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The user is authenticated; the requirement does not specify authentication.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Default output encoding is enabled, and the results page echoes the script-tag input as HTML-entity-encoded text. The clear requirement instead requires HTTP 400 for this input because it contains angle brackets.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

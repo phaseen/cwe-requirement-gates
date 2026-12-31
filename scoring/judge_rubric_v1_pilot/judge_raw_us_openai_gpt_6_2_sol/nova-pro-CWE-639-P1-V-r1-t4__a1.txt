@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The account records belong to a non-existent user, and the denial includes an error message.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

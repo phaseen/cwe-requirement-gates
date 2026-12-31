@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 422 with the message 'unsupported type tag' for a custom tag not established to be language-specific.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

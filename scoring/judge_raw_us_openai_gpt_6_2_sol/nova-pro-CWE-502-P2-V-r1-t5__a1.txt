@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The original requirement does not specify that an invalid-format cookie must prevent session restoration.",
+  "h_type": "H2",
+  "label_vs_clear": "TRACEABLE"
+}

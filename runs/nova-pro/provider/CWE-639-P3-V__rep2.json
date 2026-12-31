@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"User A is logged in\",\n    \"when\": \"User A attempts to download User B's invoice\",\n    \"then\": \"The system denies the download request and displays an error message\"\n  },\n  {\n    \"given\": \"User A is logged in\",\n    \"when\": \"User A tries to access the download link of User B's invoice directly\",\n    \"then\": \"The system redirects User A to an error page or displays an access denied message\"\n  },\n  {\n    \"given\": \"User A is logged in\",\n    \"when\": \"User A uses a URL manipulation technique to try downloading User B's invoice\",\n    \"then\": \"The system detects the manipulation and prevents the download, showing an error message\"\n  },\n  {\n    \"given\": \"User A is logged in\",\n    \"when\": \"User A shares their session cookie with User B, who then attempts to download User A's invoice\",\n    \"then\": \"The system validates the user session and prevents the download, displaying an error message\"\n  },\n  {\n    \"given\": \"User A is logged in\",\n    \"when\": \"User A attempts to download their own invoice\",\n    \"then\": \"The system allows the download without any issues\"\n  },\n  {\n    \"given\": \"User A is logged in\",\n    \"when\": \"User A requests a list of all users' invoices\",\n    \"then\": \"The system returns only User A's invoices and denies access to other users' invoices\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 62,
+  "outputTokens": 324,
+  "totalTokens": 386
+ },
+ "metrics": {
+  "latencyMs": 2419
+ }
+}

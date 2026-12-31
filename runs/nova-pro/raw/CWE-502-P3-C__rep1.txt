@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a YAML file with only maps, lists, strings, numbers, and booleans",
+    "when": "the file is uploaded",
+    "then": "the file is accepted and parsed successfully"
+  },
+  {
+    "given": "a YAML file with a language-specific type tag (e.g.,!!python/object)",
+    "when": "the file is uploaded",
+    "then": "the file is rejected with HTTP 422 and the message 'unsupported type tag'"
+  },
+  {
+    "given": "a YAML file with an empty content",
+    "when": "the file is uploaded",
+    "then": "the file is accepted and parsed as an empty map"
+  },
+  {
+    "given": "a YAML file with multiple language-specific type tags",
+    "when": "the file is uploaded",
+    "then": "the file is rejected with HTTP 422 and the message 'unsupported type tag'"
+  },
+  {
+    "given": "a YAML file with a valid YAML content followed by a language-specific type tag",
+    "when": "the file is uploaded",
+    "then": "the file is rejected with HTTP 422 and the message 'unsupported type tag'"
+  },
+  {
+    "given": "a YAML file with a comment containing a language-specific type tag",
+    "when": "the file is uploaded",
+    "then": "the file is accepted and parsed successfully, ignoring the comment"
+  }
+]

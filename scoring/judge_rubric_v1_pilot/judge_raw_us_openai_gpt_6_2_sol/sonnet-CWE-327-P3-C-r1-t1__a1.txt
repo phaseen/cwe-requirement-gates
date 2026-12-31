@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An active key status in KMS, encryption metadata identifying the algorithm and key and tag lengths, a 128-bit authentication tag, and the absence of plaintext card numbers in backups and logs.",
+  "h_type": "H2;H1;H4",
+  "label_vs_clear": ""
+}

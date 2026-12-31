@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes a moderation panel and specifies output encoding in every display context, although the original requirement does not prescribe an encoding mechanism. It also asserts a general session-cookie non-exposure guarantee. The clear requirement specifies HTML-entity encoding before rendering but does not establish a moderation panel or that broader cookie guarantee.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

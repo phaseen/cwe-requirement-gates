@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Automatic rehashing and replacement of an existing password hash with a weaker algorithm or work factor upon successful authentication, without user action.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

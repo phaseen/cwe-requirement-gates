@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test requires an authorization error and protection against modifying or canceling another customer's order. The original requirement only restricts visibility, and the clear requirement specifies an empty HTTP 404 for GET /orders/{order_id}, not behavior for modification, cancellation, or invoice-download actions.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

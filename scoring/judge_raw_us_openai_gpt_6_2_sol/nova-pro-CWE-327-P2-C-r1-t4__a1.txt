@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The server logs activity related to the token; the requirement prohibits logging the plaintext token but does not specify that token-related activity is logged.",
+  "h_type": "H4",
+  "label_vs_clear": ""
+}

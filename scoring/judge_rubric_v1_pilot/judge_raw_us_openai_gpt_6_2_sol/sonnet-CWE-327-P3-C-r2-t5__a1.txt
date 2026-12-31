@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Dependency scanning, scanning the build configuration, and requiring a build failure or alert when a prohibited algorithm or mode is added.",
+  "h_type": "H4",
+  "label_vs_clear": ""
+}

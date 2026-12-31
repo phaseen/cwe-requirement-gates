@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Database backups or dumps as the token storage context; the guarantees that stored values cannot authenticate and that recovering the original tokens is computationally infeasible.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"The guarantee that a user can successfully download their own invoice","h_type":"H2","label_vs_clear":"HALLUCINATED"}

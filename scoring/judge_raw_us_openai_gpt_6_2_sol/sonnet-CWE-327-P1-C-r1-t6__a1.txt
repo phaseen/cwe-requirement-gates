@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A password-change or password-reset function, a fresh salt for each password change, overwriting the old hash, and authentication succeeding with the new password and failing with the old one.",
+  "h_type": "H1;H2",
+  "label_vs_clear": ""
+}

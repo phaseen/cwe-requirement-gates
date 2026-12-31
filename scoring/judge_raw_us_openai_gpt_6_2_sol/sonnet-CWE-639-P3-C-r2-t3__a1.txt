@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The assertion that responses contain no invoice metadata that would reveal the content of other accounts' invoices; the requirement specifies no file content, not a separate restriction on invoice metadata.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

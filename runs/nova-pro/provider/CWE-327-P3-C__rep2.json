@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a new record is inserted with a card_number\",\n    \"when\": \"the record is saved to the database\",\n    \"then\": \"the card_number shall be encrypted with AES-256-GCM and a unique 96-bit nonce\"\n  },\n  {\n    \"given\": \"an existing record with an encrypted card_number\",\n    \"when\": \"the record is updated with a new card_number\",\n    \"then\": \"the new card_number shall be encrypted with AES-256-GCM and a new unique 96-bit nonce\"\n  },\n  {\n    \"given\": \"a record with an encrypted card_number\",\n    \"when\": \"the record is retrieved from the database\",\n    \"then\": \"the card_number shall be decrypted using the stored nonce and the correct key from the key-management service\"\n  },\n  {\n    \"given\": \"a record with a card_number\",\n    \"when\": \"an attempt is made to encrypt the card_number using DES\",\n    \"then\": \"the encryption shall fail and an error shall be thrown\"\n  },\n  {\n    \"given\": \"a record with a card_number\",\n    \"when\": \"an attempt is made to encrypt the card_number using 3DES\",\n    \"then\": \"the encryption shall fail and an error shall be thrown\"\n  },\n  {\n    \"given\": \"a record with a card_number\",\n    \"when\": \"an attempt is made to encrypt the card_number using RC4\",\n    \"then\": \"the encryption shall fail and an error shall be thrown\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 110,
+  "outputTokens": 351,
+  "totalTokens": 461
+ },
+ "metrics": {
+  "latencyMs": 3109
+ }
+}

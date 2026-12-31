@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The response must be a generic error or an empty result and must not expose stack traces, SQL statements, table names, or database engine details.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

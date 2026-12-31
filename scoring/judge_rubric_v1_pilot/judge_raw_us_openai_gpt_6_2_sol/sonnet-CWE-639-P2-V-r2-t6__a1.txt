@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Invoice, shipment tracking record, and order-related export as separately accessible resources; guessing or modifying their resource IDs or URLs; an empty response body; recording the attempt in a security log",
+  "h_type": "H1;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

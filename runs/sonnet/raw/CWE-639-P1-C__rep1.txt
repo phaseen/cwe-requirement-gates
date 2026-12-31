@@ -1,0 +1,32 @@
+[
+  {
+    "given": "User A (user_id=101) is authenticated and account 5001 exists with owner_id=202 (User B)",
+    "when": "User A sends GET /accounts/5001",
+    "then": "The service returns HTTP 403 and the response body contains no account fields (no owner_id, balance, name, or other account data)"
+  },
+  {
+    "given": "User A (user_id=101) is authenticated and account 5001 exists with owner_id=202 (User B)",
+    "when": "User A sends PUT /accounts/5001 with a valid update payload (e.g., {\"name\": \"Hijacked\"})",
+    "then": "The service returns HTTP 403, the response body contains no account fields, and account 5001 remains unchanged when later read by its owner"
+  },
+  {
+    "given": "User A (user_id=101) is authenticated and account 5001 exists with owner_id=202 (User B)",
+    "when": "User A sends DELETE /accounts/5001",
+    "then": "The service returns HTTP 403, the response body contains no account fields, and account 5001 still exists and is retrievable by User B"
+  },
+  {
+    "given": "User A (user_id=101) is authenticated and account 4001 exists with owner_id=101",
+    "when": "User A sends GET, PUT (valid payload), and DELETE requests to /accounts/4001",
+    "then": "The service does not return 403 for ownership reasons; the requests succeed with the normal success responses (e.g., 200 with account data for GET and PUT, 200/204 for DELETE), confirming that the check only blocks non-owners"
+  },
+  {
+    "given": "User A (user_id=101) is authenticated and sequential account IDs 5001, 5002 and 5003 exist, all owned by other users",
+    "when": "User A enumerates GET /accounts/5001, /accounts/5002 and /accounts/5003 by changing only the id path parameter",
+    "then": "Every response is HTTP 403 with no account fields, and the responses do not differ in body content or fields in a way that reveals any data about the accounts"
+  },
+  {
+    "given": "User A (user_id=101) is authenticated and account 5001 is owned by User B (owner_id=202); the request body or query string also includes tampered values such as owner_id=101 or user_id=101",
+    "when": "User A sends PUT /accounts/5001 with {\"owner_id\": 101, \"name\": \"Takeover\"} or GET /accounts/5001?user_id=101",
+    "then": "The service uses only the authenticated user_id from the session/token for the ownership comparison, returns HTTP 403 with no account fields, and does not change the owner_id or any other field of account 5001"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Monitoring the query layer with a spy or mock",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test asserts denial based on an invalid method without specifying that the record belongs to another user. It also asserts an error message, which neither requirement specifies.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

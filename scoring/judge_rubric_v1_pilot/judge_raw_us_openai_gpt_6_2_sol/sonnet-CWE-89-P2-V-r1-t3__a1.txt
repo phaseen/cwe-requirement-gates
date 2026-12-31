@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A backing table with mixed-type columns, the specific UNION-based input targeting username and password fields in a users table, and a response containing only legitimate search results or an empty result set.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

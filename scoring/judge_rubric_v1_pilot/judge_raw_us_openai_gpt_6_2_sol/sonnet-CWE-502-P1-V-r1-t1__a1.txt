@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "User authentication and import permission, a documented file format such as JSON, an expected schema and schema validation, file upload as the import mechanism, a data-only deserializer, and successful import with all fields stored correctly.",
+  "h_type": "H1;H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

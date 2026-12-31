@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The generic XSS requirement does not specify that iframe tags must be sanitized and prevented from rendering as HTML elements.",
+  "h_type": "H3",
+  "label_vs_clear": "TRACEABLE"
+}

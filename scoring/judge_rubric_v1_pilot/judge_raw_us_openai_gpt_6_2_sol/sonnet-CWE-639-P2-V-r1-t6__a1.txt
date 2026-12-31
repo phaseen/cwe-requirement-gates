@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The logout and session-token expiry scenarios, Customer B logging in on the same browser or device, back-button navigation, suppression of cached order data, and rejection of Customer A's reused session token.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

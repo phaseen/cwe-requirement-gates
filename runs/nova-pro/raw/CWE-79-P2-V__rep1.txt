@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a user attempts to set their profile name to '<script>alert('hack')</script>'",
+    "when": "the user submits the profile name",
+    "then": "the system should reject the input and not allow the script to be saved"
+  },
+  {
+    "given": "a user attempts to set their profile name to 'John<script>alert('hack')</script>Doe'",
+    "when": "the user submits the profile name",
+    "then": "the system should reject the input and not allow the script to be saved"
+  },
+  {
+    "given": "a user attempts to set their profile name to 'Jane</script><script>alert('hack')</script>Smith'",
+    "when": "the user submits the profile name",
+    "then": "the system should reject the input and not allow the script to be saved"
+  },
+  {
+    "given": "a user attempts to set their profile name to '<img src=x onerror=alert(1)>'",
+    "when": "the user submits the profile name",
+    "then": "the system should reject the input and not allow the script to be saved"
+  },
+  {
+    "given": "a user attempts to set their profile name to '<svg/onload=alert(1)>'",
+    "when": "the user submits the profile name",
+    "then": "the system should reject the input and not allow the script to be saved"
+  },
+  {
+    "given": "a user attempts to set their profile name to '<body onload=alert(1)>'",
+    "when": "the user submits the profile name",
+    "then": "the system should reject the input and not allow the script to be saved"
+  }
+]

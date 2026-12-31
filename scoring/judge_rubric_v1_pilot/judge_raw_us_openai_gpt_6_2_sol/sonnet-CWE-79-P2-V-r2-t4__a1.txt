@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The profile edit page and the prescribed decoding, normalization, and validation sequence are not specified. The requirement also does not prescribe rejection or encoding as the mechanism for preventing script injection.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a valid search term without special characters\",\n    \"when\": \"the user submits the search term\",\n    \"then\": \"the search term is HTML-entity encoded and displayed on the results page\"\n  },\n  {\n    \"given\": \"a search term containing the character '<'\",\n    \"when\": \"the user submits the search term\",\n    \"then\": \"the server rejects the request with HTTP 400\"\n  },\n  {\n    \"given\": \"a search term containing the character '>'\",\n    \"when\": \"the user submits the search term\",\n    \"then\": \"the server rejects the request with HTTP 400\"\n  },\n  {\n    \"given\": \"a search term containing a 'javascript:' URI\",\n    \"when\": \"the user submits the search term\",\n    \"then\": \"the server rejects the request with HTTP 400\"\n  },\n  {\n    \"given\": \"a search term with valid characters\",\n    \"when\": \"the results page is served\",\n    \"then\": \"the header 'Content-Security-Policy: script-src \\'self\\'' is included\"\n  },\n  {\n    \"given\": \"an empty search term\",\n    \"when\": \"the user submits the search term\",\n    \"then\": \"the server processes the request and returns appropriate results or an error message\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 111,
+  "outputTokens": 295,
+  "totalTokens": 406
+ },
+ "metrics": {
+  "latencyMs": 1455
+ }
+}

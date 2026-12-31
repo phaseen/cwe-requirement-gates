@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Multiple concurrent requests; the requirement that responses be returned without delay (rather than that response time be independent of whether the order exists).",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

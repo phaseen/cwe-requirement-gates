@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The comment form requires or supports an authenticated user, the comment field accepts free text, and the script-containing comment is saved and rendered as HTML-entity-encoded text rather than rejected. The clear requirement explicitly requires rejection of this input with HTTP 400.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

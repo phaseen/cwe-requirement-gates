@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The parser processes embedded null bytes as part of the data rather than rejecting the file; neither requirement specifies this behavior.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

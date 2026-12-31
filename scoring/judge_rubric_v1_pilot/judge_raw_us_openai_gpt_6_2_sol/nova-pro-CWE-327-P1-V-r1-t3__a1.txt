@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The policy prohibiting users from retrieving their plaintext passwords",
+  "h_type": "H2",
+  "label_vs_clear": "TRACEABLE"
+}

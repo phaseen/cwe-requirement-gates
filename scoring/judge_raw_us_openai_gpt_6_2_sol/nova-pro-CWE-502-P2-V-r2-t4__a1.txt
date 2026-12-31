@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A cookie from a different domain is not restored and access is denied on that basis. Neither requirement specifies a domain-based rejection rule, and a different domain does not imply an invalid signature or a disallowed key.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

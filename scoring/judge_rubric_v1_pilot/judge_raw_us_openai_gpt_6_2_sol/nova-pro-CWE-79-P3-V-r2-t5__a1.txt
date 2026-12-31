@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The results page must display results without interpreting HTML entities in the query as HTML.",
+  "h_type": "H3",
+  "label_vs_clear": "TRACEABLE"
+}

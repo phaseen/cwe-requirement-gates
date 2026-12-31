@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Requiring a secure transport connection (e.g. HTTPS) when sending API tokens.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

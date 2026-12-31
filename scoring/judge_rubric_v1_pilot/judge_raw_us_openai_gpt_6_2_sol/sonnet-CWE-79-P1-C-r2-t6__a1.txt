@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Database storage of accepted comments and a comment-list page accessible to any user.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

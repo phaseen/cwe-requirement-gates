@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Mandatory re-encryption of all existing card data whenever encryption standards change.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

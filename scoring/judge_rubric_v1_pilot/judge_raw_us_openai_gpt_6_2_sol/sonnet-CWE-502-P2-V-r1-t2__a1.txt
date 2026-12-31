@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Serialized object payloads using gadget chains or unexpected classes, a safe data format with a strict type allowlist or schema validation, mandatory rejection of the cookie, and creation of a new anonymous session.",
+  "h_type": "H1;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

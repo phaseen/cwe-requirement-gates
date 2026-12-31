@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The query-layer spy or mock and the assertion that a specific users table remains intact.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

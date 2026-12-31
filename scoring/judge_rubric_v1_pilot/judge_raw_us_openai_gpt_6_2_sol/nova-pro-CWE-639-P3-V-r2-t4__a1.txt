@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"Session-cookie authentication and validation, blocking the download because the session cookie was shared, and displaying an error message","h_type":"H1;H3","label_vs_clear":"HALLUCINATED"}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The minimum of 100,000 test records; the assumption that each nonce is stored with its record; and the assertion that identical plaintext values must always produce different ciphertext values.",
+  "h_type": "H2;H1;H3",
+  "label_vs_clear": ""
+}

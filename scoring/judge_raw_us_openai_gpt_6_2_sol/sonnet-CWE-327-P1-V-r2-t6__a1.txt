@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "TLS-only acceptance, HTTP rejection or redirection to HTTPS, and exclusion of passwords from URLs, query strings, and browser-cached responses.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

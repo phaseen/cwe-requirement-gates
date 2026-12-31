@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Sequential neighboring order IDs and random UUIDs; requiring HTTP 404 with an empty body for nonexistent IDs; and requiring that order existence be indistinguishable by any means, rather than only by response time.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

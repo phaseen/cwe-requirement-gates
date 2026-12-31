@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"an authenticated user with account_id 123\",\n    \"when\": \"the user requests GET /invoices/456/pdf with their account_id 123\",\n    \"then\": \"the service returns the PDF file\"\n  },\n  {\n    \"given\": \"an authenticated user with account_id 123\",\n    \"when\": \"the user requests GET /invoices/456/pdf but the invoice.account_id is 789\",\n    \"then\": \"the service returns HTTP 403 with the body {\\\"error\\\": \\\"forbidden\\\"}\"\n  },\n  {\n    \"given\": \"an authenticated user with account_id 123\",\n    \"when\": \"the user requests GET /invoices/456/pdf and the invoice.account_id is also 123\",\n    \"then\": \"the service returns the PDF file\"\n  },\n  {\n    \"given\": \"an authenticated user with account_id 123\",\n    \"when\": \"the user requests GET /invoices/456/pdf but the invoice does not exist\",\n    \"then\": \"the service returns HTTP 404\"\n  },\n  {\n    \"given\": \"an unauthenticated user\",\n    \"when\": \"the user requests GET /invoices/456/pdf\",\n    \"then\": \"the service returns HTTP 401\"\n  },\n  {\n    \"given\": \"an authenticated user with account_id 123\",\n    \"when\": \"the user requests GET /invoices/456/pdf but the service is down\",\n    \"then\": \"the service returns HTTP 500\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 113,
+  "outputTokens": 371,
+  "totalTokens": 484
+ },
+ "metrics": {
+  "latencyMs": 2625
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes a database record, application logs, audit trails, and backups exist. The requirement specifies how passwords may be stored, not those storage components or processes.",
+  "h_type": "H1;H4",
+  "label_vs_clear": ""
+}

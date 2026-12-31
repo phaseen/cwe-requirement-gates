@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Schema validation rejects unexpected field types or unknown properties, the import is atomic with no partial persistence, and an error message is returned that omits internal class names, stack traces, and file paths. Neither requirement specifies these behaviors.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

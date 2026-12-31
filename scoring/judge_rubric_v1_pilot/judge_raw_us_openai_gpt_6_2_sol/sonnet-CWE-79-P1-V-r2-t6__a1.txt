@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The comment list, prefilled edit-form textarea, email notification, JSON response, and context-specific encoding are not specified. The clear requirement also calls for rejecting the script-bearing input with HTTP 400, not rendering it after encoding.",
+  "h_type": "H1;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

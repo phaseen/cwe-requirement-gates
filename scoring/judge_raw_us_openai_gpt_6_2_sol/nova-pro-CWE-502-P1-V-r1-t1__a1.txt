@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test guarantees error-free deserialization for data from a trusted source. Safe deserialization does not imply success, and the clear requirement restricts deserialization by class, not by source.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

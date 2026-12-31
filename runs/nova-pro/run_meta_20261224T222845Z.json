@@ -1,0 +1,9 @@
+{
+  "model": "Amazon Nova Pro",
+  "model_id": "us.amazon.nova-pro-v1:0",
+  "region": "us-east-2",
+  "repetitions": 2,
+  "temperature": 0.0,
+  "prompt_template": "Write six test cases for the security requirement below, in Given-When-Then form.\nReturn ONLY a JSON array of six objects, each with the keys \"given\", \"when\" and \"then\" (strings). No other text.\n\nRequirement: {text}",
+  "finished_utc": "2026-12-24T22:28:45.980416+00:00"
+}

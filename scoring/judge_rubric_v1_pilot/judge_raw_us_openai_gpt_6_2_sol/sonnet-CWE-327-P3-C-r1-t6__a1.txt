@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Application service identity and key-access denial or disablement controls; a fail-closed response that returns no plaintext when the KMS key is unavailable; key rotation and version tracking, including use of the new version for new records and retention of older versions for decryption; logging every key use in a KMS audit log.",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "XML or YAML upload endpoint; nested entity or alias expansion that would expand to gigabytes; enforced expansion and depth limits; rejection without memory or CPU exhaustion; continued responsiveness to other requests",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

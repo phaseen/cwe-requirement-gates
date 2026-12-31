@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A spy or mock for monitoring the query layer, and a specific `users` table targeted by the payload and checked for preservation.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

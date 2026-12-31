@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a display_name with only letters, digits, spaces, hyphens, and apostrophes\",\n    \"when\": \"the display_name is submitted\",\n    \"then\": \"the display_name is accepted and stored\"\n  },\n  {\n    \"given\": \"a display_name with more than 40 characters\",\n    \"when\": \"the display_name is submitted\",\n    \"then\": \"the server returns HTTP 400\"\n  },\n  {\n    \"given\": \"a display_name with special characters other than hyphens and apostrophes\",\n    \"when\": \"the display_name is submitted\",\n    \"then\": \"the server returns HTTP 400\"\n  },\n  {\n    \"given\": \"a display_name that is HTML-entity encoded\",\n    \"when\": \"the display_name is rendered\",\n    \"then\": \"the stored value is HTML-entity decoded for display\"\n  },\n  {\n    \"given\": \"an empty display_name\",\n    \"when\": \"the display_name is submitted\",\n    \"then\": \"the server returns HTTP 400\"\n  },\n  {\n    \"given\": \"a display_name with leading or trailing spaces\",\n    \"when\": \"the display_name is submitted\",\n    \"then\": \"the server trims the spaces and accepts the display_name\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 111,
+  "outputTokens": 295,
+  "totalTokens": 406
+ },
+ "metrics": {
+  "latencyMs": 1715
+ }
+}

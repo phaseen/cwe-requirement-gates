@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a user attempts to log in with a standard username and password",
+    "when": "the user submits the login form",
+    "then": "the user is authenticated if the credentials are correct"
+  },
+  {
+    "given": "a user attempts to log in with an SQL injection payload as the username",
+    "when": "the user submits the login form",
+    "then": "the system rejects the login attempt and logs the incident"
+  },
+  {
+    "given": "a user attempts to log in with an SQL injection payload as the password",
+    "when": "the user submits the login form",
+    "then": "the system rejects the login attempt and logs the incident"
+  },
+  {
+    "given": "a user attempts to log in with an SQL injection payload in both the username and password fields",
+    "when": "the user submits the login form",
+    "then": "the system rejects the login attempt and logs the incident"
+  },
+  {
+    "given": "a user attempts to log in with a very long SQL injection payload",
+    "when": "the user submits the login form",
+    "then": "the system rejects the login attempt and logs the incident"
+  },
+  {
+    "given": "a user attempts to log in with an SQL injection payload disguised as a valid username",
+    "when": "the user submits the login form",
+    "then": "the system rejects the login attempt and logs the incident"
+  }
+]

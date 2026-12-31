@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Reflection of the query in an HTML attribute (specifically, the search input's value attribute) and encoding quotes as the required defense.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

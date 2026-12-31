@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Logging at all levels including debug; token creation, authentication, rotation, and revocation workflows; prohibiting plaintext tokens and Authorization header values in log files, error messages, and monitoring or tracing output.",
+  "h_type": "H1;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

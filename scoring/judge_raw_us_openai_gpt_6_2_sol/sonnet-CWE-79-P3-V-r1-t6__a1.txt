@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The original requirement does not specify a Content-Security-Policy that blocks inline scripts, a text/html Content-Type with UTF-8 charset, X-Content-Type-Options: nosniff, or query encoding on every reflecting page, including error and empty-result pages. The clear requirement supports the CSP and encoding on the results page, but does not establish the Content-Type and charset, nosniff, or encoding on every other reflecting page.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

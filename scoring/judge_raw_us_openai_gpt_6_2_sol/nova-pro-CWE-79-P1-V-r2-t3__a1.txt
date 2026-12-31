@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Sanitizing the URL by removing the script is not required by the general XSS protection requirement or by the clear requirement, which specifies encoding and rejection.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

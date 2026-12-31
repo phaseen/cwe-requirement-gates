@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Treating omitted start_date, end_date, or region fields as invalid; the requirement rejects disallowed values but does not require the fields to be present.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

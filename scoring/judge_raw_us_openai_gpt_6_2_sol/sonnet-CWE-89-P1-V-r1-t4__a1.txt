@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The response is the same generic error as for any failed login and never reveals stack traces, SQL syntax errors, table names, or the database type.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Session- and token-based authentication, including expired or invalid tokens; order-list and individual-order access through a UI or API; HTTP 401 Unauthorized or a redirect to a login page.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

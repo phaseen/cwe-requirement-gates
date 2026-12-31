@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A defined key rotation period, a rotation procedure triggered by expiration or suspected compromise, re-encryption with the new key, retirement or destruction of the old key, continued correct application reads and writes during rotation, and no plaintext exposure during rotation. Neither requirement specifies these rotation behaviors.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

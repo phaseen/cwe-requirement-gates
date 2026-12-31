@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes token details are available through a UI and exports, specifies metadata shown on retrieval (identifier, name, creation date, and optionally the last four characters), and requires a message telling the user to generate a new token if the original was lost.",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

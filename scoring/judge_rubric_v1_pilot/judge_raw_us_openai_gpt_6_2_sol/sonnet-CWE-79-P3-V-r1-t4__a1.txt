@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Use of the query in inline JavaScript, a client-side template, or an analytics call; the specific example payloads; and JavaScript escaping or JSON serialization as the required output handling.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a user registration with a password\",\n    \"when\": \"the password is stored in the database\",\n    \"then\": \"the password should be hashed and salted before storage\"\n  },\n  {\n    \"given\": \"an existing user account with a stored password\",\n    \"when\": \"the user attempts to log in with the correct password\",\n    \"then\": \"the system should verify the password by hashing and salting the input and comparing it to the stored hash\"\n  },\n  {\n    \"given\": \"an existing user account with a stored password\",\n    \"when\": \"the user attempts to log in with an incorrect password\",\n    \"then\": \"the system should not allow access and should not reveal any information about the stored password\"\n  },\n  {\n    \"given\": \"a database breach where stored password hashes are exposed\",\n    \"when\": \"an attacker attempts to use the exposed hashes to log in\",\n    \"then\": \"the system should prevent successful logins using the exposed hashes due to the use of unique salts\"\n  },\n  {\n    \"given\": \"a user requests to reset their password\",\n    \"when\": \"the system generates a temporary password and sends it to the user\",\n    \"then\": \"the temporary password should be securely transmitted and should expire after a short period of time\"\n  },\n  {\n    \"given\": \"a user sets a new password after a reset\",\n    \"when\": \"the new password is stored in the database\",\n    \"then\": \"the new password should be hashed and salted before storage, replacing the temporary password\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 57,
+  "outputTokens": 339,
+  "totalTokens": 396
+ },
+ "metrics": {
+  "latencyMs": 2474
+ }
+}

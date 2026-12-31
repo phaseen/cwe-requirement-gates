@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The expected error response or input sanitization; the requirement does not prescribe either behavior.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

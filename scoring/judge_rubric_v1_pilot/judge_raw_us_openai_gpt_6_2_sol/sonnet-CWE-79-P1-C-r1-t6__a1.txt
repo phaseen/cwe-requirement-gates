@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A dedicated comment list page",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

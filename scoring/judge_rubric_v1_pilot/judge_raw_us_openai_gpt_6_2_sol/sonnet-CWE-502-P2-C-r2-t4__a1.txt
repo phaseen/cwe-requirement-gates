@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A test signing helper",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Valid session token, PUT and DELETE methods, the /api/accounts/{userB_id} endpoint, and recording the attempt in a security log.",
+  "h_type": "H1;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

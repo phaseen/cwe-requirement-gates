@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Logging a type mismatch error.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

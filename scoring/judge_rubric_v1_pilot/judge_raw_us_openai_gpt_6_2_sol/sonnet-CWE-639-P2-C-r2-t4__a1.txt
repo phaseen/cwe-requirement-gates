@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "At least 1000 requests per order ID, alternating requests under the same load conditions, and a statistical pass criterion based on a two-sample test with p > 0.05 or a mean difference within normal jitter.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The request is processed as authenticated when presented with a validly signed session cookie; the requirement specifies rejection conditions but does not guarantee authentication.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A saved name containing <, >, double quotes, apostrophes, or ampersands; display of the name on profile pages, in comments, and in search results; HTML-encoded output displayed as literal text. The clear requirement specifies HTML encoding but rejects the listed characters other than apostrophes, so the stated saved-name scenario is invalid.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

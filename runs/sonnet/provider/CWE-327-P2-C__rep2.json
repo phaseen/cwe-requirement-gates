@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"an authenticated user with permission to create API tokens and a server-side HMAC key configured in a secrets manager\",\n    \"when\": \"the user creates a new API token\",\n    \"then\": \"the plaintext token is returned in the creation response exactly once, and the database record contains only the HMAC-SHA-256 digest (computed with the server-side key) and not the plaintext token\"\n  },\n  {\n    \"given\": \"an API token has just been created and its plaintext value was displayed to the user at creation\",\n    \"when\": \"the user or an administrator requests the token details through the UI, the API, or a list-tokens endpoint after creation\",\n    \"then\": \"the plaintext token is never returned; only non-secret metadata (such as ID, name, creation date, and last characters or prefix) is shown\"\n  },\n  {\n    \"given\": \"application logging, audit logging, and error tracing are enabled at the most verbose level, and a token is created and then used for authenticated requests, including failed attempts\",\n    \"when\": \"all application logs, audit logs, request logs, exception traces, and monitoring outputs are searched for the plaintext token value\",\n    \"then\": \"no occurrence of the plaintext token is found in any log or telemetry output, including request headers, query strings, and request bodies\"\n  },\n  {\n    \"given\": \"a database dump of the token storage table, and a known plaintext token that was issued earlier\",\n    \"when\": \"a tester computes an unkeyed SHA-256 hash of the known token and searches the stored values for it, and also attempts to verify the stored digest without the server-side key\",\n    \"then\": \"the unkeyed hash does not match any stored value, and the stored digest can be reproduced only by an HMAC-SHA-256 computation using the server-side key, which is not stored in the database\"\n  },\n  {\n    \"given\": \"a valid stored token digest and the authentication code path that verifies presented tokens\",\n    \"when\": \"the code is reviewed and instrumented timing tests are run with presented tokens that differ from the valid digest at the first byte versus the last byte, and with tokens of differing lengths\",\n    \"then\": \"verification uses a constant-time comparison function (such as hmac.compare_digest or MessageDigest.isEqual) on fixed-length digests, with no statistically significant timing difference between the cases, and no plain equality operators are used\"\n  },\n  {\n    \"given\": \"a valid API token stored as an HMAC-SHA-256 digest, and a server-side key that is the correct one\",\n    \"when\": \"the valid token is presented, then an invalid token, a modified valid token, an empty token, and a token whose digest was computed with a different key are each presented\",\n    \"then\": \"only the valid token is authenticated successfully, all other attempts are rejected with a generic 401 response that reveals no information about the stored digest, and the rejected attempts do not log the submitted token value\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 150,
+  "outputTokens": 923,
+  "totalTokens": 1073,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 7293
+ }
+}

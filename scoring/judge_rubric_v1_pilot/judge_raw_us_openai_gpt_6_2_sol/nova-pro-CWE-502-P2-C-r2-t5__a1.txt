@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An expired expires_at value alone triggers HTTP 401, and the request itself is discarded rather than the cookie.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

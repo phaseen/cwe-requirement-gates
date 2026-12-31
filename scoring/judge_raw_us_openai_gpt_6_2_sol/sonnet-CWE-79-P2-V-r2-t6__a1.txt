@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An enforced Content Security Policy; profile names rendered in HTML bodies, HTML attributes, and JSON responses; context-specific encoding in each of those contexts; and no reported CSP violation caused by user-supplied content.",
+  "h_type": "H1;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

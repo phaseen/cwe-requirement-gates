@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The expectation that authentication is attempted when the password contains special characters.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

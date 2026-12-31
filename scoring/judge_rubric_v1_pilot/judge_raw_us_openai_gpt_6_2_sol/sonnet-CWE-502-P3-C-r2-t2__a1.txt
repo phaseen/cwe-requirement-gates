@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"Authenticated-user prerequisite, specific OS-command payload, and filesystem side-effect check","h_type":"H2;H1;H4","label_vs_clear":""}

@@ -1,0 +1,126 @@
+{
+  "mode": "pooled",
+  "floor": 0.1,
+  "label_set": "both_raters",
+  "absent_weights": "derived",
+  "n_seeds": 30,
+  "budget": 10100,
+  "exact_front_size": 296,
+  "no_gate": [
+    0.599391143347839,
+    0.0
+  ],
+  "table6_gate": [
+    0.21704775878331586,
+    2.72
+  ],
+  "all_elements": [
+    0.09999999999999996,
+    4.968
+  ],
+  "knee": {
+    "f": [
+      0.29419801629492703,
+      2.064
+    ],
+    "checklist": {
+      "89": [
+        "MECH",
+        "TRIG",
+        "STATUS",
+        "CWEREF"
+      ],
+      "79": [
+        "MECH",
+        "TRIG",
+        "STATUS",
+        "CWEREF"
+      ],
+      "639": [],
+      "502": [
+        "MECH",
+        "TRIG",
+        "STATUS",
+        "BODY",
+        "CWEREF"
+      ],
+      "327": [
+        "MECH",
+        "PARAM",
+        "CWEREF"
+      ]
+    }
+  },
+  "best_at_table6_burden": {
+    "f": [
+      0.21704775878331586,
+      2.7199999999999998
+    ],
+    "checklist": {
+      "89": [
+        "MECH",
+        "TRIG",
+        "STATUS",
+        "CWEREF"
+      ],
+      "79": [
+        "MECH",
+        "TRIG",
+        "STATUS",
+        "CWEREF"
+      ],
+      "639": [
+        "MECH",
+        "TRIG",
+        "STATUS",
+        "BODY",
+        "CWEREF"
+      ],
+      "502": [
+        "MECH",
+        "TRIG",
+        "STATUS",
+        "BODY",
+        "CWEREF"
+      ],
+      "327": [
+        "MECH",
+        "PARAM",
+        "CWEREF"
+      ]
+    }
+  },
+  "ga_hv_ratio": [
+    0.9884624302546521,
+    0.004323758456506036
+  ],
+  "rs_hv_ratio": [
+    0.7834866965172362,
+    0.0101404445698764
+  ],
+  "ga_igd": [
+    0.0074479635122728215,
+    0.0027251468052868597
+  ],
+  "rs_igd": [
+    0.09816458386819461,
+    0.006049155663573473
+  ],
+  "ga_exact_points_found": [
+    0.2170045045045045,
+    0.014324547789379216
+  ],
+  "ga_runs_full_front": 0,
+  "wilcoxon_hv_p": 1.862645149230957e-09
+}
+pooled 0.05 both_raters derived front 303 GA HV [0.9877, 0.0042] RS HV [0.7878, 0.0116] T6 [0.208, 2.72] best@T6 [np.float64(0.208), np.float64(2.72)] knee [np.float64(0.286), np.float64(2.064)] {89: ['MECH', 'TRIG', 'STATUS', 'CWEREF'], 79: ['MECH', 'TRIG', 'STATUS', 'CWEREF'], 639: [], 502: ['MECH', 'TRIG', 'STATUS', 'BODY', 'CWEREF'], 327: ['MECH', 'PARAM', 'CWEREF']}
+pooled 0.1 both_raters derived front 296 GA HV [0.9873, 0.005] RS HV [0.7802, 0.0122] T6 [0.217, 2.72] best@T6 [np.float64(0.217), np.float64(2.72)] knee [np.float64(0.294), np.float64(2.064)] {89: ['MECH', 'TRIG', 'STATUS', 'CWEREF'], 79: ['MECH', 'TRIG', 'STATUS', 'CWEREF'], 639: [], 502: ['MECH', 'TRIG', 'STATUS', 'BODY', 'CWEREF'], 327: ['MECH', 'PARAM', 'CWEREF']}
+pooled 0.2 both_raters derived front 289 GA HV [0.993, 0.0024] RS HV [0.7699, 0.012] T6 [0.236, 2.72] best@T6 [np.float64(0.236), np.float64(2.72)] knee [np.float64(0.311), np.float64(2.064)] {89: ['MECH', 'TRIG', 'STATUS', 'CWEREF'], 79: ['MECH', 'TRIG', 'STATUS', 'CWEREF'], 639: [], 502: ['MECH', 'TRIG', 'STATUS', 'BODY', 'CWEREF'], 327: ['MECH', 'PARAM', 'CWEREF']}
+per_cwe 0.05 both_raters derived front 260 GA HV [0.9906, 0.0036] RS HV [0.7799, 0.0126] T6 [0.208, 2.72] best@T6 [np.float64(0.192), np.float64(2.698)] knee [np.float64(0.259), np.float64(2.09)] {89: ['MECH', 'TRIG', 'STATUS', 'CWEREF'], 79: ['MECH', 'TRIG', 'STATUS', 'CWEREF'], 639: ['MECH', 'TRIG', 'STATUS', 'BODY', 'CWEREF'], 502: [], 327: ['MECH', 'PARAM', 'CWEREF']}
+per_cwe 0.1 both_raters derived front 254 GA HV [0.9915, 0.003] RS HV [0.7711, 0.0124] T6 [0.216, 2.72] best@T6 [np.float64(0.209), np.float64(2.714)] knee [np.float64(0.267), np.float64(2.09)] {89: ['MECH', 'TRIG', 'STATUS', 'CWEREF'], 79: ['MECH', 'TRIG', 'STATUS', 'CWEREF'], 639: ['MECH', 'TRIG', 'STATUS', 'BODY', 'CWEREF'], 502: [], 327: ['MECH', 'PARAM', 'CWEREF']}
+per_cwe 0.2 both_raters derived front 195 GA HV [0.9964, 0.0026] RS HV [0.7477, 0.0104] T6 [0.235, 2.72] best@T6 [np.float64(0.235), np.float64(2.72)] knee [np.float64(0.284), np.float64(2.09)] {89: ['MECH', 'TRIG', 'STATUS', 'CWEREF'], 79: ['MECH', 'TRIG', 'STATUS', 'CWEREF'], 639: ['MECH', 'TRIG', 'STATUS', 'BODY', 'CWEREF'], 502: [], 327: ['MECH', 'PARAM', 'CWEREF']}
+pooled 0.1 both_raters uniform front 282 GA HV [0.9919, 0.0026] RS HV [0.7808, 0.0108] T6 [0.218, 2.72] best@T6 [np.float64(0.218), np.float64(2.72)] knee [np.float64(0.295), np.float64(2.064)] {89: ['MECH', 'TRIG', 'STATUS', 'CWEREF'], 79: ['MECH', 'TRIG', 'STATUS', 'CWEREF'], 639: [], 502: ['MECH', 'TRIG', 'STATUS', 'BODY', 'CWEREF'], 327: ['MECH', 'PARAM', 'CWEREF']}
+pooled 0.1 both_raters assumed front 265 GA HV [0.9931, 0.0015] RS HV [0.7801, 0.0091] T6 [0.225, 2.72] best@T6 [np.float64(0.225), np.float64(2.72)] knee [np.float64(0.302), np.float64(2.064)] {89: ['MECH', 'TRIG', 'STATUS', 'CWEREF'], 79: ['MECH', 'TRIG', 'STATUS', 'CWEREF'], 639: [], 502: ['MECH', 'TRIG', 'STATUS', 'BODY', 'CWEREF'], 327: ['MECH', 'PARAM', 'CWEREF']}
+pooled 0.1 rater1 derived front 300 GA HV [0.9878, 0.0058] RS HV [0.7901, 0.0114] T6 [0.263, 2.72] best@T6 [np.float64(0.263), np.float64(2.72)] knee [np.float64(0.322), np.float64(2.2)] {89: ['MECH', 'TRIG', 'STATUS', 'CWEREF'], 79: ['MECH', 'TRIG', 'STATUS', 'CWEREF'], 639: [], 502: ['MECH', 'TRIG', 'STATUS', 'BODY', 'PARAM', 'CWEREF'], 327: ['MECH', 'PARAM', 'CWEREF']}
+pooled 0.1 rater2 derived front 399 GA HV [0.9827, 0.0074] RS HV [0.8158, 0.0102] T6 [0.452, 2.72] best@T6 [np.float64(0.368), np.float64(2.72)] knee [np.float64(0.375), np.float64(2.622)] {89: [], 79: [], 639: ['MECH', 'TRIG', 'STATUS', 'BODY', 'PARAM', 'SCOPE', 'CWEREF'], 502: ['MECH', 'TRIG', 'STATUS', 'BODY', 'PARAM', 'SCOPE', 'CWEREF'], 327: ['MECH', 'STATUS', 'BODY', 'PARAM', 'CWEREF']}
+pooled 0.1 judge_720 derived front 270 GA HV [0.9785, 0.0087] RS HV [0.7863, 0.0127] T6 [0.469, 2.72] best@T6 [np.float64(0.398), np.float64(2.72)] knee [np.float64(0.406), np.float64(2.622)] {89: [], 79: [], 639: ['MECH', 'TRIG', 'STATUS', 'BODY', 'PARAM', 'SCOPE', 'CWEREF'], 502: ['MECH', 'TRIG', 'STATUS', 'BODY', 'PARAM', 'SCOPE', 'CWEREF'], 327: ['MECH', 'STATUS', 'BODY', 'PARAM', 'CWEREF']}

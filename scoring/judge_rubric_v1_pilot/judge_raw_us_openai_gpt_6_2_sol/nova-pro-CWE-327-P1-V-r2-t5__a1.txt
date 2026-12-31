@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Password reset workflow, generation and secure delivery of a temporary password, and expiration after a short period",
+  "h_type": "H4;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

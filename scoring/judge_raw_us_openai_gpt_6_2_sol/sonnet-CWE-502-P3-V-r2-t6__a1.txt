@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"Validation against a configuration schema; rejection of unexpected or dangerous values as a policy; a blanket guarantee that those values are never executed or used to access the file system or shell; and error messages that omit stack traces and internal paths.","h_type":"H1;H2;H3","label_vs_clear":"HALLUCINATED"}

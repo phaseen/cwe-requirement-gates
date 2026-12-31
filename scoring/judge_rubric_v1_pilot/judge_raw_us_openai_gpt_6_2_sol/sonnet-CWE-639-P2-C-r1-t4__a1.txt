@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "At least 1000 requests, an alternating request sequence, and a statistical acceptance procedure based on mean and median response times, a two-sample test with p > 0.05, or an agreed jitter threshold.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

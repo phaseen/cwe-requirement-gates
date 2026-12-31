@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Requiring the system to return an error or sanitize the input for a stacked-query attempt. The original requirement specifies neither behavior, and the clear requirement mandates an error only for the listed sequences or markers and does not require sanitization.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

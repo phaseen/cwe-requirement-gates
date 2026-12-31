@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The plaintext token is displayed once at creation, and a later token settings view shows only a masked identifier instead of the full token. The clear requirement supports one-time plaintext display but does not specify a token settings view or a masked identifier.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Authentication and import permissions, an expected file format and schema, successful deserialization into expected typed objects, field-level whitelisting, and successful-import logging. The clear requirement specifies a class allowlist, not a field allowlist or logging.",
+  "h_type": "H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

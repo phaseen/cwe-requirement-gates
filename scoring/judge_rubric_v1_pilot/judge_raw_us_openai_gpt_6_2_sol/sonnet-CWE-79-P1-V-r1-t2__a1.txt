@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The comment form, the specific img/onerror payload, neutralization by output encoding or sanitization, and the requirement that the rendered DOM contain no onerror handler.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Enabled debug, request/response, and audit logging and error tracking; searches of audit trails, error reports, APM traces, and database query logs; inspection of Authorization header contents; and mandatory redaction or masking of sensitive headers and fields.",
+  "h_type": "H1;H4",
+  "label_vs_clear": ""
+}

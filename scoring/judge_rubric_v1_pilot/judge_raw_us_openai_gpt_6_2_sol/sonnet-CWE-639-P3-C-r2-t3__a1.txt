@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The assertion that the entire response contains no revealing invoice metadata; the requirement specifies the status, exact body, and absence of file content, but does not constrain metadata in response headers.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

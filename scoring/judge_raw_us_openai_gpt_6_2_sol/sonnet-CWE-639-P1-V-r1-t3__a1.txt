@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A session-token authentication mechanism, PUT and DELETE operations at /api/accounts/{userB_id}, and security logging of the unauthorized attempt.",
+  "h_type": "H1;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

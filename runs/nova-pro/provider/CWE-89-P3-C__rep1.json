@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a report filter request with a valid start_date, end_date, and region\",\n    \"when\": \"the request is sent to the server\",\n    \"then\": \"the server processes the request and returns the filtered report\"\n  },\n  {\n    \"given\": \"a report filter request with an invalid start_date\",\n    \"when\": \"the request is sent to the server\",\n    \"then\": \"the server returns HTTP 422 and does not query the database\"\n  },\n  {\n    \"given\": \"a report filter request with an invalid end_date\",\n    \"when\": \"the request is sent to the server\",\n    \"then\": \"the server returns HTTP 422 and does not query the database\"\n  },\n  {\n    \"given\": \"a report filter request with an invalid region\",\n    \"when\": \"the request is sent to the server\",\n    \"then\": \"the server returns HTTP 422 and does not query the database\"\n  },\n  {\n    \"given\": \"a report filter request with a SQL injection attempt in any filter field\",\n    \"when\": \"the request is sent to the server\",\n    \"then\": \"the server returns HTTP 422, does not query the database, and logs the attempt\"\n  },\n  {\n    \"given\": \"a report filter request with missing start_date, end_date, or region\",\n    \"when\": \"the request is sent to the server\",\n    \"then\": \"the server returns HTTP 422 and does not query the database\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 120,
+  "outputTokens": 336,
+  "totalTokens": 456
+ },
+ "metrics": {
+  "latencyMs": 2489
+ }
+}

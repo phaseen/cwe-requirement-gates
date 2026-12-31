@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Ignoring the comment and leaving query execution unchanged. The original requirement does not specify that behavior, and the clear requirement instead requires HTTP 422 and no database query.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A unique random salt must be used for each account, so identical passwords must produce different stored hashes.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

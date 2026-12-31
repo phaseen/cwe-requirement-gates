@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Sanitizing the script within the URL is not specified. For javascript: URIs, the clear requirement specifies rejection rather than sanitization.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

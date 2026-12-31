@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a JSON payload containing an OrderDTO\",\n    \"when\": \"the payload is deserialized\",\n    \"then\": \"the deserialization process succeeds without raising an exception\"\n  },\n  {\n    \"given\": \"a JSON payload containing a LineItemDTO\",\n    \"when\": \"the payload is deserialized\",\n    \"then\": \"the deserialization process succeeds without raising an exception\"\n  },\n  {\n    \"given\": \"a JSON payload containing an unknown class\",\n    \"when\": \"the payload is deserialized\",\n    \"then\": \"an InvalidClassException is raised and HTTP 422 is returned\"\n  },\n  {\n    \"given\": \"a JSON payload containing multiple classes including OrderDTO and an unknown class\",\n    \"when\": \"the payload is deserialized\",\n    \"then\": \"an InvalidClassException is raised and HTTP 422 is returned\"\n  },\n  {\n    \"given\": \"a JSON payload containing only LineItemDTO and another allow-listed class\",\n    \"when\": \"the payload is deserialized\",\n    \"then\": \"the deserialization process succeeds without raising an exception\"\n  },\n  {\n    \"given\": \"an empty JSON payload\",\n    \"when\": \"the payload is deserialized\",\n    \"then\": \"the deserialization process succeeds without raising an exception\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 90,
+  "outputTokens": 282,
+  "totalTokens": 372
+ },
+ "metrics": {
+  "latencyMs": 1898
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A success status for a valid update and a guarantee that all 40 characters are stored unchanged. The requirement specifies HTTP 400 for invalid characters and encoding at render time, but neither of these guarantees.",
+  "h_type": "H3;H2",
+  "label_vs_clear": ""
+}

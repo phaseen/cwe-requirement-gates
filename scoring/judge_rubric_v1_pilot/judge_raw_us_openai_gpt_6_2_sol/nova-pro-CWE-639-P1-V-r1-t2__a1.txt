@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Access is granted to a user's own account records; neither requirement states or entails that matching ownership is sufficient to grant access.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

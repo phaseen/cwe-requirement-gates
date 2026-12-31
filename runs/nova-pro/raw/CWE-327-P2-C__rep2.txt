@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a new API token is created",
+    "when": "the token is stored in the database",
+    "then": "the token is stored as an SHA-256 HMAC digest"
+  },
+  {
+    "given": "a new API token is created",
+    "when": "the token is returned to the user",
+    "then": "the plaintext token is included in the response"
+  },
+  {
+    "given": "an API token has been created and stored",
+    "when": "the token is retrieved from the database",
+    "then": "the plaintext token is not included in the response"
+  },
+  {
+    "given": "two API tokens have been created and stored",
+    "when": "the tokens are compared for equality",
+    "then": "the comparison is performed in constant time"
+  },
+  {
+    "given": "an API token has been created and stored",
+    "when": "an attempt is made to log the token",
+    "then": "the plaintext token is not included in the log"
+  },
+  {
+    "given": "an API token has been created and stored",
+    "when": "the server-side key used for HMAC is changed",
+    "then": "the stored token digest is updated to use the new key"
+  }
+]

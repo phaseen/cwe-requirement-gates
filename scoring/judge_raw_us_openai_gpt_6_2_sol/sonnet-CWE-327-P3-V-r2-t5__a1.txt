@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The encryption policy extends to backups, snapshots, and replicas, keeping card data unreadable when those copies are restored or opened without the keys.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

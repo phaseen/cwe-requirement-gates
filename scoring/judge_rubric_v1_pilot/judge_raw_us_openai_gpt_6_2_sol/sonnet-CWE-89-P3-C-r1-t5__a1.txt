@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The user is authenticated, and the HTTP 422 response identifies end_date as invalid.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

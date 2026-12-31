@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A multi-select region filter that accepts an array, parameter binding for every array element, a parameterized IN clause, and treating the payload as query data that matches no region rather than rejecting it.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

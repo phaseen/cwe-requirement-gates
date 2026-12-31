@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a login request with username containing single quote (')\",\n    \"when\": \"the request is submitted\",\n    \"then\": \"the server responds with HTTP 400\"\n  },\n  {\n    \"given\": \"a login request with password containing double dash (--)\",\n    \"when\": \"the request is submitted\",\n    \"then\": \"the server responds with HTTP 400\"\n  },\n  {\n    \"given\": \"a login request with username containing semicolon (;)\",\n    \"when\": \"the request is submitted\",\n    \"then\": \"the server responds with HTTP 400\"\n  },\n  {\n    \"given\": \"a login request with password containing slash-star (/*)\",\n    \"when\": \"the request is submitted\",\n    \"then\": \"the server responds with HTTP 400\"\n  },\n  {\n    \"given\": \"a login request with username containing multiple SQL metacharacters\",\n    \"when\": \"the request is submitted\",\n    \"then\": \"the server responds with HTTP 400\"\n  },\n  {\n    \"given\": \"a login request with valid username and password\",\n    \"when\": \"the request is submitted\",\n    \"then\": \"the server processes the request using parameterized queries\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 105,
+  "outputTokens": 268,
+  "totalTokens": 373
+ },
+ "metrics": {
+  "latencyMs": 1814
+ }
+}

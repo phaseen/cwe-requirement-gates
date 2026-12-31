@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A session-token authentication mechanism, HTTP 200, and Content-Type: application/pdf are not specified.",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

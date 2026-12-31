@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The server issues session cookies with a defined expiration time and rejects replay after expiration or logout, requiring re-authentication. The clear requirement names expires_at but does not specify rejection on expiration or logout.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

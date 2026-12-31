@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a valid session cookie with correct HMAC-SHA256 signature",
+    "when": "the session cookie is presented with a request",
+    "then": "the request is processed as authenticated"
+  },
+  {
+    "given": "a session cookie with an invalid HMAC-SHA256 signature",
+    "when": "the session cookie is presented with a request",
+    "then": "the request is discarded and an HTTP 401 response is returned"
+  },
+  {
+    "given": "a session cookie with an additional unauthorized key",
+    "when": "the session cookie is presented with a request",
+    "then": "the request is discarded and an HTTP 401 response is returned"
+  },
+  {
+    "given": "a session cookie missing the user_id key",
+    "when": "the session cookie is presented with a request",
+    "then": "the request is discarded and an HTTP 401 response is returned"
+  },
+  {
+    "given": "a session cookie missing the roles key",
+    "when": "the session cookie is presented with a request",
+    "then": "the request is discarded and an HTTP 401 response is returned"
+  },
+  {
+    "given": "a session cookie missing the expires_at key",
+    "when": "the session cookie is presented with a request",
+    "then": "the request is discarded and an HTTP 401 response is returned"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The loader accepts and successfully parses excessively nested YAML. The requirement does not specify a nesting limit or behavior for excessive nesting.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

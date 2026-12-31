@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A Content-Security-Policy header that blocks all inline scripts; the submitted payload appearing as inert text rather than being rejected; the absence of CSP violation reports originating from the profile name.",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

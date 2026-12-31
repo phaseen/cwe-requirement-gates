@@ -1,0 +1,6 @@
+{
+  "label": "TRACEABLE",
+  "unsupported_element": "Against the clear requirement: encryption of all stored card data, rather than only the card_number column.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Schema validation of field types and extra properties; whole-import rejection without partial persistence; an error message that omits internal class names, stack traces, and file paths",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

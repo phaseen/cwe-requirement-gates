@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement to refuse native-format files or handle them only with a strictly typed, data-only parser, and the blanket prohibition on native object deserialization of untrusted input.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

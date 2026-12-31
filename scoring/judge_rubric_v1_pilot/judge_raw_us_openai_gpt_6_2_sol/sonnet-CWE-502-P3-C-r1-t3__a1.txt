@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The guarantee that no part of the configuration is stored or applied",
+  "h_type": "H4",
+  "label_vs_clear": ""
+}

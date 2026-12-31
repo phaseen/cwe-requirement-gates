@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An empty JSON payload as a valid input, and successful deserialization of that payload without exceptions.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

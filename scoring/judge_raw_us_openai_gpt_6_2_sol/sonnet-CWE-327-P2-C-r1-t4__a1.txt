@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"The requirement does not specify a database or guarantee that a database dump excludes the HMAC key and therefore cannot be used to verify token guesses.","h_type":"H1","label_vs_clear":""}

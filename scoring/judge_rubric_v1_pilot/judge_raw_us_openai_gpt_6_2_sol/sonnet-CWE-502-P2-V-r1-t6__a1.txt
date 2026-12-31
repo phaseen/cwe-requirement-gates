@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Handling of malformed, truncated, empty, or incorrectly encoded cookies; the explicit no-crash and no-stack-trace guarantees; fallback to a new unauthenticated session; and issuance of a fresh session identifier",
+  "h_type": "H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

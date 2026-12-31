@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A maximum upload size; rejection before or during parsing based on size or a mismatch between the file extension, declared content type, and actual content; a guarantee against writing the file to executable or web-accessible locations; and a clear, non-revealing error message for those failures.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

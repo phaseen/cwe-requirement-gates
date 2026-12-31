@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "YAML as a supported configuration format, an upload size limit, storage of the parsed configuration values, and a guarantee that no errors or security warnings are raised.",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

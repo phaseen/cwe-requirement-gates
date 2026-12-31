@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The specific serialization-gadget markers `__class__` and `$type`, and the blanket assertion that no object deserialization occurs. The requirement specifies rejection of unexpected keys, not a prohibition on deserializing the JSON object.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Legacy display_name records containing markup are assumed to exist, although the requirement does not specify any legacy-data exception to the character allowlist.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

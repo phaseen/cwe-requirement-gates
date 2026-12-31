@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Acceptance of an empty YAML file and parsing it as an empty map",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

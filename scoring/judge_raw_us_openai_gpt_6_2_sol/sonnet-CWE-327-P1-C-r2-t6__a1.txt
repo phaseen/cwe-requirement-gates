@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An available login endpoint and a specific login flow that accepts the correct password and rejects the incorrect password; the requirement also does not specify a separate check of login-time logging.",
+  "h_type": "H1;H4",
+  "label_vs_clear": ""
+}

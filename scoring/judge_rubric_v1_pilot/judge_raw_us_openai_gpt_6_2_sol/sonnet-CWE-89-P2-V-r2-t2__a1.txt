@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The specific stacked-query payload, the assumption that a users table exists, and the expected alternatives of a normal 'no results' response or a safe validation error. The clear requirement specifies HTTP 400 for the comment marker, not a 'no results' response.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

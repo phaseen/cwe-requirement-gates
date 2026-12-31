@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The username and password fields, the specific time-based payloads and boolean-based testing mechanism, and the expectations that response time matches a normal failed login and response content is identical across all payloads.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

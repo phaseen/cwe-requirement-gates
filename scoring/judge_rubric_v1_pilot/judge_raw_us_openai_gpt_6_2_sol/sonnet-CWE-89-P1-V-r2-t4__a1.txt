@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A database connected to the login form that can return verbose errors; a username field; the single-quote and unbalanced-parenthesis test inputs; a generic error message identical to other failed-login messages; and nondisclosure of stack traces, SQL syntax, table names, and database type.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

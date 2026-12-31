@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Treating a cookie as invalid solely because it lacks the roles key, and discarding the request rather than the cookie.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

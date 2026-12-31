@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify that key unavailability prevents plaintext from being returned, that rotation makes new records use the new key version while older records remain decryptable using a recorded key version, or that all key use is recorded in a KMS audit log.",
+  "h_type": "H2;H3;H4",
+  "label_vs_clear": ""
+}

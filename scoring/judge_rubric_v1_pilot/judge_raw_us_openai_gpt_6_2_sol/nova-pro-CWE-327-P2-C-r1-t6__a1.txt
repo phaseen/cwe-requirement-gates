@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A client-facing mechanism for requesting the token after creation.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

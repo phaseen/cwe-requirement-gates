@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The existence of a numeric report filter such as minimum order amount, a numeric-only validation rule, and rejection with a validation error without running a query with the submitted value.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

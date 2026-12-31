@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Verbose logging is enabled; responses contain no database error details or stack traces; filter payloads are bound as query parameters and the logs show that binding.",
+  "h_type": "H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

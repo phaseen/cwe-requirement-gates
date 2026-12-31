@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The 1 MB size limit, the JSON/YAML/XML allowlist, rejection before full parsing based on size or file-content validation, and HTTP 413 or 400.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

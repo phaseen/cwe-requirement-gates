@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The original requirement does not specify hash-based storage or verification. Neither requirement specifies authentication outcomes or guarantees that the response contains neither the plaintext password nor its hash.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

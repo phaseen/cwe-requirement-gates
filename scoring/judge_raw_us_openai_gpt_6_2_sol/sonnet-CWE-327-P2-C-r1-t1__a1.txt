@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The server-side HMAC key is configured in a secrets manager, and the token digest is stored in a database record.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Server-side signing with the current secret key and verification of the session cookie's signature",
+  "h_type": "H1",
+  "label_vs_clear": "TRACEABLE"
+}

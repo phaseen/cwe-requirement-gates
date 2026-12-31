@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Support for links in comments in Markdown or HTML form, removal or neutralization of javascript: URLs, and a URL-scheme allowlist limited to http, https, and mailto.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

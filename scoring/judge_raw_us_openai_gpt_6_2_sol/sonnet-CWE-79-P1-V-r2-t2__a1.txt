@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test requires the submitted payload to be output-encoded or sanitized. The original requirement does not specify either mechanism; the clear requirement calls for rejecting this payload because it contains an onerror handler.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

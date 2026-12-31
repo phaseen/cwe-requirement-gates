@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A maximum allowed size for serialized data that triggers rejection, and logging a size limit exceeded error.",
+  "h_type": "H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

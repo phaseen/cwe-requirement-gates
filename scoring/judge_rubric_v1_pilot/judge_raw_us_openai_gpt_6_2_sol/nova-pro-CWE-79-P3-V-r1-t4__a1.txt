@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The specific onerror payload and the expectation that the page encodes it and displays it as plain text.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

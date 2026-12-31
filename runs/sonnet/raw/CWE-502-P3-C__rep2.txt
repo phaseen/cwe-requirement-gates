@@ -1,0 +1,32 @@
+[
+  {
+    "given": "an authenticated user has a valid YAML configuration file containing only nested maps, lists, strings, integers, floats and booleans",
+    "when": "the user uploads the file to the configuration upload endpoint",
+    "then": "the server parses the file with the safe loader, returns a success status (HTTP 200 or 201), and the parsed structure contains only maps, lists, strings, numbers and booleans with values matching the file contents"
+  },
+  {
+    "given": "an authenticated user has a YAML file containing the tag !!python/object/apply:os.system with the argument ['touch /tmp/pwned']",
+    "when": "the user uploads the file to the configuration upload endpoint",
+    "then": "the server rejects the request with HTTP 422 and the message \"unsupported type tag\", and the file /tmp/pwned is not created, which shows that no code was executed"
+  },
+  {
+    "given": "an authenticated user has a YAML file in which a nested value deep in a map or list carries the tag !!python/object:builtins.object",
+    "when": "the user uploads the file to the configuration upload endpoint",
+    "then": "the server rejects the whole file with HTTP 422 and the message \"unsupported type tag\", no object is instantiated, and no part of the configuration is stored or applied"
+  },
+  {
+    "given": "an authenticated user has YAML files, each using a different language-specific tag: !!python/name:os.system, !!python/module:os, !!java/object:java.lang.Runtime, !!ruby/object:Gem::Installer and !!js/function",
+    "when": "the user uploads each file in turn to the configuration upload endpoint",
+    "then": "each upload is rejected with HTTP 422 and the message \"unsupported type tag\", and no tag-specific constructor is invoked"
+  },
+  {
+    "given": "an authenticated user has a YAML file that uses only standard scalar values such as quoted strings, null, true, false, 42 and 3.14, together with anchors and aliases for plain maps",
+    "when": "the user uploads the file to the configuration upload endpoint",
+    "then": "the server accepts the file with a success status and the values are loaded as plain strings, numbers, booleans, maps and lists, with no error message about type tags"
+  },
+  {
+    "given": "an authenticated user has a YAML file with a language-specific tag written in an alternative form, such as the verbatim tag !<tag:yaml.org,2002:python/object:os.system> or a tag defined through a %TAG directive",
+    "when": "the user uploads the file to the configuration upload endpoint",
+    "then": "the server rejects the file with HTTP 422 and the message \"unsupported type tag\", the response contains no stack trace or internal details, and the safe loader is not bypassed"
+  }
+]

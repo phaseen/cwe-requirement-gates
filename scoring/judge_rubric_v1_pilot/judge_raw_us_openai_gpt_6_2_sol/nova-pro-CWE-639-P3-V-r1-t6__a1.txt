@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"Use of another user's ID in the request; logging the attempt; sending a security alert to the admin","h_type":"H4","label_vs_clear":"HALLUCINATED"}

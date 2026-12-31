@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system detects URL manipulation, rather than simply denying access to another user's invoice.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

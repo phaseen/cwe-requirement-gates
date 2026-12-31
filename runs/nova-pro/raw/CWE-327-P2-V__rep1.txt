@@ -1,0 +1,32 @@
+[
+  {
+    "given": "an API token is generated",
+    "when": "the token is stored in the system",
+    "then": "the token should be encrypted before storage"
+  },
+  {
+    "given": "an API token is retrieved from storage",
+    "when": "the token is accessed",
+    "then": "the token should be decrypted for use"
+  },
+  {
+    "given": "an unauthorized user attempts to access stored API tokens",
+    "when": "the user requests token data",
+    "then": "access should be denied and an error message should be returned"
+  },
+  {
+    "given": "an API token is no longer valid",
+    "when": "the token is revoked",
+    "then": "the token should be removed from storage"
+  },
+  {
+    "given": "a security audit is performed on stored API tokens",
+    "when": "the audit checks for encryption",
+    "then": "all tokens should be found to be encrypted"
+  },
+  {
+    "given": "an API token is being transmitted over the network",
+    "when": "the token is sent in a request",
+    "then": "the token should be sent over a secure connection (e.g. HTTPS)"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A cookie missing the roles key causes the request to be discarded and an HTTP 401 response to be returned. The requirement forbids extra keys but does not require roles to be present.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

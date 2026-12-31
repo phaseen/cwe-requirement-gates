@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not guarantee that a DELETE request with matching owner_id and user_id will avoid HTTP 403 or be processed.",
+  "h_type": "H3;H2",
+  "label_vs_clear": ""
+}

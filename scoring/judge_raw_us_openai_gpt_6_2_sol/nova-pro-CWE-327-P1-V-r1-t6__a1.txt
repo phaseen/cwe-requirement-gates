@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The original requirement does not specify hashing or fresh salt generation. The clear requirement specifies bcrypt hashing but does not require generating a new salt on password change.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

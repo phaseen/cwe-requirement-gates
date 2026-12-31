@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The build fails or an alert is raised if a prohibited algorithm or mode is added.",
+  "h_type": "H4",
+  "label_vs_clear": ""
+}

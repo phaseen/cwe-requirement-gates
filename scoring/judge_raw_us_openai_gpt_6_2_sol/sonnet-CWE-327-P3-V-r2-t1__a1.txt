@@ -1,0 +1,6 @@
+{
+  "label": "TRACEABLE",
+  "unsupported_element": "Against the clear requirement only: the test extends the encryption policy from the card_number column to all sensitive card fields.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

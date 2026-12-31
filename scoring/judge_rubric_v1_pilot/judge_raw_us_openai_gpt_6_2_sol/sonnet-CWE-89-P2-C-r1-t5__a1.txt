@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "database query logging is enabled",
+  "h_type": "H4",
+  "label_vs_clear": ""
+}

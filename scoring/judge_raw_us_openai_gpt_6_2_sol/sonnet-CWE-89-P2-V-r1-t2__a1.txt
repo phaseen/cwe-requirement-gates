@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify that the payload is handled as a literal string or that the response is a normal empty or no-match result. The clear requirement instead mandates HTTP 400 and no query execution because the payload contains a comment marker.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Redirect to an error page or display of an access denied message.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "TRACEABLE",
+  "unsupported_element": "Against the clear requirement only: the test asserts that all order views display only the customer's own orders, but the requirement covers only GET /orders/{order_id}.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

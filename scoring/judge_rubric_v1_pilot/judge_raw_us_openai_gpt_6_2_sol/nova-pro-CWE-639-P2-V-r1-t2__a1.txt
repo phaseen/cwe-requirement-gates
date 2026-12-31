@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Using a URL parameter and displaying an error message. Against the clear requirement, only the error message is unsupported: it specifies HTTP 404 with an empty body.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

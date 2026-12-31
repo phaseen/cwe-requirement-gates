@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The existence of a database table named reports, asserted by the claim that it remains intact.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

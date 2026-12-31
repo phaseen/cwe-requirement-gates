@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test requires an error response or input sanitization. The original requirement specifies neither. The clear requirement mandates an error only for the listed input patterns and specifies parameter binding, not sanitization.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

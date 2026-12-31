@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The original requirement does not specify a date-range filter or strict format validation. Neither requirement specifies sort-order or column-selection parameters, an allow-list of columns and sort directions, the database schema named in the examples, or a blanket guarantee that no data from other tables is returned.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

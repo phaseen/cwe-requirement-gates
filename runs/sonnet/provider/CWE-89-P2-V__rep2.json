@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A search form backed by a database, and a user who is on the search page\",\n    \"when\": \"The user submits the classic tautology payload ' OR '1'='1 as the search term\",\n    \"then\": \"The input is treated as a literal string, no extra records are returned beyond genuine matches, and no SQL error is displayed\"\n  },\n  {\n    \"given\": \"A search endpoint that accepts a query parameter\",\n    \"when\": \"A request is sent with a stacked-query payload such as '; DROP TABLE users; --\",\n    \"then\": \"The payload is not executed as SQL, the users table remains intact, and the application returns a normal 'no results' response or a safe validation error\"\n  },\n  {\n    \"given\": \"A search feature that returns columns from a single table\",\n    \"when\": \"The user submits a UNION-based payload such as ' UNION SELECT username, password FROM users --\",\n    \"then\": \"No data from other tables is included in the results, and the response contains only legitimate search matches or an empty result set\"\n  },\n  {\n    \"given\": \"A search endpoint where database errors could potentially leak information\",\n    \"when\": \"The user submits malformed input containing unbalanced quotes and SQL syntax such as \\\" ' \\\\\\\" ) ( ;\",\n    \"then\": \"The application returns a generic error or empty result without exposing stack traces, SQL statements, table names, or database engine details\"\n  },\n  {\n    \"given\": \"A search endpoint that could be vulnerable to blind SQL injection through timing\",\n    \"when\": \"The user submits time-delay payloads such as '; WAITFOR DELAY '0:0:10' -- or ' OR SLEEP(10) --\",\n    \"then\": \"The response time is comparable to that of a normal query, showing the delay command was not executed\"\n  },\n  {\n    \"given\": \"A search feature that accepts input from multiple channels (query string, POST body, JSON fields, headers) and encoded characters\",\n    \"when\": \"SQL injection payloads, including URL-encoded, double-encoded and Unicode-encoded variants, are submitted through each input channel\",\n    \"then\": \"All inputs are handled via parameterized queries or prepared statements, no payload alters the query logic, and legitimate searches containing special characters such as apostrophes (e.g., O'Brien) still return correct results\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 93,
+  "outputTokens": 745,
+  "totalTokens": 838,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 5692
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 200 and a response body containing the appropriate product data",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

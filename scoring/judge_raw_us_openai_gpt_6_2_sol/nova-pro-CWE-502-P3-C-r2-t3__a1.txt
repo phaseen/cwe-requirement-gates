@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Returning HTTP 422 with the message 'unsupported type tag' for a complex YAML key using !!map, which is a standard YAML tag, not a language-specific type tag.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

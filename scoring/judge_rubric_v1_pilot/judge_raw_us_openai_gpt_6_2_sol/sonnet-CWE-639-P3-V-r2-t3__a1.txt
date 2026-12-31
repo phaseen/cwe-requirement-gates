@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An invoice download endpoint addressed by a known invoice ID and URL, a rejection policy for unauthenticated clients, and the specific responses of HTTP 401 Unauthorized or a redirect to login.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The generic HTTP 401 response and the assertion that the response reveals no information about the stored digest.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

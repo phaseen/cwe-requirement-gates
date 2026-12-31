@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system returns an invoice list containing only User A's invoices; neither requirement specifies invoice-list behavior.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

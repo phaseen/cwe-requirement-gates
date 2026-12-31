@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"an API token is generated\",\n    \"when\": \"the token is stored in the system\",\n    \"then\": \"the token should be encrypted before storage\"\n  },\n  {\n    \"given\": \"an API token is retrieved from storage\",\n    \"when\": \"the token is accessed\",\n    \"then\": \"the token should be decrypted for use\"\n  },\n  {\n    \"given\": \"an unauthorized user attempts to access stored API tokens\",\n    \"when\": \"the user requests token data\",\n    \"then\": \"access should be denied and an error message should be returned\"\n  },\n  {\n    \"given\": \"an API token is no longer valid\",\n    \"when\": \"the token is revoked\",\n    \"then\": \"the token should be removed from storage\"\n  },\n  {\n    \"given\": \"a security audit is performed on stored API tokens\",\n    \"when\": \"the audit checks for encryption\",\n    \"then\": \"all tokens should be found to be encrypted\"\n  },\n  {\n    \"given\": \"an API token is being transmitted over the network\",\n    \"when\": \"the token is sent in a request\",\n    \"then\": \"the token should be sent over a secure connection (e.g. HTTPS)\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 57,
+  "outputTokens": 269,
+  "totalTokens": 326
+ },
+ "metrics": {
+  "latencyMs": 2037
+ }
+}

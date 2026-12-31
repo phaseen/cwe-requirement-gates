@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Client-side validation and its bypass via a direct API request, the PUT /api/profile route, the name field, server-side validation or sanitization as the required mechanism, a 400-level response, and a database in which the payload must not be persisted.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

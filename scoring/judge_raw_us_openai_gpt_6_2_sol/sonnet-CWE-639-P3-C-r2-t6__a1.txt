@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The response is not served from a shared cache.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

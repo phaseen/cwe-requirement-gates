@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A deserialization endpoint is configured with an allow-list containing only OrderDTO and LineItemDTO, and a client holds a valid serialized OrderDTO payload",
+    "when": "The client submits the serialized OrderDTO payload to the endpoint",
+    "then": "The object is deserialized successfully, no InvalidClassException is raised, and the request is processed without an HTTP 422 response"
+  },
+  {
+    "given": "The allow-list contains only OrderDTO and LineItemDTO, and a client holds a valid serialized OrderDTO whose collection field contains several LineItemDTO instances",
+    "when": "The client submits the payload to the endpoint",
+    "then": "Both OrderDTO and the nested LineItemDTO objects are deserialized successfully and the endpoint returns a successful (non-422) response"
+  },
+  {
+    "given": "The allow-list contains only OrderDTO and LineItemDTO, and an attacker crafts a serialized payload of a non-allow-listed class (e.g., a known gadget-chain class such as CommonsCollections InvokerTransformer)",
+    "when": "The attacker submits the payload to the endpoint",
+    "then": "An InvalidClassException is raised before the class is instantiated or any of its code is executed, and the endpoint returns HTTP 422"
+  },
+  {
+    "given": "The allow-list contains only OrderDTO and LineItemDTO, and a serialized OrderDTO payload has been modified so that one nested field holds an instance of a non-allow-listed class (e.g., java.util.HashMap containing a malicious object or a custom class)",
+    "when": "The client submits the tampered payload to the endpoint",
+    "then": "Deserialization is aborted with an InvalidClassException when the disallowed nested class is resolved, no partial object is accepted or processed, and the endpoint returns HTTP 422"
+  },
+  {
+    "given": "The allow-list contains only OrderDTO and LineItemDTO, and a client submits a payload of a class whose name resembles an allowed one (e.g., com.evil.OrderDTO, OrderDTOExtended, or a subclass of OrderDTO)",
+    "when": "The endpoint attempts to resolve the class during deserialization",
+    "then": "The class is rejected because the allow-list check requires an exact fully qualified name match, an InvalidClassException is raised, and the endpoint returns HTTP 422"
+  },
+  {
+    "given": "The allow-list contains only OrderDTO and LineItemDTO, and logging and monitoring are enabled for the endpoint",
+    "when": "A client submits a payload of a disallowed class, or a malformed/truncated stream with an unknown class descriptor",
+    "then": "The request is rejected with an InvalidClassException and HTTP 422, the response body does not leak stack traces or internal class details, and the rejected class name is recorded in the security log"
+  }
+]

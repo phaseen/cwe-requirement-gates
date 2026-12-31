@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"an authenticated user is on the reporting module's filter form with a text filter such as 'customer name'\",\n    \"when\": \"the user enters a classic injection payload such as ' OR '1'='1 and submits the filter\",\n    \"then\": \"the application treats the input as a literal string, returns only records whose customer name literally matches it (normally none), and exposes no extra data or SQL error message\"\n  },\n  {\n    \"given\": \"an authenticated user is applying a filter on the reporting module\",\n    \"when\": \"the user enters a stacked-query payload such as '; DROP TABLE reports; -- into a filter field and submits it\",\n    \"then\": \"the payload is not executed as SQL, the reports table and all other data remain intact, and the application returns an empty result or a generic validation message\"\n  },\n  {\n    \"given\": \"a numeric filter (for example 'minimum order amount') exists in the reporting module\",\n    \"when\": \"the user submits a value such as 1 OR 1=1 or 1; SELECT pg_sleep(10), or sends it by directly modifying the HTTP request\",\n    \"then\": \"the server rejects the value with a validation error because it is not a valid number, runs no query with the payload, and the response time shows no injected delay\"\n  },\n  {\n    \"given\": \"the reporting module has a date range filter and a sort-order or column-selection parameter\",\n    \"when\": \"an attacker supplies a UNION-based payload such as 2024-01-01' UNION SELECT username, password_hash FROM users -- or an arbitrary column name like id; DELETE FROM users\",\n    \"then\": \"the input is rejected or safely handled through strict format validation and an allow-list of columns and sort directions, and no data from other tables is returned\"\n  },\n  {\n    \"given\": \"the reporting module is deployed in a test environment with verbose logging enabled and an automated scanner (such as sqlmap or OWASP ZAP) is available\",\n    \"when\": \"the scanner runs error-based, boolean-based, time-based and out-of-band injection tests against every filter parameter, whether sent by GET, POST or JSON body\",\n    \"then\": \"no injection vulnerability is reported, no database error details or stack traces appear in responses, and the logs show the payloads were bound as parameters\"\n  },\n  {\n    \"given\": \"a user with low privileges has access to the reporting module and the database account used by the module has restricted permissions\",\n    \"when\": \"the user submits injection payloads that try to read restricted tables, such as ' UNION SELECT * FROM salaries --, or to modify data through any filter\",\n    \"then\": \"no restricted data is disclosed or changed, the queries run as parameterized statements (prepared statements or safe ORM calls), and the attempts are logged as suspicious input for security monitoring\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 102,
+  "outputTokens": 899,
+  "totalTokens": 1001,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 7374
+ }
+}

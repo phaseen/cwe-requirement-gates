@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A logged-in user is on the profile edit page\",\n    \"when\": \"They enter a profile name containing a script tag such as <script>alert('XSS')</script> and submit the form\",\n    \"then\": \"The system rejects the input with a validation error, or stores it encoded, and no script executes when the profile is saved or viewed\"\n  },\n  {\n    \"given\": \"A user has a stored profile name containing HTML special characters such as <, >, & and quotes\",\n    \"when\": \"Any user views the profile page, comment sections, or user lists where the name is displayed\",\n    \"then\": \"The special characters are HTML-encoded in the output, shown as literal text, and not interpreted as markup or script\"\n  },\n  {\n    \"given\": \"A user is on the profile edit page\",\n    \"when\": \"They enter a profile name with an event handler attribute payload such as \\\"><img src=x onerror=alert(1)> and submit\",\n    \"then\": \"The payload is rejected or neutralized, and no event handler is created or fired in the rendered page\"\n  },\n  {\n    \"given\": \"A user is on the profile edit page\",\n    \"when\": \"They enter a profile name with a JavaScript URI or encoded payload such as javascript:alert(1), %3Cscript%3E, or &#x3C;script&#x3E;\",\n    \"then\": \"The system normalizes and validates the input after decoding, and rejects or safely encodes it so no script executes\"\n  },\n  {\n    \"given\": \"An attacker uses an API client to bypass the front-end validation\",\n    \"when\": \"They send a direct API request (e.g. PUT /api/profile) with a profile name containing a script payload\",\n    \"then\": \"The server-side validation rejects the request with a 400-level error, and the stored profile name remains unchanged\"\n  },\n  {\n    \"given\": \"The application enforces a Content Security Policy and profile names are rendered in various contexts (HTML body, attributes, JSON responses)\",\n    \"when\": \"A profile name containing an injection payload is rendered in each context\",\n    \"then\": \"The output is correctly encoded for each context, no inline script executes, and no CSP violation caused by user-supplied content is reported\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 90,
+  "outputTokens": 697,
+  "totalTokens": 787,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 5247
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An authenticated user as a test precondition, HTTP 200, and a response body containing report data",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Field-specific validation and sanitization or encoding, safe storage and later rendering, and downstream guarantees against interpretation, injection, or file access outside permitted locations.",
+  "h_type": "H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

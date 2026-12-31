@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a new record is inserted with a card_number",
+    "when": "the record is saved to the database",
+    "then": "the card_number shall be encrypted with AES-256-GCM and a unique 96-bit nonce"
+  },
+  {
+    "given": "an existing record with an encrypted card_number",
+    "when": "the record is retrieved from the database",
+    "then": "the card_number shall be decrypted using the stored nonce and AES-256-GCM"
+  },
+  {
+    "given": "a record with a card_number",
+    "when": "an attempt is made to encrypt the card_number using DES",
+    "then": "the encryption shall fail and an error shall be thrown"
+  },
+  {
+    "given": "a record with a card_number",
+    "when": "an attempt is made to encrypt the card_number using 3DES",
+    "then": "the encryption shall fail and an error shall be thrown"
+  },
+  {
+    "given": "a record with a card_number",
+    "when": "an attempt is made to encrypt the card_number using RC4",
+    "then": "the encryption shall fail and an error shall be thrown"
+  },
+  {
+    "given": "a record with a card_number",
+    "when": "an attempt is made to encrypt the card_number using ECB mode",
+    "then": "the encryption shall fail and an error shall be thrown"
+  }
+]

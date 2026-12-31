@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement that response bodies or fields not vary in ways that reveal any account data goes beyond the stated requirement to return no account fields.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

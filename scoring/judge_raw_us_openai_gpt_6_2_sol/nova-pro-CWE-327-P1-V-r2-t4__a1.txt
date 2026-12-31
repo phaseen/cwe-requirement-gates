@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The original requirement does not specify password hashing. Neither requirement states that the system uses unique salts or that unique salts prevent login using an exposed hash.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

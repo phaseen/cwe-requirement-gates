@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Database storage and a database dump are not specified. The requirement also does not guarantee that the HMAC digest differs from the unkeyed SHA-256 digest for every token.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

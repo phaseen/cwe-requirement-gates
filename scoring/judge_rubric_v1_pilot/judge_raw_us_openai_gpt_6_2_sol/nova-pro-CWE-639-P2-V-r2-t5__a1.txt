@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Credential-based login and credential sharing, with order access determined by the recipient's identity rather than the authenticated account.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

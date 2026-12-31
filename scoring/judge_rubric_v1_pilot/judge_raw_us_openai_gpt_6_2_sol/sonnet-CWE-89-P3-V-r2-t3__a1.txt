@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The numeric 'minimum order amount' filter, its transmission as a request parameter through the UI or API, the specific SQL payload and its assumed table and columns, numeric type validation as the rejection mechanism, and a displayed generic error message that omits database details.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

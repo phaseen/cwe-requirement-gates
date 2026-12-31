@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 200 for user A is not specified; matching account IDs are a necessary condition for returning the PDF, not a guarantee of a successful response.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

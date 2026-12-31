@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "User or service accounts with database read access but no card-data decryption permission; SQL SELECT queries and exports; returning only ciphertext through those access paths; denying decryption based on account permissions; recording the denial in an audit log",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

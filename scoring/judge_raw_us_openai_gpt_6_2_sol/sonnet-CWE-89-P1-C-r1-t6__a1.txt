@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not guarantee that a request with correct credentials and no listed SQL metacharacters avoids HTTP 400, invokes the query layer, or succeeds. It only specifies how requests containing those metacharacters are rejected and how lookups are performed if they occur.",
+  "h_type": "H3;H4",
+  "label_vs_clear": ""
+}

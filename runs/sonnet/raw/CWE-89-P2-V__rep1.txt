@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A search form backed by a database and a user who is not authenticated",
+    "when": "The user submits the classic tautology payload ' OR '1'='1 as the search term",
+    "then": "The application treats the input as literal text, returns only results that match that exact string (likely none), and does not return all records or a database error"
+  },
+  {
+    "given": "A search endpoint that queries the database using user-supplied terms",
+    "when": "The user submits a stacked-query payload such as '; DROP TABLE users; -- as the search term",
+    "then": "The payload is handled as a literal string, no additional statement is executed, the users table remains intact, and the response is a normal empty or no-match result"
+  },
+  {
+    "given": "A search endpoint that returns results from a table with columns of different data types",
+    "when": "The user submits a UNION-based payload such as ' UNION SELECT username, password FROM users -- as the search term",
+    "then": "No data from other tables is included in the response, and the application returns only legitimate search results or an empty result set"
+  },
+  {
+    "given": "A search endpoint that accepts additional parameters such as sort order, filters, and pagination",
+    "when": "An attacker injects SQL into those parameters, for example sort=name; SELECT pg_sleep(10)--",
+    "then": "The application validates the parameters against an allow-list or binds them safely, rejects invalid values with a 400 response, and no injected SQL is executed"
+  },
+  {
+    "given": "A search endpoint and a baseline measurement of its normal response time",
+    "when": "The user submits time-based blind injection payloads such as ' OR SLEEP(10)-- or '; WAITFOR DELAY '0:0:10'--",
+    "then": "The response time stays within normal bounds, with no measurable delay, and the response is identical to that of any other non-matching search"
+  },
+  {
+    "given": "A search endpoint in a production-like configuration with error handling enabled",
+    "when": "The user submits malformed input containing special characters such as a single quote, double quote, backslash, semicolon, or comment sequences",
+    "then": "The application returns a generic response without SQL error messages, stack traces, or schema details, the input is processed through parameterized queries, and the event is logged for monitoring"
+  }
+]

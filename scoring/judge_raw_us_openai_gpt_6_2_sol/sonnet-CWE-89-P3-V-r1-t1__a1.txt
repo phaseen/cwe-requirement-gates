@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The customer-name text filter, the claim that the application treats the submitted value as a literal and returns only exact-match records rather than rejecting it, and the guarantee that the response contains no SQL error message.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A success status for requests containing only allow-listed classes; the requirement specifies HTTP 422 for disallowed classes but does not specify a status for allowed classes.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

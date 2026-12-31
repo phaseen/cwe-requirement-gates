@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes tokens are stored in a database; the requirement specifies the storage format but not the storage component.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

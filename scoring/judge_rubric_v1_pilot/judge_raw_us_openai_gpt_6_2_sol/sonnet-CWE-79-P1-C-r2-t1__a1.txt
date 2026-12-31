@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The authenticated-user precondition, the page with a comment submission endpoint, and the assertion that the rejected comment is not stored.",
+  "h_type": "H1;H2;H4",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Enabled database query logging and inspection of query logs; a static-analysis report with no CWE-89 findings",
+  "h_type": "H4",
+  "label_vs_clear": ""
+}

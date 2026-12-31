@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test requires all stored API tokens to be encrypted. The original requirement does not specify encryption, and the clear requirement specifies HMAC digests rather than encryption.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

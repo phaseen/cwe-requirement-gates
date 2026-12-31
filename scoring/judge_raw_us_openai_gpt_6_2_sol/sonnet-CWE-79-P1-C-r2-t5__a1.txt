@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A success response for the benign comment and the exact named entity spellings (&lt;, &amp;, &quot;) in the page source are not specified.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The import returns a generic error, and the attempt is logged as a security event.",
+  "h_type": "H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

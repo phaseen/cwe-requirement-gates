@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Sanitizing the event handler attribute. The requirement does not specify sanitization, and the clear requirement calls for rejecting the input instead.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

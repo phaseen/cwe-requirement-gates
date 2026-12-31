@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes a users table exists and checks that the table and its data remain intact. Neither requirement specifies that database schema.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

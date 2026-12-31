@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Single quotes in the login credentials as a specified input case, and the expectation that authentication is attempted for that input.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Script-tag sanitization. The original requirement does not specify a protection mechanism, and the clear requirement specifies rejecting script-tag input rather than sanitizing it.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

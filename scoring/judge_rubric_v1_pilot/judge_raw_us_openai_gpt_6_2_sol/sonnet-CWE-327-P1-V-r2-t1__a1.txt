@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "New-user registration, the example password's validity, database storage, and the requirement to store only a salted hash using bcrypt, scrypt, Argon2id, or PBKDF2.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

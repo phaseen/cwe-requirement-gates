@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test requires HTTP 401 for every listed malformed cookie, including a non-JSON payload even if its signature verifies. The requirement does not specify that response for malformed payloads generally, nor does it guarantee rejection before any deserialization attempt.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

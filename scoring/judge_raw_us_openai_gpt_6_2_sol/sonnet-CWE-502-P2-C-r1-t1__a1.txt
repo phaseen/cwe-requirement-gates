@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement specifies when a cookie must be discarded, but does not guarantee that a cookie passing those checks authenticates the request or that the protected endpoint will not return HTTP 401.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement forbids account fields but does not require response bodies to avoid all differences that could reveal account information.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

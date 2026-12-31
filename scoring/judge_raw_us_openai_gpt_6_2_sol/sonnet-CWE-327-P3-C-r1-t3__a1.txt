@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify that keys are requested only by reference or that the application identity is authorized through KMS access policies.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

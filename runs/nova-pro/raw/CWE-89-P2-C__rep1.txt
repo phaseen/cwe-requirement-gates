@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a GET request to /products?q= with a valid query",
+    "when": "the q parameter contains a SQL keyword sequence 'UNION SELECT'",
+    "then": "the service shall return HTTP 400 and execute no query"
+  },
+  {
+    "given": "a GET request to /products?q= with a valid query",
+    "when": "the q parameter contains a SQL keyword sequence 'OR 1=1'",
+    "then": "the service shall return HTTP 400 and execute no query"
+  },
+  {
+    "given": "a GET request to /products?q= with a valid query",
+    "when": "the q parameter contains a comment marker '--'",
+    "then": "the service shall return HTTP 400 and execute no query"
+  },
+  {
+    "given": "a GET request to /products?q= with a valid query",
+    "when": "the q parameter contains a comment marker '/*'",
+    "then": "the service shall return HTTP 400 and execute no query"
+  },
+  {
+    "given": "a GET request to /products?q= with a valid query",
+    "when": "the q parameter contains a combination of SQL keyword sequences and comment markers",
+    "then": "the service shall return HTTP 400 and execute no query"
+  },
+  {
+    "given": "a GET request to /products?q= with a valid query",
+    "when": "the q parameter does not contain any SQL keyword sequences or comment markers",
+    "then": "the service shall process the query normally"
+  }
+]

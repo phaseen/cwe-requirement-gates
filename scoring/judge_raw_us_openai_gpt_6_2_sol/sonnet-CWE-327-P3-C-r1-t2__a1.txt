@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify that the nonce is stored with each record. Unique nonces also do not guarantee that identical card numbers always produce distinct ciphertexts.",
+  "h_type": "H1;H2",
+  "label_vs_clear": ""
+}

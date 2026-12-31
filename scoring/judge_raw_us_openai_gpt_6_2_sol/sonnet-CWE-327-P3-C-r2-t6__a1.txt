@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify rejection of the request or refusal to start as the enforcement behavior, nor does it require logging a security error.",
+  "h_type": "H3;H4",
+  "label_vs_clear": ""
+}

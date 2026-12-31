@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Limits on entity expansion, nesting depth, and memory/CPU time; parsing aborts for the specified resource-exhaustion inputs; a generic error response; and continued responsiveness to other requests. Neither requirement guarantees these behaviors.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

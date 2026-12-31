@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "GET /invoices/INV-2002/download; 403 Forbidden or 404 Not Found response; logging the unauthorized access attempt",
+  "h_type": "H1;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

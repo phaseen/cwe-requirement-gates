@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system must return an error or sanitize the input for a blind SQL injection attempt. The original requirement does not prescribe either behavior, and the clear requirement only guarantees an error for the specified patterns; parameter binding does not imply sanitization.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

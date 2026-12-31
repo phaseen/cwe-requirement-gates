@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Acceptance and storage based on allowed characters alone, without the 40-character limit.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

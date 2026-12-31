@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The authenticated-user prerequisite, the date-range filter, the validation-error response, and event logging. The clear requirement supports date filters and validation rejection, but not the authentication prerequisite or event logging.",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The results page echoes the submitted query as HTML-entity-encoded text, with &lt;script&gt; in the page source.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

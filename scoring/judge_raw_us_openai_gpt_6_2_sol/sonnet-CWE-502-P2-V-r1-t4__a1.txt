@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Restoring display names or preferences from the cookie and requiring validation, length limits, and context-specific encoding or parameterization of cookie values.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

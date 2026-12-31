@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not guarantee support for anchors and aliases or successful parsing merely because no language-specific tag is present. It also does not specify that parsed values are returned with the listed types.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

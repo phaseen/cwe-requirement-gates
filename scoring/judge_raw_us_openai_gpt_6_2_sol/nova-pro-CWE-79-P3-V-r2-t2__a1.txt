@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test asserts that a query containing a script tag returns a page displaying search results. The original requirement does not require displaying results for that query, and the clear requirement requires rejecting it with HTTP 400.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Prohibiting storage of the script text; the requirement prohibits script injection but does not specify a storage policy.",
+  "h_type": "H2",
+  "label_vs_clear": "TRACEABLE"
+}

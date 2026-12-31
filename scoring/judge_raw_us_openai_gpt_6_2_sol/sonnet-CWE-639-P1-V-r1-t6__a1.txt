@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The server ignores client-supplied identity and uses an authenticated session for authorization. The clear requirement specifies an ownership check against the authenticated user_id, but does not require session-based authentication or that client-supplied identity be ignored.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

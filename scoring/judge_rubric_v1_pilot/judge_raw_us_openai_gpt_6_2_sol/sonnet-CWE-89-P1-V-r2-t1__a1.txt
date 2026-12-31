@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The generic 'invalid credentials' message, the guarantee that no session is created, and the guarantee that no SQL error details are shown.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

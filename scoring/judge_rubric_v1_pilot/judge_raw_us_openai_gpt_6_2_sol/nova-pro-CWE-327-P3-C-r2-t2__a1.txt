@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"A fresh nonce on update: the requirement specifies nonce uniqueness per record, but does not explicitly require a new nonce for each update to the same record.","h_type":"H2","label_vs_clear":""}

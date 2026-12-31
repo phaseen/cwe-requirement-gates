@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A valid session token, an orders API with a customerId or userId query or body parameter, and the specified behavior of ignoring or rejecting that parameter and returning only Customer A's orders or an authorization error.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

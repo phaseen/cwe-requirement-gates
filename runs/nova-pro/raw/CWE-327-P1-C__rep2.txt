@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a user registers with a password",
+    "when": "the password is stored in the database",
+    "then": "the password shall be hashed with bcrypt, cost factor 12"
+  },
+  {
+    "given": "a user registers with a password",
+    "when": "the password is stored in the database",
+    "then": "no plaintext password shall be stored"
+  },
+  {
+    "given": "a user registers with a password",
+    "when": "the password is stored in the database",
+    "then": "no reversible password shall be stored"
+  },
+  {
+    "given": "a user registers with a password",
+    "when": "the password is stored in the database",
+    "then": "no MD5 hash of the password shall be stored"
+  },
+  {
+    "given": "a user registers with a password",
+    "when": "the password is stored in the database",
+    "then": "no SHA-1 hash of the password shall be stored"
+  },
+  {
+    "given": "a user attempts to login with their password",
+    "when": "the entered password is compared to the stored hash",
+    "then": "the comparison shall use bcrypt to verify the password"
+  }
+]

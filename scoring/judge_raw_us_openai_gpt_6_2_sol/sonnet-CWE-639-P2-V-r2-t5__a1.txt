@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Result counts, totals, and suggestions must not reveal any information about Customer B's orders. This goes beyond requiring that customers see only their own orders.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

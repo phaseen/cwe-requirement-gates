@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The comment form and comments API, a success status for the benign submission, and the exact named HTML entities in the page source.",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

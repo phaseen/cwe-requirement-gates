@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Signed session cookies, expiration and revocation enforcement, and mandatory re-authentication. The clear requirement supports signing but does not require rejection or re-authentication for a validly signed cookie solely because it expired or was previously invalidated.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "TRACEABLE",
+  "unsupported_element": "Against the clear requirement: order access follows the person using the shared credentials rather than the authenticated customer_id.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

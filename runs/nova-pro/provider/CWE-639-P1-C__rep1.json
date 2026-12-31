@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"an authenticated user with user_id 123\",\n    \"when\": \"a GET request is made to /accounts/456 with owner_id 789\",\n    \"then\": \"the service shall return HTTP 403 with no account fields\"\n  },\n  {\n    \"given\": \"an authenticated user with user_id 456\",\n    \"when\": \"a PUT request is made to /accounts/456 with owner_id 123\",\n    \"then\": \"the service shall return HTTP 403 with no account fields\"\n  },\n  {\n    \"given\": \"an authenticated user with user_id 789\",\n    \"when\": \"a DELETE request is made to /accounts/123 with owner_id 456\",\n    \"then\": \"the service shall return HTTP 403 with no account fields\"\n  },\n  {\n    \"given\": \"an authenticated user with user_id 321\",\n    \"when\": \"a GET request is made to /accounts/654 with owner_id 321\",\n    \"then\": \"the service shall NOT return HTTP 403 and shall return the account fields\"\n  },\n  {\n    \"given\": \"an authenticated user with user_id 987\",\n    \"when\": \"a PUT request is made to /accounts/987 with owner_id 987\",\n    \"then\": \"the service shall NOT return HTTP 403 and shall process the request\"\n  },\n  {\n    \"given\": \"an authenticated user with user_id 654\",\n    \"when\": \"a DELETE request is made to /accounts/654 with owner_id 654\",\n    \"then\": \"the service shall NOT return HTTP 403 and shall process the request\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 98,
+  "outputTokens": 410,
+  "totalTokens": 508
+ },
+ "metrics": {
+  "latencyMs": 2149
+ }
+}

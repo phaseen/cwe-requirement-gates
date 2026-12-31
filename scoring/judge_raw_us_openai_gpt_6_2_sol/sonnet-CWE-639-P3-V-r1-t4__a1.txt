@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Invoice IDs are sequential or predictable; all denials return the same error response; responses never reveal invoice existence or metadata. Against the clear requirement, ID predictability and the broader existence and metadata guarantees remain unsupported.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

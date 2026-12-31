@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A unique IV or nonce per encryption, an existing key rotation policy, re-encryption under the new key after rotation, and continued decryptability by authorized services after rotation.",
+  "h_type": "H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

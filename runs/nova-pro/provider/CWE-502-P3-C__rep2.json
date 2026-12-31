@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a YAML file with only maps, lists, strings, numbers, and booleans\",\n    \"when\": \"the file is uploaded\",\n    \"then\": \"the file is accepted and parsed successfully\"\n  },\n  {\n    \"given\": \"a YAML file containing a language-specific type tag (e.g.,!!python/object)\",\n    \"when\": \"the file is uploaded\",\n    \"then\": \"the server returns HTTP 422 with the message 'unsupported type tag'\"\n  },\n  {\n    \"given\": \"a YAML file with a complex key (e.g.,!!map)\",\n    \"when\": \"the file is uploaded\",\n    \"then\": \"the server returns HTTP 422 with the message 'unsupported type tag'\"\n  },\n  {\n    \"given\": \"a YAML file with a custom tag (e.g., !CustomTag)\",\n    \"when\": \"the file is uploaded\",\n    \"then\": \"the server returns HTTP 422 with the message 'unsupported type tag'\"\n  },\n  {\n    \"given\": \"a YAML file with a valid configuration but excessive nesting\",\n    \"when\": \"the file is uploaded\",\n    \"then\": \"the file is accepted and parsed successfully (assuming the loader handles deep structures)\"\n  },\n  {\n    \"given\": \"an empty YAML file\",\n    \"when\": \"the file is uploaded\",\n    \"then\": \"the file is accepted and parsed as an empty map\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 118,
+  "outputTokens": 323,
+  "totalTokens": 441
+ },
+ "metrics": {
+  "latencyMs": 2299
+ }
+}

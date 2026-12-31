@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify server-side validation and encoding or a normalization step before those operations. The clear requirement specifies validation and encoding on rendering, but still does not specify normalization.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

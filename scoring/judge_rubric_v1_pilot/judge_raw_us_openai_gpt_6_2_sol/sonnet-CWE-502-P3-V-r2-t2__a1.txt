@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "YAML-specific parsing and handling of language-specific object-instantiation tags; logging the rejection as a security event",
+  "h_type": "H1;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

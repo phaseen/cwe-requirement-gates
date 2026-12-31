@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Expiration is enforced: an expired session cookie is not restored and access is denied. Neither requirement specifies that expiration triggers rejection.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The response-body assertion names balance and name as account fields, but the requirement does not identify those fields.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

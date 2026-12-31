@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Returning the user's own account record with HTTP 200 OK is not specified by either requirement.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A new user registers with a valid username and the password 'S3cure!Pass#2024'\",\n    \"when\": \"The system persists the user record to the database\",\n    \"then\": \"The stored value is a salted hash produced by an approved adaptive algorithm (e.g., bcrypt, scrypt, Argon2id or PBKDF2) and the plaintext password does not appear in any column\"\n  },\n  {\n    \"given\": \"Two different users register with the identical password\",\n    \"when\": \"Their stored password hashes are compared in the database\",\n    \"then\": \"The hashes differ because each password was hashed with a unique, randomly generated salt\"\n  },\n  {\n    \"given\": \"A user account exists with a securely stored password hash\",\n    \"when\": \"The user logs in with the correct password and then with an incorrect password\",\n    \"then\": \"The correct password is verified against the hash and authentication succeeds, while the incorrect password is rejected, and neither the plaintext nor the hash is returned in the response\"\n  },\n  {\n    \"given\": \"Application logging, error reporting and audit trails are enabled at the most verbose level\",\n    \"when\": \"A user registers, logs in, changes a password, or triggers a failed login or server error\",\n    \"then\": \"No plaintext passwords or password hashes appear in application logs, error messages, stack traces, or monitoring and analytics data\"\n  },\n  {\n    \"given\": \"A user who has forgotten their password uses the password reset feature\",\n    \"when\": \"The reset process completes and the user sets a new password\",\n    \"then\": \"The new password is stored only as a salted hash, no email or message contains the old or new password in plaintext, and the old hash is replaced and no longer valid\"\n  },\n  {\n    \"given\": \"A database backup or a copy of the user table is obtained by an unauthorized party\",\n    \"when\": \"The attacker attempts to recover passwords using the stolen data, including rainbow tables and dictionary attacks\",\n    \"then\": \"Passwords cannot be read directly, precomputed rainbow tables are ineffective because of the salts, and the configured work factor makes bulk cracking computationally expensive\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 89,
+  "outputTokens": 684,
+  "totalTokens": 773,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 5261
+ }
+}

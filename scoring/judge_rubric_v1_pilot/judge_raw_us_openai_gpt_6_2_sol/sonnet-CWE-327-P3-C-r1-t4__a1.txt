@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A configured dependency review, inspection of a separate cryptographic provider configuration, and a build gate that fails the build when a prohibited algorithm is introduced.",
+  "h_type": "H1;H4",
+  "label_vs_clear": ""
+}

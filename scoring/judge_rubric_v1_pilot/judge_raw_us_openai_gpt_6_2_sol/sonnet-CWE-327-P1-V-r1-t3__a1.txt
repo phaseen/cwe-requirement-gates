@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Hash-based password storage and login verification, successful authentication for the correct password and rejection of the incorrect password, and omission of both the plaintext password and its hash from the response. The clear requirement specifies hash-based storage but not login behavior or response contents.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

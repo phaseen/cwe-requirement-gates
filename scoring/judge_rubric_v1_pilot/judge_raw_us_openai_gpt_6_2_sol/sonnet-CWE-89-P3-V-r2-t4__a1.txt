@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Column selection and sorting, field-name and sort-direction parameters, an allow-list for permitted columns and directions, and the payloads’ PostgreSQL-specific delay function and users-table reference. The clear requirement specifies allow-lists for dates and region, not for columns or sort directions.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

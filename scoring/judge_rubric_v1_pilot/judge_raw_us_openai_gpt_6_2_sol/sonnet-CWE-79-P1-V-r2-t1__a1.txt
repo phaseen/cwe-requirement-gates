@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Logged-in user; page with a free-text comment form; saving and displaying the submitted script-tag comment as HTML-entity-encoded text. The clear requirement supports encoding rendered comments but requires rejecting this input rather than saving and displaying it.",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

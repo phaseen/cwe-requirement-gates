@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The report filter supports sorting or column selection through a field-name or sort-direction parameter and validates that parameter against an allow-list of permitted columns and directions. Neither requirement specifies those capabilities or that allow-list.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

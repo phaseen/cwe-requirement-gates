@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "GET /api/accounts/{userB_id}; HTTP 403 Forbidden or 404 Not Found",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A tampered user_id in the request body, query string, or JWT claim; ignoring client-supplied identity and authorizing against a session-bound user. The clear requirement and CWE-639 still do not establish the JWT claim example or require session-based authorization.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

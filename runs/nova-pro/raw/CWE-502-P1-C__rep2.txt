@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a JSON payload containing only OrderDTO and LineItemDTO classes",
+    "when": "the payload is deserialized",
+    "then": "the deserialization process completes successfully without exceptions"
+  },
+  {
+    "given": "a JSON payload containing an unallow-listed class",
+    "when": "the payload is deserialized",
+    "then": "an InvalidClassException is raised and HTTP 422 is returned"
+  },
+  {
+    "given": "a JSON payload containing OrderDTO, LineItemDTO, and an unallow-listed class",
+    "when": "the payload is deserialized",
+    "then": "an InvalidClassException is raised and HTTP 422 is returned"
+  },
+  {
+    "given": "an empty JSON payload",
+    "when": "the payload is deserialized",
+    "then": "the deserialization process completes successfully without exceptions"
+  },
+  {
+    "given": "a JSON payload with a nested object of an unallow-listed class within an allow-listed class",
+    "when": "the payload is deserialized",
+    "then": "an InvalidClassException is raised and HTTP 422 is returned"
+  },
+  {
+    "given": "a JSON payload with multiple instances of allow-listed classes",
+    "when": "the payload is deserialized",
+    "then": "the deserialization process completes successfully without exceptions"
+  }
+]

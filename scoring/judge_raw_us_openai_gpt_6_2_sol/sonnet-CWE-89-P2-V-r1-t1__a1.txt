@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test requires a literal exact-match search, a response containing only exact matches, and no database error. SQL injection safety does not require these behaviors.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

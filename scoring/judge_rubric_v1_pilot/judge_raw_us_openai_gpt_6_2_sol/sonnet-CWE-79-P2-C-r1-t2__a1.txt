@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An authenticated user, a profile-update operation, and the requirement to store all 40 characters unchanged.",
+  "h_type": "H1;H2",
+  "label_vs_clear": ""
+}

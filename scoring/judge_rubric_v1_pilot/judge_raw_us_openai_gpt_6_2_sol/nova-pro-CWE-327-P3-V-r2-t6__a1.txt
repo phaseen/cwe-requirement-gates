@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A system update triggered by a change in encryption standards and mandatory re-encryption of all existing card data under the new standards.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

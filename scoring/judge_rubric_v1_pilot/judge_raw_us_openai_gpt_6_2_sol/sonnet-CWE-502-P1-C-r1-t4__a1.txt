@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The guarantee that no partial object is processed. The requirement mandates rejection of the disallowed class but does not rule out processing part of the object before rejection.",
+  "h_type": "H4",
+  "label_vs_clear": ""
+}

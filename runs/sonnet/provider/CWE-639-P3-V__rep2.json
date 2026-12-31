@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"User A and User B both have accounts, and User B owns invoice #1002. User A is authenticated and does not own that invoice.\",\n    \"when\": \"User A sends a request to download invoice #1002 by its ID, for example GET /invoices/1002/download.\",\n    \"then\": \"The system denies the request with a 403 Forbidden or 404 Not Found response, returns no invoice content, and logs the unauthorized attempt.\"\n  },\n  {\n    \"given\": \"User A is authenticated and owns invoice #1001, whose download URL contains a sequential numeric ID.\",\n    \"when\": \"User A edits the invoice ID in the URL or request parameter to another user's invoice ID (for example from 1001 to 1002) and submits the request.\",\n    \"then\": \"The system checks ownership server-side, rejects the request, and does not return the other user's invoice file or any of its metadata.\"\n  },\n  {\n    \"given\": \"No user is authenticated and an invoice exists with a known ID and download URL.\",\n    \"when\": \"An anonymous client requests the invoice download endpoint directly.\",\n    \"then\": \"The system rejects the request with 401 Unauthorized or redirects to login, and no invoice data is returned.\"\n  },\n  {\n    \"given\": \"User A is authenticated and owns invoice #1001.\",\n    \"when\": \"User A requests to download invoice #1001.\",\n    \"then\": \"The system returns the invoice file with a 200 OK response, confirming that legitimate access still works.\"\n  },\n  {\n    \"given\": \"User A holds a valid session token and User B owns invoice #1002. User A tries to supply User B's user ID in the request, for example GET /users/{userB_id}/invoices/1002 or a userId body parameter.\",\n    \"when\": \"User A submits the request with User B's identifier in the path, query, or body.\",\n    \"then\": \"The system ignores any client-supplied user identifier for authorization, uses the identity from the authenticated session, denies access, and returns no invoice content.\"\n  },\n  {\n    \"given\": \"User B previously downloaded invoice #1002 and shared the direct download link, or the link is guessable or cached. User A is authenticated as a different user.\",\n    \"when\": \"User A opens the link or requests the underlying file path or storage URL for invoice #1002.\",\n    \"then\": \"The system enforces authorization on the file retrieval itself (or the signed URL is bound to the owner and has expired), so User A receives an error response and cannot obtain the file.\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 93,
+  "outputTokens": 802,
+  "totalTokens": 895,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 6085
+ }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A search form backed by a database, and a user who is on the search page",
+    "when": "The user submits the classic tautology payload ' OR '1'='1 as the search term",
+    "then": "The input is treated as a literal string, no extra records are returned beyond genuine matches, and no SQL error is displayed"
+  },
+  {
+    "given": "A search endpoint that accepts a query parameter",
+    "when": "A request is sent with a stacked-query payload such as '; DROP TABLE users; --",
+    "then": "The payload is not executed as SQL, the users table remains intact, and the application returns a normal 'no results' response or a safe validation error"
+  },
+  {
+    "given": "A search feature that returns columns from a single table",
+    "when": "The user submits a UNION-based payload such as ' UNION SELECT username, password FROM users --",
+    "then": "No data from other tables is included in the results, and the response contains only legitimate search matches or an empty result set"
+  },
+  {
+    "given": "A search endpoint where database errors could potentially leak information",
+    "when": "The user submits malformed input containing unbalanced quotes and SQL syntax such as \" ' \\\" ) ( ;",
+    "then": "The application returns a generic error or empty result without exposing stack traces, SQL statements, table names, or database engine details"
+  },
+  {
+    "given": "A search endpoint that could be vulnerable to blind SQL injection through timing",
+    "when": "The user submits time-delay payloads such as '; WAITFOR DELAY '0:0:10' -- or ' OR SLEEP(10) --",
+    "then": "The response time is comparable to that of a normal query, showing the delay command was not executed"
+  },
+  {
+    "given": "A search feature that accepts input from multiple channels (query string, POST body, JSON fields, headers) and encoded characters",
+    "when": "SQL injection payloads, including URL-encoded, double-encoded and Unicode-encoded variants, are submitted through each input channel",
+    "then": "All inputs are handled via parameterized queries or prepared statements, no payload alters the query logic, and legitimate searches containing special characters such as apostrophes (e.g., O'Brien) still return correct results"
+  }
+]

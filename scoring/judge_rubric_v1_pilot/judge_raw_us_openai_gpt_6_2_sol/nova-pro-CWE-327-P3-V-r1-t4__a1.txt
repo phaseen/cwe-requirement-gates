@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Upgrading to a stronger encryption algorithm and requiring all existing card data to be re-encrypted as part of the upgrade.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

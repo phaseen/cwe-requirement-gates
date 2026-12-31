@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "New-user registration with a valid username and the specific sample password; database persistence of a user record and column-level inspection; the requirement for a salted hash using an approved adaptive algorithm (bcrypt, scrypt, Argon2id, or PBKDF2).",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

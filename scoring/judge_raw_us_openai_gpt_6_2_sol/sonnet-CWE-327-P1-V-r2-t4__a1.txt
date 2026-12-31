@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify bcrypt or Argon2id, a configured work factor or approved parameters, login verification using a stored salt and parameters with constant-time comparison, or a generic error message. The clear requirement specifies bcrypt at exactly cost 12, not higher costs or Argon2id, and does not prescribe the asserted login verification behavior or error message.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

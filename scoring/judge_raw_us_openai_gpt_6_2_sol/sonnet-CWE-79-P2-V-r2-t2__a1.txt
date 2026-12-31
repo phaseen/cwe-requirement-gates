@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify HTML-entity encoding or literal-text output. It also does not specify that profile names are displayed on profile pages, in comment sections, or in user lists. The clear requirement specifies the encoding but not those display surfaces.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

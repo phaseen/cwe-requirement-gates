@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The results page echoes the query in a heading, and the response encodes the payload's quote and angle brackets. The original requirement does not specify either behavior. The clear requirement does not specify a heading and requires HTTP 400 for this payload rather than an encoded echo.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

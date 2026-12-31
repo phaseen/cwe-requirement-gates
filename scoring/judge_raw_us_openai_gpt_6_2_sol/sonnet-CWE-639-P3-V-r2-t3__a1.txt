@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify how anonymous requests are handled, require HTTP 401 or a redirect to login, or prohibit returning all invoice data beyond the downloadable file.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

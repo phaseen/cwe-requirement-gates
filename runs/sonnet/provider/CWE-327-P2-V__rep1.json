@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user generates a new API token through the application\",\n    \"when\": \"The token is persisted in the database\",\n    \"then\": \"Only a salted cryptographic hash of the token (or an encrypted value using a managed key) is stored, and the plaintext token does not appear in any database column\"\n  },\n  {\n    \"given\": \"A new API token has just been created and shown to the user once\",\n    \"when\": \"The user later views their token settings or requests the token again through the UI or API\",\n    \"then\": \"The full token value is never displayed again; only a masked identifier such as the last four characters is shown\"\n  },\n  {\n    \"given\": \"The application is running with logging enabled at all levels, including debug\",\n    \"when\": \"API tokens are created, used for authentication, rotated, or revoked\",\n    \"then\": \"No log file, error message, or monitoring/tracing output contains the plaintext token or the Authorization header value\"\n  },\n  {\n    \"given\": \"A client application needs to transmit an API token to the server\",\n    \"when\": \"The client sends a request over plain HTTP instead of HTTPS\",\n    \"then\": \"The server rejects the request or redirects it to HTTPS, and the token is only ever accepted over TLS-encrypted connections\"\n  },\n  {\n    \"given\": \"An attacker or unauthorized user gains read access to a database backup or a database dump\",\n    \"when\": \"The attacker inspects the stored token data and attempts to use it to authenticate against the API\",\n    \"then\": \"The stored values cannot be used as valid tokens, and recovering the original tokens is computationally infeasible\"\n  },\n  {\n    \"given\": \"A user has an active API token that is stored securely\",\n    \"when\": \"The user revokes the token or it reaches its expiration time\",\n    \"then\": \"The stored token record is invalidated or deleted, subsequent requests using the token return 401 Unauthorized, and the token cannot be recovered from storage\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 89,
+  "outputTokens": 609,
+  "totalTokens": 698,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 4591
+ }
+}

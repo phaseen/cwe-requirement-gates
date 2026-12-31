@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Writing a log entry; requiring the response body to contain only the specified message, with no stack trace, class names, or file contents; requiring a correct Content-Type.",
+  "h_type": "H3;H4",
+  "label_vs_clear": ""
+}

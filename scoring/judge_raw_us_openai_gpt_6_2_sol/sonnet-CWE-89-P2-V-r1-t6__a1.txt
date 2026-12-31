@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Enabled error handling; a generic response without SQL errors, stack traces, or schema details; mandatory parameterized queries; and event logging for monitoring.",
+  "h_type": "H1;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

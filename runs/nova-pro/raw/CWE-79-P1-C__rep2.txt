@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a comment with HTML tags",
+    "when": "the comment is submitted",
+    "then": "the comment is HTML-entity encoded and displayed"
+  },
+  {
+    "given": "a comment containing <script> tags",
+    "when": "the comment is submitted",
+    "then": "the server returns HTTP 400"
+  },
+  {
+    "given": "a comment with an on* event handler",
+    "when": "the comment is submitted",
+    "then": "the server returns HTTP 400"
+  },
+  {
+    "given": "a comment with a javascript: URI",
+    "when": "the comment is submitted",
+    "then": "the server returns HTTP 400"
+  },
+  {
+    "given": "a comment with valid text",
+    "when": "the comment is submitted",
+    "then": "the comment is accepted and displayed"
+  },
+  {
+    "given": "an empty comment",
+    "when": "the comment is submitted",
+    "then": "the server returns HTTP 400"
+  }
+]

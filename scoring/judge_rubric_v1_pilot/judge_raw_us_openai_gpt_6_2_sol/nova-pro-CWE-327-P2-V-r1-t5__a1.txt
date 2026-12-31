@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Encryption of stored API tokens; secure storage does not require encryption, and the clear requirement specifies HMAC digests instead.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

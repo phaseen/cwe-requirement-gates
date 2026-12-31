@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A user is authenticated and has access to the configuration upload feature",
+    "when": "They upload a YAML configuration file containing unsafe language-specific object tags (for example, !!python/object/apply:os.system ['id']) that would trigger code execution under an unsafe loader",
+    "then": "The parser uses a safe loading mode, rejects the file with a validation error, executes no code, and logs the rejected attempt"
+  },
+  {
+    "given": "An XML configuration upload endpoint is available with the default parser settings",
+    "when": "A user uploads an XML file with a DOCTYPE that declares an external entity referencing a local file such as file:///etc/passwd or an internal URL",
+    "then": "The parser has DTD and external entity resolution disabled, no file or network content is read or included in the output, and the upload is rejected or the entity is ignored with a clear error"
+  },
+  {
+    "given": "An XML or YAML configuration upload endpoint is available",
+    "when": "A user uploads a file with nested entity or alias expansion (for example, a billion laughs payload) that would expand to gigabytes in memory",
+    "then": "The parser enforces expansion and depth limits, rejects the file without exhausting memory or CPU, and the service remains responsive to other requests"
+  },
+  {
+    "given": "The system enforces a maximum configuration file size of 1 MB and an allowed set of file types (JSON, YAML, XML)",
+    "when": "A user uploads a 500 MB file, or an executable file renamed with a .json extension",
+    "then": "The upload is rejected before full parsing based on size limits and content validation, an appropriate error (such as HTTP 413 or 400) is returned, and the file is not stored or processed"
+  },
+  {
+    "given": "A configuration schema defines the permitted keys, data types, and value ranges",
+    "when": "A user uploads a syntactically valid file with unexpected keys, wrong data types, out-of-range values, or injection strings (such as shell commands or path traversal sequences like ../../etc/passwd) in fields used for paths or commands",
+    "then": "Schema validation rejects the file, none of the values are passed unsanitized to a shell, file system, or query, and the error message does not reveal internal paths or stack traces"
+  },
+  {
+    "given": "The configuration parser is running with the least privileges available in a sandboxed environment",
+    "when": "A user uploads a malformed or malicious file (such as truncated content, invalid encoding, or deeply nested structures) that triggers a parser error",
+    "then": "The parser fails safely with a generic error message, the application does not crash, no partial configuration is applied, and the existing active configuration remains unchanged"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A registration interface and a database credential record with a password field; the exact accepted bcrypt prefixes ($2a$, $2b$, or $2y$); and the assertion that the hash cannot contain the plaintext password as a substring.",
+  "h_type": "H1;H2",
+  "label_vs_clear": ""
+}

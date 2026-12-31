@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A new payment card with a PAN, cardholder name, and expiry date is submitted through the application",
+    "when": "The record is saved and the raw database table or file is inspected directly with administrative database access",
+    "then": "The stored PAN and any sensitive card fields appear only as ciphertext, and no plaintext card data is visible in the table or on disk"
+  },
+  {
+    "given": "The system's encryption configuration for card data at rest is available for review",
+    "when": "The configured algorithm, mode, and key length are checked against current industry standards",
+    "then": "Only strong, approved encryption such as AES-256 with GCM is used, and weak or deprecated algorithms such as DES, 3DES, RC4, or ECB mode are not used"
+  },
+  {
+    "given": "Encrypted card data is stored in the database and the encryption keys are managed by the system",
+    "when": "The key storage locations are inspected, including the database, application code, configuration files, and source control",
+    "then": "Encryption keys are not stored alongside the encrypted data or in plaintext, and are held in a key management service or HSM with restricted access"
+  },
+  {
+    "given": "A user or service account with database read access but without decryption privileges",
+    "when": "The account queries the card data columns directly",
+    "then": "Only ciphertext is returned, the data cannot be decrypted, and the access attempt is logged"
+  },
+  {
+    "given": "A database backup, snapshot, or replica containing card data is created",
+    "when": "The backup is restored or opened on an unauthorized system without access to the encryption keys",
+    "then": "The card data remains encrypted and unreadable, confirming protection extends to backups and copies"
+  },
+  {
+    "given": "Two records contain the same card number, and a key rotation policy is in place",
+    "when": "The ciphertexts are compared and a key rotation is performed",
+    "then": "The ciphertexts differ because a unique IV or nonce is used per encryption, and after rotation the data is re-encrypted under the new key and remains correctly decryptable by authorized services"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not guarantee HTTP 200 with the PDF for the owner's subsequent request. Matching account IDs are a necessary condition for returning the file, not a guarantee of success.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

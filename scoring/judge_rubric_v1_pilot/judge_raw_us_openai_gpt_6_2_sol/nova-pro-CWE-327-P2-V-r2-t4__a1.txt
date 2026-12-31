@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Rotation of a token-encryption key and re-encryption of all stored tokens with the new key",
+  "h_type": "H1;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

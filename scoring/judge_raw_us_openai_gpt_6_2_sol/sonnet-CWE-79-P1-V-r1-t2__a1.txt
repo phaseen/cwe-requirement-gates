@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Output encoding or sanitization as the mechanism that neutralizes the submitted payload. The original requirement specifies no mechanism, and the clear requirement calls for rejecting this input rather than encoding or sanitizing it for rendering.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

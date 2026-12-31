@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify that the nonce is stored or that retrieving a record triggers decryption.",
+  "h_type": "H1;H4",
+  "label_vs_clear": ""
+}

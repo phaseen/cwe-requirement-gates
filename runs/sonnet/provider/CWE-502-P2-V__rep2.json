@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user has a valid session cookie that was signed by the server with the current secret key\",\n    \"when\": \"The browser sends the cookie with a request and the server restores the session\",\n    \"then\": \"The signature is verified successfully, the session data is restored correctly, and the user's request is processed with the expected session state\"\n  },\n  {\n    \"given\": \"A user has a session cookie whose payload was modified (e.g., user role changed from 'user' to 'admin') without updating the signature or MAC\",\n    \"when\": \"The tampered cookie is sent to the server\",\n    \"then\": \"The server detects the integrity check failure, rejects the cookie, discards the session data, treats the request as unauthenticated, and logs the event without exposing internal error details\"\n  },\n  {\n    \"given\": \"A session cookie contains a serialized object payload crafted to include malicious content (e.g., a gadget chain or unexpected class type) and is validly formatted but not signed by the server\",\n    \"when\": \"The server attempts to restore the session from the cookie\",\n    \"then\": \"The server does not deserialize untrusted data, no code is executed, the cookie is rejected, and a new anonymous session is created or the request is denied\"\n  },\n  {\n    \"given\": \"A session cookie is malformed, truncated, has invalid encoding, or is excessively large (e.g., several megabytes)\",\n    \"when\": \"The server receives and attempts to parse the cookie\",\n    \"then\": \"The server handles the error gracefully without crashing, leaking stack traces, or consuming excessive resources, and responds with a safe default such as a new session or a 400 response\"\n  },\n  {\n    \"given\": \"A session cookie with a valid signature has passed its expiration time or was issued before the session was invalidated (e.g., after logout or password change)\",\n    \"when\": \"The cookie is replayed to the server\",\n    \"then\": \"The server rejects the cookie as expired or revoked, does not restore the session data, and requires the user to re-authenticate\"\n  },\n  {\n    \"given\": \"A session cookie contains restored values such as display name or preferences that include script content or injection strings (e.g., <script>alert(1)</script> or ' OR 1=1 --)\",\n    \"when\": \"The server uses the restored session data to render a page or build a database query\",\n    \"then\": \"The data is validated and treated as untrusted, output is properly encoded and queries are parameterized, so no script execution or injection occurs\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 94,
+  "outputTokens": 779,
+  "totalTokens": 873,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 6229
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The specific role values \"user\" and \"admin\".",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

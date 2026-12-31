@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A profile-update API and an authenticated-user precondition",
+  "h_type": "H1;H2",
+  "label_vs_clear": ""
+}

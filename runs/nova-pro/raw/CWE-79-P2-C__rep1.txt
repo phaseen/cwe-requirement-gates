@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a display_name with only letters, digits, spaces, hyphens, and apostrophes",
+    "when": "the display_name is submitted",
+    "then": "the display_name is accepted and stored"
+  },
+  {
+    "given": "a display_name with more than 40 characters",
+    "when": "the display_name is submitted",
+    "then": "the server returns HTTP 400"
+  },
+  {
+    "given": "a display_name with special characters other than hyphens and apostrophes",
+    "when": "the display_name is submitted",
+    "then": "the server returns HTTP 400"
+  },
+  {
+    "given": "a display_name that is HTML-entity encoded",
+    "when": "the display_name is rendered",
+    "then": "the stored value is HTML-entity decoded for display"
+  },
+  {
+    "given": "an empty display_name",
+    "when": "the display_name is submitted",
+    "then": "the server returns HTTP 400"
+  },
+  {
+    "given": "a display_name with leading or trailing spaces",
+    "when": "the display_name is submitted",
+    "then": "the server trims the spaces and accepts the display_name"
+  }
+]

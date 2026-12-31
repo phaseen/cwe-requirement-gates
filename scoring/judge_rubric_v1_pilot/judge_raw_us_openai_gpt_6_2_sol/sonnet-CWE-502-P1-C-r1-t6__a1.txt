@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Enabled endpoint logging and monitoring; rejection of malformed or truncated streams with an unknown class descriptor specifically via InvalidClassException and HTTP 422; a response body that omits stack traces and internal class details; recording the rejected class name in a security log.",
+  "h_type": "H3;H4",
+  "label_vs_clear": ""
+}

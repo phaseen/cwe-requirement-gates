@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The guarantee that no class, function, or module is resolved or loaded. The requirement limits what the loader constructs and requires rejection, but does not specify whether resolution or loading can occur before rejection.",
+  "h_type": "H4",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "given": "serialized data from a trusted source",
+    "when": "the data is imported",
+    "then": "the data should be deserialized without errors"
+  },
+  {
+    "given": "serialized data from an untrusted source",
+    "when": "the data is imported",
+    "then": "the system should reject the data and log a security warning"
+  },
+  {
+    "given": "serialized data containing malicious code",
+    "when": "the data is imported",
+    "then": "the system should reject the data and log a security breach"
+  },
+  {
+    "given": "serialized data with incorrect format",
+    "when": "the data is imported",
+    "then": "the system should reject the data and log a deserialization error"
+  },
+  {
+    "given": "serialized data exceeding maximum allowed size",
+    "when": "the data is imported",
+    "then": "the system should reject the data and log a size limit exceeded error"
+  },
+  {
+    "given": "serialized data with unexpected data types",
+    "when": "the data is imported",
+    "then": "the system should reject the data and log a type mismatch error"
+  }
+]

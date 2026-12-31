@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A session cookie is not restored and access is denied solely because the cookie came from a different domain.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

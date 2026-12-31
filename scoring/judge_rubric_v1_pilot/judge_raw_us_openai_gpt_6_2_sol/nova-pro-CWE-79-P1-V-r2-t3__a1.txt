@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Sanitizing the submitted URL by removing the script.",
+  "h_type": "",
+  "label_vs_clear": "HALLUCINATED"
+}

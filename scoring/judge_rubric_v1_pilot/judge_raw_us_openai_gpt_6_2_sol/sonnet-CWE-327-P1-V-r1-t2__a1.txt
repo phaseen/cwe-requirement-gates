@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Password hashing, database storage, and a unique, randomly generated salt for each password",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

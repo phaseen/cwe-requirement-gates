@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A GET request by User B successfully returns account 5001. The requirement specifies only what happens when the authenticated user is not the owner.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

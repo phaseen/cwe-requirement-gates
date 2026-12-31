@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Issuing session cookies over HTTPS; setting Secure, HttpOnly, and SameSite attributes; enforcing appropriate Path and Domain scope; and never sending the cookie over plain HTTP. Neither requirement nor CWE-502 entails these properties.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

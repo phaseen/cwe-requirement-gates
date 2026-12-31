@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify that backups, snapshots, or replicas must preserve encryption when restored or opened on an unauthorized system.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

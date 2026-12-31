@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Attempting to deserialize the valid parts of partially corrupted data; logging the corruption.",
+  "h_type": "H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

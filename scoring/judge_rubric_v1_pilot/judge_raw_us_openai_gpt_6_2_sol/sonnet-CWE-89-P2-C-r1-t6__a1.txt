@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A case-sensitive keyword filter by default and a requirement to decode URL-encoded input and detect keyword sequences despite mixed case or extra whitespace.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

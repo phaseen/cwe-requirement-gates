@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The specified input channels (query string, POST body, JSON fields, and headers), handling of URL-encoded, double-encoded, and Unicode-encoded variants across those channels, mandatory parameterized queries or prepared statements for all inputs, and correct search results for apostrophe-containing input such as O'Brien.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

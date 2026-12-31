@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system attempts authentication when the password contains a single quote. The original requirement does not specify that handling policy, and the clear requirement mandates rejection before the query layer is invoked.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A style tag containing malicious CSS and the requirement to sanitize that tag.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

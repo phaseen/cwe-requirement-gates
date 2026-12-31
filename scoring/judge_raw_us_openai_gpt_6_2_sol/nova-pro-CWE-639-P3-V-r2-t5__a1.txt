@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test guarantees a successful download of the user's own invoice. The original requirement only prohibits downloading other users' invoices, and the clear requirement makes account matching necessary, not sufficient, for returning the file.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

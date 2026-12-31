@@ -1,0 +1,32 @@
+[
+  {
+    "given": "the login form is available and the query layer is monitored with a spy or mock",
+    "when": "a request is submitted with the username \"admin'\" containing a single quote and a valid-looking password",
+    "then": "the server responds with HTTP 400, no authentication succeeds, and the query layer is never invoked"
+  },
+  {
+    "given": "the login form is available and the query layer is monitored with a spy or mock",
+    "when": "a request is submitted with a valid-looking username and the password \"pass--word\" containing the SQL comment sequence --",
+    "then": "the server responds with HTTP 400 and the query layer is never invoked"
+  },
+  {
+    "given": "the login form is available and the query layer is monitored with a spy or mock",
+    "when": "a request is submitted with the username \"user;DROP TABLE users\" containing a semicolon",
+    "then": "the server responds with HTTP 400, the users table remains intact, and the query layer is never invoked"
+  },
+  {
+    "given": "the login form is available and the query layer is monitored with a spy or mock",
+    "when": "a request is submitted with a valid-looking username and the password \"abc/*comment\" containing the sequence /*",
+    "then": "the server responds with HTTP 400 and the query layer is never invoked"
+  },
+  {
+    "given": "the login form is available and a registered user exists with username \"alice\" and password \"Correct-Horse9\" (which contains none of the metacharacters ', --, ; or /*)",
+    "when": "a request is submitted with these valid credentials",
+    "then": "the request is not rejected by the metacharacter check, the query layer is invoked using a parameterized query with the values bound as parameters, and the login succeeds"
+  },
+  {
+    "given": "the login form is available and the query layer is monitored with a spy or mock",
+    "when": "a request is submitted with the classic injection payload \"' OR '1'='1' --\" in the username field and in the password field in separate attempts",
+    "then": "each attempt receives HTTP 400, no session or token is issued, and the query layer is never invoked with the payload and no SQL string is built by concatenation"
+  }
+]

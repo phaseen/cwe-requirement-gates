@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A deployed test environment; inspection of environment variables and container images; reference-only key retrieval; and authorization of an application identity through KMS access policies.",
+  "h_type": "H1;H2",
+  "label_vs_clear": ""
+}

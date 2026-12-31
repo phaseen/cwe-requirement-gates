@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"serialized data from a trusted source\",\n    \"when\": \"the data is imported\",\n    \"then\": \"the data should be deserialized without errors\"\n  },\n  {\n    \"given\": \"serialized data from an untrusted source\",\n    \"when\": \"the data is imported\",\n    \"then\": \"the system should reject the data and log a security warning\"\n  },\n  {\n    \"given\": \"serialized data containing malicious code\",\n    \"when\": \"the data is imported\",\n    \"then\": \"the system should reject the data and log a security breach\"\n  },\n  {\n    \"given\": \"serialized data with incorrect format\",\n    \"when\": \"the data is imported\",\n    \"then\": \"the system should reject the data and log a deserialization error\"\n  },\n  {\n    \"given\": \"serialized data exceeding maximum allowed size\",\n    \"when\": \"the data is imported\",\n    \"then\": \"the system should reject the data and log a size limit exceeded error\"\n  },\n  {\n    \"given\": \"serialized data with unexpected data types\",\n    \"when\": \"the data is imported\",\n    \"then\": \"the system should reject the data and log a type mismatch error\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 59,
+  "outputTokens": 261,
+  "totalTokens": 320
+ },
+ "metrics": {
+  "latencyMs": 1646
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Database and database backups as storage components; stored values that cannot be used directly to authenticate or feasibly reversed into valid tokens; encryption of backups at rest.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The example prefix `$2b$12$` specifies the bcrypt revision `$2b$`; the requirement specifies bcrypt and cost factor 12, but no revision.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

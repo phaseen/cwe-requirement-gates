@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Encoding the payload and displaying it as plain text is not required by the original requirement. The clear requirement calls for rejecting a term containing a javascript: URI, not displaying it.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

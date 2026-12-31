@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A comment form with a free-text field, and acceptance of a script-tag submission followed by storage and literal display as HTML-entity-encoded text. The clear requirement instead mandates HTTP 400 rejection for this input.",
+  "h_type": "H1;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

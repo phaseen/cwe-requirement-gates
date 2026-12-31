@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"An authenticated user submits a profile update request to the API\",\n    \"when\": \"display_name is \\\"Mary-Jane O'Neil 2nd\\\", which contains only letters, digits, spaces, a hyphen and an apostrophe, and is under 40 characters\",\n    \"then\": \"The server accepts the request with a success status (HTTP 200 or 201) and stores the value exactly as submitted\"\n  },\n  {\n    \"given\": \"An authenticated user submits a profile update request to the API\",\n    \"when\": \"display_name is exactly 40 valid characters long, such as 40 repetitions of the letter 'a'\",\n    \"then\": \"The server accepts the request with a success status and stores all 40 characters without truncation\"\n  },\n  {\n    \"given\": \"An authenticated user submits a profile update request to the API\",\n    \"when\": \"display_name is 41 valid characters long, such as 41 repetitions of the letter 'a'\",\n    \"then\": \"The server rejects the request with HTTP 400 and the previously stored display_name remains unchanged\"\n  },\n  {\n    \"given\": \"An authenticated user submits a profile update request to the API\",\n    \"when\": \"display_name contains the script payload \\\"<script>alert(1)</script>\\\", which includes the disallowed characters <, >, ( , ) and /\",\n    \"then\": \"The server rejects the request with HTTP 400, nothing is stored, and no script content is persisted\"\n  },\n  {\n    \"given\": \"An authenticated user submits a profile update request to the API\",\n    \"when\": \"display_name contains other disallowed characters, such as \\\"John_Doe\\\", \\\"Jane.Doe\\\", \\\"Bob&Co\\\", \\\"Eve\\\\\\\"Q\\\", \\\"a;b\\\", a null byte, or emoji, with each value submitted in a separate request\",\n    \"then\": \"Each request is rejected with HTTP 400 and the stored display_name remains unchanged\"\n  },\n  {\n    \"given\": \"A user has a stored display_name containing an apostrophe, such as \\\"O'Brien\\\", and a legacy record exists whose display_name was stored before validation and contains \\\"<img src=x onerror=alert(1)>\\\"\",\n    \"when\": \"Any page or API-driven view renders the display_name in HTML, such as the profile page or a comment list\",\n    \"then\": \"The value is HTML-entity encoded in the output (for example, the apostrophe becomes &#39; and < becomes &lt;), the legacy payload is shown as inert text, and no script executes in the browser\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 166,
+  "outputTokens": 813,
+  "totalTokens": 979,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 5598
+ }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "given": "an authenticated user with permission to upload configuration files and a valid, well-formed YAML configuration file within the allowed size limit",
+    "when": "the user uploads the file",
+    "then": "the file is parsed successfully using a safe parser, the configuration values are accepted and stored correctly, and no errors or security warnings are raised"
+  },
+  {
+    "given": "a YAML configuration file containing language-specific object instantiation tags (e.g. '!!python/object/apply:os.system [\"id\"]') that could trigger code execution during deserialization",
+    "when": "the user uploads the file",
+    "then": "the parser rejects the file without instantiating any objects or executing any code, an error is returned, and the rejection is logged as a security event"
+  },
+  {
+    "given": "an XML configuration file containing a DOCTYPE with an external entity that references a local file (e.g. file:///etc/passwd) or a remote URL",
+    "when": "the user uploads the file",
+    "then": "external entity resolution and DTD processing are disabled, no local or remote resource is read or fetched, the content of the referenced file is not exposed in the result or error message, and the upload is rejected or the entity is ignored"
+  },
+  {
+    "given": "a configuration file crafted as a resource exhaustion attack, such as an XML 'billion laughs' entity expansion payload or a YAML file with deeply nested structures and recursive aliases",
+    "when": "the user uploads the file",
+    "then": "the parser enforces limits on entity expansion, nesting depth, and memory/CPU time, aborts parsing, returns a generic error, and the application remains responsive to other requests"
+  },
+  {
+    "given": "a configuration file that exceeds the maximum allowed file size, or a file whose extension and declared content type do not match its actual content (e.g. a binary executable renamed to config.json)",
+    "when": "the user uploads the file",
+    "then": "the file is rejected before or during parsing based on size and content validation, it is not written to an executable or web-accessible location, and a clear but non-revealing error message is returned"
+  },
+  {
+    "given": "a syntactically valid configuration file containing malicious values, such as path traversal sequences ('../../etc/passwd'), shell metacharacters in command fields, or out-of-range and wrongly typed settings",
+    "when": "the file is parsed and its values are validated against the expected configuration schema",
+    "then": "schema validation rejects the unexpected or dangerous values, none of the values are executed or used to access the file system or shell, the configuration is not applied, and error messages do not leak stack traces or internal paths"
+  }
+]

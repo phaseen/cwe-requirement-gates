@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"serialized data from a trusted source\",\n    \"when\": \"the data is imported\",\n    \"then\": \"the data should be deserialized without errors\"\n  },\n  {\n    \"given\": \"serialized data from an untrusted source\",\n    \"when\": \"the data is imported\",\n    \"then\": \"the system should validate the data before deserialization\"\n  },\n  {\n    \"given\": \"serialized data containing malicious code\",\n    \"when\": \"the data is imported\",\n    \"then\": \"the system should reject the data and log a security incident\"\n  },\n  {\n    \"given\": \"serialized data with an unexpected data type\",\n    \"when\": \"the data is imported\",\n    \"then\": \"the system should handle the error gracefully and log the incident\"\n  },\n  {\n    \"given\": \"serialized data that is partially corrupted\",\n    \"when\": \"the data is imported\",\n    \"then\": \"the system should attempt to deserialize the valid parts and log the corruption\"\n  },\n  {\n    \"given\": \"serialized data that is empty\",\n    \"when\": \"the data is imported\",\n    \"then\": \"the system should handle the empty data without errors\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 59,
+  "outputTokens": 257,
+  "totalTokens": 316
+ },
+ "metrics": {
+  "latencyMs": 2092
+ }
+}

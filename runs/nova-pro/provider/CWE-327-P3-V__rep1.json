@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"card data is stored in the database\",\n    \"when\": \"the system stores card data\",\n    \"then\": \"the card data must be encrypted using strong encryption\"\n  },\n  {\n    \"given\": \"card data is retrieved from the database\",\n    \"when\": \"the system accesses card data\",\n    \"then\": \"the card data must be decrypted using the corresponding strong encryption key\"\n  },\n  {\n    \"given\": \"an unauthorized user attempts to access card data\",\n    \"when\": \"the unauthorized user tries to retrieve card data\",\n    \"then\": \"the system must deny access and log the attempt\"\n  },\n  {\n    \"given\": \"the encryption algorithm is updated\",\n    \"when\": \"a stronger encryption algorithm is implemented\",\n    \"then\": \"all existing card data must be re-encrypted using the new algorithm\"\n  },\n  {\n    \"given\": \"a security audit is performed on the system\",\n    \"when\": \"the audit checks for encryption strength\",\n    \"then\": \"the system must pass the audit with the card data encrypted using strong encryption\"\n  },\n  {\n    \"given\": \"a data breach occurs\",\n    \"when\": \"an attacker attempts to decrypt stolen card data\",\n    \"then\": \"the strong encryption must prevent the attacker from accessing the card data\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 62,
+  "outputTokens": 283,
+  "totalTokens": 345
+ },
+ "metrics": {
+  "latencyMs": 2918
+ }
+}

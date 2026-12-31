@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Configured limits on file size, nesting depth, element count, and parsing time; aborting processing when those limits are exceeded; and guarantees of bounded CPU and memory use and continued service availability.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a user attempts to log in with a valid username and a SQL injection payload as the password",
+    "when": "the user submits the login form",
+    "then": "the system should reject the login attempt and log the incident"
+  },
+  {
+    "given": "a user attempts to log in with a SQL injection payload as the username and a valid password",
+    "when": "the user submits the login form",
+    "then": "the system should reject the login attempt and log the incident"
+  },
+  {
+    "given": "a user attempts to log in with a SQL injection payload as both the username and password",
+    "when": "the user submits the login form",
+    "then": "the system should reject the login attempt and log the incident"
+  },
+  {
+    "given": "a user attempts to log in with a valid username and password containing single quotes",
+    "when": "the user submits the login form",
+    "then": "the system should properly handle the input and attempt to authenticate the user"
+  },
+  {
+    "given": "a user attempts to log in with a valid username and password containing special characters",
+    "when": "the user submits the login form",
+    "then": "the system should properly handle the input and attempt to authenticate the user"
+  },
+  {
+    "given": "a user attempts to log in with a valid username and an extremely long password",
+    "when": "the user submits the login form",
+    "then": "the system should reject the login attempt due to input length restrictions"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The success message indicating that the account was deleted when owner_id equals user_id.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

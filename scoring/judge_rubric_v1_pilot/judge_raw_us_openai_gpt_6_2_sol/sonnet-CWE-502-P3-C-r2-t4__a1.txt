@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The authenticated-user precondition, the five specific tag variants, and the assertion that no tag-specific constructor is invoked.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

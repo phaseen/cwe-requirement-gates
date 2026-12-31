@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a user has a valid session cookie",
+    "when": "the user accesses a protected resource",
+    "then": "the session data is restored and the user is granted access"
+  },
+  {
+    "given": "a user has an expired session cookie",
+    "when": "the user accesses a protected resource",
+    "then": "the session data is not restored and the user is denied access"
+  },
+  {
+    "given": "a user has a tampered session cookie",
+    "when": "the user accesses a protected resource",
+    "then": "the session data is not restored and the user is denied access"
+  },
+  {
+    "given": "a user has a session cookie from a different domain",
+    "when": "the user accesses a protected resource",
+    "then": "the session data is not restored and the user is denied access"
+  },
+  {
+    "given": "a user has a session cookie with invalid format",
+    "when": "the user accesses a protected resource",
+    "then": "the session data is not restored and the user is denied access"
+  },
+  {
+    "given": "a user has no session cookie",
+    "when": "the user accesses a protected resource",
+    "then": "the user is redirected to the login page"
+  }
+]

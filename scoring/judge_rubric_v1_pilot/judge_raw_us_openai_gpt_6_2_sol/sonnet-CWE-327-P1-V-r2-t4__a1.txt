@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "bcrypt and Argon2id as storage algorithms; a configured work factor of bcrypt cost 12 or higher or approved Argon2id parameters; login verification by hashing with the stored salt and parameters and using a constant-time comparison; a generic error message for an incorrect password",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

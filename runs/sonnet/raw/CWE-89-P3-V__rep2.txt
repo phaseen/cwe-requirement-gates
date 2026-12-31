@@ -1,0 +1,32 @@
+[
+  {
+    "given": "an authenticated user with access to the reporting module and a text filter such as 'customer name'",
+    "when": "the user enters a classic injection payload such as ' OR '1'='1' -- into the filter and runs the report",
+    "then": "the payload is treated as a literal string, no extra rows are returned beyond those matching the literal text, and no SQL error is displayed"
+  },
+  {
+    "given": "an authenticated user with access to the reporting module and a date range filter",
+    "when": "the user submits a manipulated date value such as '2024-01-01'; DROP TABLE reports; --' (for example by tampering with the request parameter)",
+    "then": "the request is rejected with a validation error, the database schema and data remain unchanged, and the event is logged"
+  },
+  {
+    "given": "a report with a numeric filter such as 'minimum order amount' that is passed as a request parameter",
+    "when": "the user sends a value like '0 UNION SELECT username, password_hash FROM users' via the UI or by directly calling the API",
+    "then": "the input fails type validation, no data from other tables is returned, and a generic error message is shown without database details"
+  },
+  {
+    "given": "a report filter that supports sorting or selecting a column, using a field name or sort direction parameter",
+    "when": "the user alters the sort parameter to an injected value such as 'name; SELECT pg_sleep(10)--' or 'name DESC, (SELECT 1 FROM users)'",
+    "then": "the value is checked against an allow-list of permitted columns and directions, the request is rejected, and the response time shows no injected delay"
+  },
+  {
+    "given": "a report filter that accepts multiple values, such as a multi-select list of regions passed as an array",
+    "when": "one array element contains an injection payload such as \"EU') OR 1=1 --\"",
+    "then": "all values are bound as parameters (for example in a parameterized IN clause), the payload is treated as data matching no region, and no unauthorized records are returned"
+  },
+  {
+    "given": "an automated security test suite and a staging instance of the reporting module with representative data",
+    "when": "a SQL injection scanner (for example sqlmap or OWASP ZAP) tests every filter parameter with error-based, boolean-based, time-based and UNION-based payloads",
+    "then": "no injection vulnerabilities are reported, no responses differ in content or timing in a way that indicates injection, and the database account used by the module has only the minimum read privileges required"
+  }
+]

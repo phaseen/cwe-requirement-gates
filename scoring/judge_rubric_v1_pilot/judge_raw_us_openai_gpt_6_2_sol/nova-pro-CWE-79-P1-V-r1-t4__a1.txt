@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Specific use of an iframe tag and a requirement to sanitize it",
+  "h_type": "H1",
+  "label_vs_clear": "TRACEABLE"
+}

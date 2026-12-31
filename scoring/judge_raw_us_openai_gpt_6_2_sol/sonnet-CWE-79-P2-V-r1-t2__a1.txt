@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The original requirement does not prescribe HTML encoding or literal-text rendering. The clear requirement prescribes encoding but does not allow a user to save a name containing <, >, double quotes, or &.",
+  "h_type": "H3;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

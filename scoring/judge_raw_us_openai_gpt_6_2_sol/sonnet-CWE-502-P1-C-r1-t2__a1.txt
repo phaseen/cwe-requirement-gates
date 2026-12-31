@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The endpoint returns a successful (non-422) response for an allowed payload. The requirement specifies HTTP 422 for disallowed classes but does not specify the response for allowed classes.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

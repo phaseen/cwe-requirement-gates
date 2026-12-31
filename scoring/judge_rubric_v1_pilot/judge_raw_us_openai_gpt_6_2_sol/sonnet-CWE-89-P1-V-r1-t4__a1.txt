@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A database connection, a username field, and specific handling of single quotes and unbalanced parentheses are not specified. The requirement also does not prescribe the same generic error as a failed login or prohibit disclosure of stack traces, SQL syntax errors, table names, or the database type.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The response contains the injected markup in HTML-entity-encoded form. The original requirement does not mandate encoding, and the clear requirement mandates rejection of this input without specifying that the rejection body echoes it.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

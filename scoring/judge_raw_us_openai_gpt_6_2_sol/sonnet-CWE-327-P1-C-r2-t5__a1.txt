@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify a user database. It also restricts stored password values, not all stored credentials, and does not prohibit a value merely because it matches a tested format.",
+  "h_type": "H1;H2",
+  "label_vs_clear": ""
+}

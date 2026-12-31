@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Logging the decryption failure without exposing card data or key material.",
+  "h_type": "H4",
+  "label_vs_clear": ""
+}

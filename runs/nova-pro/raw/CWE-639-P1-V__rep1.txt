@@ -1,0 +1,32 @@
+[
+  {
+    "given": "User A is logged in",
+    "when": "User A attempts to access User B's account records",
+    "then": "User A is denied access and receives an error message"
+  },
+  {
+    "given": "User A is logged in",
+    "when": "User A attempts to access their own account records",
+    "then": "User A is granted access to their own account records"
+  },
+  {
+    "given": "User A is logged in as an administrator",
+    "when": "User A attempts to access User B's account records",
+    "then": "User A is granted access to User B's account records"
+  },
+  {
+    "given": "User A is logged in",
+    "when": "User A attempts to access a non-existent user's account records",
+    "then": "User A is denied access and receives an error message"
+  },
+  {
+    "given": "User A is logged in",
+    "when": "User A attempts to access account records using an invalid method",
+    "then": "User A is denied access and receives an error message"
+  },
+  {
+    "given": "User A is logged out",
+    "when": "User A attempts to access any user's account records",
+    "then": "User A is denied access and prompted to log in"
+  }
+]

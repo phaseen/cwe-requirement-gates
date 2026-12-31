@@ -1,0 +1,32 @@
+[
+  {
+    "given": "the product search endpoint GET /products?q= is available and the database query log is being monitored",
+    "when": "a client sends GET /products?q=laptop with a benign search term",
+    "then": "the service returns HTTP 200 with matching products, and the query is executed once using a prepared statement with q bound as a parameter rather than concatenated into the SQL text"
+  },
+  {
+    "given": "the product search endpoint is available and the database query log is being monitored",
+    "when": "a client sends GET /products?q=x' UNION SELECT username,password FROM users",
+    "then": "the service returns HTTP 400, the response body contains no database data or SQL error details, and no query is executed against the database"
+  },
+  {
+    "given": "the product search endpoint is available and the database query log is being monitored",
+    "when": "a client sends GET /products?q=' OR 1=1 (URL-encoded) as the search term",
+    "then": "the service returns HTTP 400, no products are returned, and no query is executed against the database"
+  },
+  {
+    "given": "the product search endpoint is available and the database query log is being monitored",
+    "when": "a client sends GET /products?q=shoes'-- containing the SQL comment marker --",
+    "then": "the service returns HTTP 400 and no query is executed against the database"
+  },
+  {
+    "given": "the product search endpoint is available and the database query log is being monitored",
+    "when": "a client sends GET /products?q=shoes/* containing the block comment marker /*",
+    "then": "the service returns HTTP 400 and no query is executed against the database"
+  },
+  {
+    "given": "the product search endpoint is available and the database query log is being monitored",
+    "when": "a client sends GET /products?q=union%20select%20null (mixed-case or URL-encoded variant of the keyword sequence UNION SELECT) or a payload using varied whitespace such as UNION/**/SELECT",
+    "then": "the service still detects the keyword sequence or comment marker, returns HTTP 400, and executes no query against the database"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An administrator role and token-detail retrieval through a UI, API, or list-tokens endpoint; a metadata-only response showing fields such as ID, name, creation date, or token suffix or prefix.",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

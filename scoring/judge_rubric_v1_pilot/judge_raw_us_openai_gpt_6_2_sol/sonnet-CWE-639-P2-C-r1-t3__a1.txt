@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Authentication via a valid token; HTTP 404 with an empty body for a nonexistent order; identical headers except for permitted variable headers such as Date.",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

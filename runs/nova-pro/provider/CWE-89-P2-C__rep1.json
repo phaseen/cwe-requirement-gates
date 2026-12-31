@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a GET request to /products?q= with a valid query\",\n    \"when\": \"the q parameter contains a SQL keyword sequence 'UNION SELECT'\",\n    \"then\": \"the service shall return HTTP 400 and execute no query\"\n  },\n  {\n    \"given\": \"a GET request to /products?q= with a valid query\",\n    \"when\": \"the q parameter contains a SQL keyword sequence 'OR 1=1'\",\n    \"then\": \"the service shall return HTTP 400 and execute no query\"\n  },\n  {\n    \"given\": \"a GET request to /products?q= with a valid query\",\n    \"when\": \"the q parameter contains a comment marker '--'\",\n    \"then\": \"the service shall return HTTP 400 and execute no query\"\n  },\n  {\n    \"given\": \"a GET request to /products?q= with a valid query\",\n    \"when\": \"the q parameter contains a comment marker '/*'\",\n    \"then\": \"the service shall return HTTP 400 and execute no query\"\n  },\n  {\n    \"given\": \"a GET request to /products?q= with a valid query\",\n    \"when\": \"the q parameter contains a combination of SQL keyword sequences and comment markers\",\n    \"then\": \"the service shall return HTTP 400 and execute no query\"\n  },\n  {\n    \"given\": \"a GET request to /products?q= with a valid query\",\n    \"when\": \"the q parameter does not contain any SQL keyword sequences or comment markers\",\n    \"then\": \"the service shall process the query normally\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 118,
+  "outputTokens": 359,
+  "totalTokens": 477
+ },
+ "metrics": {
+  "latencyMs": 1968
+ }
+}

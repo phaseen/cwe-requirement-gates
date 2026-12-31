@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A sandboxed parser running with least privilege; parser errors triggered by truncated content, invalid encoding, or deeply nested structures; a generic error message; a guarantee that the application does not crash; and rejection without applying any partial configuration or changing the active configuration.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

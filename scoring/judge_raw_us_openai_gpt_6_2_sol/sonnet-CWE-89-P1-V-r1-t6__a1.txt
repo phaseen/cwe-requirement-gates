@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not mandate parameterized queries or prepared statements for all inputs, treatment of every payload as plain data, authentication failure for every tested request, or logging the attempts as failed logins.",
+  "h_type": "H1;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

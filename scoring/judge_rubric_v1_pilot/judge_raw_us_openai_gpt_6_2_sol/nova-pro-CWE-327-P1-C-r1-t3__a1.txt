@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The login process comparing the supplied password with the stored bcrypt hash; the requirement specifies password storage, not login verification.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Returning an error or sanitizing the input is not required; the requirement only specifies protection against SQL injection.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

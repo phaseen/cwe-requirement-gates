@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a new API token is created",
+    "when": "the server stores the token",
+    "then": "the token is stored as an SHA-256 HMAC digest"
+  },
+  {
+    "given": "an API token has been created and stored",
+    "when": "the server retrieves the token",
+    "then": "the plaintext token is not returned"
+  },
+  {
+    "given": "two API tokens are stored as SHA-256 HMAC digests",
+    "when": "the server compares the tokens",
+    "then": "the comparison is performed in constant time"
+  },
+  {
+    "given": "an API token is created and stored",
+    "when": "the server logs activity related to the token",
+    "then": "the plaintext token is not included in the log"
+  },
+  {
+    "given": "an attacker attempts to brute force an API token",
+    "when": "the server compares the attempted token to the stored digest",
+    "then": "the comparison time does not vary based on the input"
+  },
+  {
+    "given": "an API token is created and stored",
+    "when": "the client requests the token after creation",
+    "then": "the plaintext token is shown only once and not stored or logged thereafter"
+  }
+]

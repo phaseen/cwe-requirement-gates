@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Decoding an encoded script and then sanitizing it.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

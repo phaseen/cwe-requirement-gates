@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An authenticated user submitting a profile update through an API; HTTP 400 for exceeding the 40-character limit (specified only for disallowed characters); preservation of the previously stored display_name after rejection.",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

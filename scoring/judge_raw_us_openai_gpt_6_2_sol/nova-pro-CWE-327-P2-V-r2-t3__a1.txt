@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "All stored API tokens are encrypted.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify salted hashing or verification by comparing the resulting hash to a stored hash.",
+  "h_type": "H1",
+  "label_vs_clear": "TRACEABLE"
+}

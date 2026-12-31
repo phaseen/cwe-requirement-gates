@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A consistent response time under heavy load, rather than timing that is independent of whether the order exists; HTTP 404 with an empty body without establishing that the order is absent or belongs to another customer.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

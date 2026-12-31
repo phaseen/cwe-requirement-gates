@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A stored password hash used for login verification and a timing-safe comparison method. The clear requirement specifies bcrypt storage but does not require timing-safe comparison.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

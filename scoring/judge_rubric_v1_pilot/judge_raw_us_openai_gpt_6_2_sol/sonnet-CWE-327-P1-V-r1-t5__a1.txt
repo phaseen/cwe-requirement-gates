@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Password-reset feature and workflow; salted-hash-only storage; prohibition on plaintext passwords in email or messages; replacement and invalidation of the old hash.",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

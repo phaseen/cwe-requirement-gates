@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Both accounts being active, authentication via a valid session, changing an account ID in the URL or API path, GET /accounts/{userB_id}, HTTP 403 or 404, and logging the unauthorized attempt",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

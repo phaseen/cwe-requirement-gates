@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user is on the search page and the application is running with default security settings\",\n    \"when\": \"The user submits a search query containing a script tag such as <script>alert('XSS')</script>\",\n    \"then\": \"The results page displays the query as inert, HTML-encoded text, no script is executed, and the page source contains &lt;script&gt; instead of a raw <script> tag\"\n  },\n  {\n    \"given\": \"A search results page that echoes the user's query in the heading, for example 'Results for: {query}'\",\n    \"when\": \"The user searches for an HTML attribute-breaking payload such as \\\"><img src=x onerror=alert(1)>\",\n    \"then\": \"The quote and angle brackets are encoded in the response, no img element is injected into the DOM, and no onerror handler fires\"\n  },\n  {\n    \"given\": \"A search results page that places the query value inside an HTML attribute, such as the value attribute of the search input box\",\n    \"when\": \"The user submits a query containing a payload such as ' onfocus='alert(1)' autofocus='\",\n    \"then\": \"The value is attribute-encoded so the payload cannot close the attribute or create new event handler attributes, and no JavaScript executes\"\n  },\n  {\n    \"given\": \"A search results page that uses the query inside an inline JavaScript context or a client-side template, such as a variable or analytics call\",\n    \"when\": \"The user submits a query containing a payload such as '; alert(document.domain);// or </script><script>alert(1)</script>\",\n    \"then\": \"The value is safely JavaScript-escaped or serialized as JSON, the script context cannot be broken out of, and no injected code executes\"\n  },\n  {\n    \"given\": \"An attacker crafts a URL to the search endpoint with a malicious payload in the query string parameter, using URL-encoded, double-encoded, or mixed-case variants such as %3CScRiPt%3E\",\n    \"when\": \"A victim opens the crafted link in a browser\",\n    \"then\": \"The payload is decoded once and then output-encoded, no script executes in the victim's browser, and the session cookies and DOM are not accessible to the attacker\"\n  },\n  {\n    \"given\": \"The search results page is served with security headers configured, including a Content-Security-Policy that disallows inline scripts and a correct Content-Type of text/html with charset UTF-8\",\n    \"when\": \"A search request is made with an XSS payload, including error responses such as 'No results found for {query}' and responses to invalid parameters\",\n    \"then\": \"The response includes the CSP and X-Content-Type-Options: nosniff headers, all pages that reflect the query, including error and empty-result pages, encode the payload, and any attempted inline script execution is blocked and not run\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 95,
+  "outputTokens": 880,
+  "totalTokens": 975,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 7254
+ }
+}

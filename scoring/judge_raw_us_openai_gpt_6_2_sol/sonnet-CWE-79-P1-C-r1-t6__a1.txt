@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A dedicated comment list page; page-wide guarantees that no unencoded user-supplied markup is present and that no script executes, rather than guarantees limited to the rendered comment text.",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "User registration, database storage, password hashing, and a unique randomly generated salt of at least 16 bytes per password.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

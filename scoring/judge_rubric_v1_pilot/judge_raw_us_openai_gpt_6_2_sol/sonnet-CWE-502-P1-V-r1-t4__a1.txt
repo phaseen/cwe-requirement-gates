@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "File upload and decompression-bomb handling, the 10,000-level nesting example, configured size, depth, and element-count limits, aborting when a limit is exceeded, defined memory and CPU thresholds, and continued availability to other users",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

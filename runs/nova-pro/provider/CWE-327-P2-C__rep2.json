@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a new API token is created\",\n    \"when\": \"the token is stored in the database\",\n    \"then\": \"the token is stored as an SHA-256 HMAC digest\"\n  },\n  {\n    \"given\": \"a new API token is created\",\n    \"when\": \"the token is returned to the user\",\n    \"then\": \"the plaintext token is included in the response\"\n  },\n  {\n    \"given\": \"an API token has been created and stored\",\n    \"when\": \"the token is retrieved from the database\",\n    \"then\": \"the plaintext token is not included in the response\"\n  },\n  {\n    \"given\": \"two API tokens have been created and stored\",\n    \"when\": \"the tokens are compared for equality\",\n    \"then\": \"the comparison is performed in constant time\"\n  },\n  {\n    \"given\": \"an API token has been created and stored\",\n    \"when\": \"an attempt is made to log the token\",\n    \"then\": \"the plaintext token is not included in the log\"\n  },\n  {\n    \"given\": \"an API token has been created and stored\",\n    \"when\": \"the server-side key used for HMAC is changed\",\n    \"then\": \"the stored token digest is updated to use the new key\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 103,
+  "outputTokens": 286,
+  "totalTokens": 389
+ },
+ "metrics": {
+  "latencyMs": 2343
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Neither requirement states that comments containing links are accepted and rendered as clickable hyperlinks. The original requirement also does not specify that javascript: URLs are removed or blocked rather than rendered without script execution.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

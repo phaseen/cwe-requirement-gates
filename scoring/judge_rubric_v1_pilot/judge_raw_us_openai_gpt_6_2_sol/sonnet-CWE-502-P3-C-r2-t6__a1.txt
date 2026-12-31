@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The authenticated-user precondition, the specific verbatim tag targeting os.system, the %TAG directive, and the assertion that the response contains no stack trace or internal details.",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The results page encodes the payload and displays it as plain text.",
+  "h_type": "H3",
+  "label_vs_clear": "TRACEABLE"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Script-based download automation and classification of the script as malicious",
+  "h_type": "H1;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

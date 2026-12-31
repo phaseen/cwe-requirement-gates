@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Escaping single quotes as the SQL injection prevention mechanism",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

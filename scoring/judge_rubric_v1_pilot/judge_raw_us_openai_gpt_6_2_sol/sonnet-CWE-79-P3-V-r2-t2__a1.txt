@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The response must HTML-encode the injected markup and prevent creation of the injected img element in the DOM. The original requirement does not mandate those outcomes, and the clear requirement mandates HTTP 400 for this input without specifying an encoded response body.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Token-based authentication for user B; HTTP 200 for user A",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

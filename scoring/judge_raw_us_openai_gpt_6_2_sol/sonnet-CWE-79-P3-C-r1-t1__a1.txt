@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test requires HTTP 200 for a benign search. The requirement specifies HTTP 400 for rejected terms but does not specify a success status code.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

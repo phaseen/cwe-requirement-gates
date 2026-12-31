@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a valid configuration file is uploaded\",\n    \"when\": \"the file is parsed\",\n    \"then\": \"the system successfully reads and processes the file without errors\"\n  },\n  {\n    \"given\": \"a configuration file with malicious code is uploaded\",\n    \"when\": \"the file is parsed\",\n    \"then\": \"the system detects and rejects the file, logging a security incident\"\n  },\n  {\n    \"given\": \"a configuration file with invalid syntax is uploaded\",\n    \"when\": \"the file is parsed\",\n    \"then\": \"the system returns an error indicating the syntax issue\"\n  },\n  {\n    \"given\": \"a very large configuration file is uploaded\",\n    \"when\": \"the file is parsed\",\n    \"then\": \"the system handles the file without memory overflow or performance degradation\"\n  },\n  {\n    \"given\": \"a configuration file with embedded null bytes is uploaded\",\n    \"when\": \"the file is parsed\",\n    \"then\": \"the system safely processes the file, treating null bytes as part of the data\"\n  },\n  {\n    \"given\": \"a configuration file with special characters is uploaded\",\n    \"when\": \"the file is parsed\",\n    \"then\": \"the system correctly interprets and processes the special characters without errors\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 58,
+  "outputTokens": 274,
+  "totalTokens": 332
+ },
+ "metrics": {
+  "latencyMs": 2714
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A numeric 'minimum order amount' filter passed as a request parameter, UI and direct API access, rejection by type validation, and a generic error message without database details are not specified.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

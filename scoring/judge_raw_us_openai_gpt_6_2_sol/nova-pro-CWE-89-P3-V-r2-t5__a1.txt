@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The reporting module must ignore or sanitize the SQL comment. The requirement does not specify either behavior.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

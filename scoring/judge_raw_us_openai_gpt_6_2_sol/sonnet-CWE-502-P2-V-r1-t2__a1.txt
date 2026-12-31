@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The original requirement does not specify a safe data format, a strict type allowlist or schema validation, or cookie rejection. Neither requirement specifies starting a new anonymous session; treating a request as unauthenticated does not entail creating a session.",
+  "h_type": "H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

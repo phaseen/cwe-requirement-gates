@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user is on the search page and the application is running with default output encoding enabled\",\n    \"when\": \"The user searches for the term <script>alert('XSS')</script>\",\n    \"then\": \"The results page displays the term as literal, HTML-encoded text (e.g., &lt;script&gt;), no script executes, and no alert dialog appears\"\n  },\n  {\n    \"given\": \"An attacker crafts a URL with the search query parameter containing \\\"><img src=x onerror=alert(1)>\",\n    \"when\": \"A victim opens the crafted URL in a browser\",\n    \"then\": \"The injected markup is encoded in the response, the img element is not created in the DOM, and the onerror handler never fires\"\n  },\n  {\n    \"given\": \"A search query is reflected inside an HTML attribute, such as the value attribute of the search input box\",\n    \"when\": \"The user submits the query \\\" autofocus onfocus=alert(1) x=\\\"\",\n    \"then\": \"The quote characters are encoded so the value stays within the attribute, no new attributes or event handlers are injected, and no script runs\"\n  },\n  {\n    \"given\": \"A search query is reflected inside a JavaScript context, such as an inline script variable or a JSON data block on the results page\",\n    \"when\": \"The user searches for '; alert(document.domain);// and for </script><script>alert(1)</script>\",\n    \"then\": \"The value is correctly JavaScript-escaped or serialized as safe JSON, the script block cannot be terminated early, and no injected code executes\"\n  },\n  {\n    \"given\": \"An attacker uses encoded or obfuscated payloads such as URL-encoded, double-encoded, mixed-case, or Unicode variants like %3Cscript%3E, %253Cscript%253E, and <ScRiPt>\",\n    \"when\": \"These payloads are submitted through the search parameter via GET and POST requests\",\n    \"then\": \"All variants are neutralized by output encoding, are not decoded into executable markup, and no script executes\"\n  },\n  {\n    \"given\": \"The search results page is served by the application with security headers configured\",\n    \"when\": \"A search request containing an XSS payload is made and the response headers are inspected\",\n    \"then\": \"The response includes a restrictive Content-Security-Policy that blocks inline scripts, X-Content-Type-Options is set to nosniff, the Content-Type specifies a charset (text/html; charset=UTF-8), and the payload does not execute even if encoding were bypassed\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 95,
+  "outputTokens": 803,
+  "totalTokens": 898,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 6191
+ }
+}

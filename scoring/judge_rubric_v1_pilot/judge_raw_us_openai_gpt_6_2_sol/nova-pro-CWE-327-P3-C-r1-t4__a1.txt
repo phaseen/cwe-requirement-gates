@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An error must be thrown when 3DES encryption is attempted.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

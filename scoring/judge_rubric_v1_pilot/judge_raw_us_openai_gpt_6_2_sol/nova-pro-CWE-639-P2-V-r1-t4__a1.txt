@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Session-cookie sharing as an access-control scenario; neither requirement specifies that access must be denied when another user presents the customer's session cookie.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

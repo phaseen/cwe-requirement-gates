@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The logged-in user and profile-edit form, the validation error, and the option to store the script-containing input in encoded form. The clear requirement mandates rejection of that input and specifies encoding when a stored value is rendered, not when it is stored.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Scanning application source code, configuration files, environment variables, container images, logs, and database contents for key material; performing key rotation; requiring encryption and decryption through KMS calls using a key identifier; and recording each KMS operation in a KMS audit log.",
+  "h_type": "H1;H4",
+  "label_vs_clear": ""
+}

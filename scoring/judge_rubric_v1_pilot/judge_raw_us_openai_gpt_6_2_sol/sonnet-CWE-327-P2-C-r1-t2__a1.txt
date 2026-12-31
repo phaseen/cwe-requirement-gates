@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Administrator access and token-detail retrieval through API endpoints, UI pages, or exports; a metadata-only response showing an identifier, name, creation date, or last four characters; a message telling the user to generate a new token if the original was lost.",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

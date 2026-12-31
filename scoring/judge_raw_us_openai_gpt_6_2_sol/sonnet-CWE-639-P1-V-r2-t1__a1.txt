@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 403 or 404 response status; logging the unauthorized attempt",
+  "h_type": "H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

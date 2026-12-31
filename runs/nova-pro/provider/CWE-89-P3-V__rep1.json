@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a filter with a standard SQL injection attempt\",\n    \"when\": \"the filter is applied to the reporting module\",\n    \"then\": \"the module should return an error or no results without executing malicious SQL\"\n  },\n  {\n    \"given\": \"a filter containing single quotes\",\n    \"when\": \"the filter is used in a query by the reporting module\",\n    \"then\": \"the module should properly escape the single quotes to prevent SQL injection\"\n  },\n  {\n    \"given\": \"a filter with a tautology (e.g., 'OR '1'='1)\",\n    \"when\": \"the filter is processed by the reporting module\",\n    \"then\": \"the module should reject the filter and not execute any unauthorized query\"\n  },\n  {\n    \"given\": \"a filter with a comment injection attempt (e.g., '-- ')\",\n    \"when\": \"the filter is submitted to the reporting module\",\n    \"then\": \"the module should ignore the comment and not alter the query execution\"\n  },\n  {\n    \"given\": \"a filter with a UNION SQL injection attempt\",\n    \"when\": \"the filter is applied in the reporting module's query\",\n    \"then\": \"the module should prevent the UNION operation from being executed\"\n  },\n  {\n    \"given\": \"a filter with a stacked queries attempt (e.g., '; DROP TABLE users')\",\n    \"when\": \"the filter is used by the reporting module\",\n    \"then\": \"the module should block the execution of the second query\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 64,
+  "outputTokens": 331,
+  "totalTokens": 395
+ },
+ "metrics": {
+  "latencyMs": 3672
+ }
+}

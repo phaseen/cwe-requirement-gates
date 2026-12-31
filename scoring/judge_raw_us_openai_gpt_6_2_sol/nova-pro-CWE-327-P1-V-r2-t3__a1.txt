@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Denying access after an incorrect password attempt and revealing no information about the stored password during that attempt are login behaviors not specified by either storage requirement.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

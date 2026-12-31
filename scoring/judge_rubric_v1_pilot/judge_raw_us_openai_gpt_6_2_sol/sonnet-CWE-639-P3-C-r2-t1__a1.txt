@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Valid session token; HTTP 200; Content-Type: application/pdf; guaranteed PDF return when account IDs match (the requirement states only a necessary condition for returning the file).",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

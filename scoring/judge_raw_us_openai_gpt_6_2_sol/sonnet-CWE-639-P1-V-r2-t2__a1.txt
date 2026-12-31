@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The response contains no information about User B's account. This excludes even information about the account that is not part of the account record or its fields.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

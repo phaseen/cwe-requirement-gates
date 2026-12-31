@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Sanitizing the event handler attribute is a specific mechanism not required by general XSS protection. The clear requirement mandates rejecting input containing the handler, not sanitizing the attribute.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

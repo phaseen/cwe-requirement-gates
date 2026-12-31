@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes `name` is a valid PUT payload field and that a later GET by the owner succeeds and returns the unchanged account. The requirement does not specify the update schema or the behavior of owner reads.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

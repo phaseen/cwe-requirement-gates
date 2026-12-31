@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Showing the plaintext token once at creation and never displaying it again; a token settings page or UI/API operation for requesting the token again; displaying only a masked identifier, such as the last four characters.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

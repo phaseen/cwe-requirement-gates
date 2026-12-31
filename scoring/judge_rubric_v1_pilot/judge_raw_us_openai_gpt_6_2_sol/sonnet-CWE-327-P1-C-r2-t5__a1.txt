@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A user database with legacy and migrated accounts; an automated format scanner; a blanket ban on credential values that merely match Base64 or hexadecimal formats, including 32- and 40-character hexadecimal strings. Format alone does not establish that a value is a reversibly encoded password or an MD5 or SHA-1 digest.",
+  "h_type": "H1;H2",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A direct download link that can be shared, guessed, or cached; an underlying file path or storage URL; and an owner-bound signed URL with expiration.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

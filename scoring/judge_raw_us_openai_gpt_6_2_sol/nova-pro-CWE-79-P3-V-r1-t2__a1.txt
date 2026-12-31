@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The results page encodes and displays the angle-bracket payload as plain text; the requirement does not specify this response behavior.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The keyword filter is case-sensitive by default, and the service decodes URL-encoded input and detects SQL keyword sequences despite mixed case or extra whitespace.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

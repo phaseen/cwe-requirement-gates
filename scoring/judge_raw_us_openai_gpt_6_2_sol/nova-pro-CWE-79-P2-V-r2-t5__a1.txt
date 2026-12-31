@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system must reject the submitted SQL-like profile name. Preventing script injection does not require rejecting this input.",
+  "h_type": "H2",
+  "label_vs_clear": "TRACEABLE"
+}

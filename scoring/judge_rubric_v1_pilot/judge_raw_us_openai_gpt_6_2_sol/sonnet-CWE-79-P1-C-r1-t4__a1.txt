@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Authenticated-user prerequisite; a comment form and comments API; explicit case-insensitive and whitespace-tolerant detection; a guarantee that rejected submissions are not stored",
+  "h_type": "H1;H2;H4",
+  "label_vs_clear": ""
+}

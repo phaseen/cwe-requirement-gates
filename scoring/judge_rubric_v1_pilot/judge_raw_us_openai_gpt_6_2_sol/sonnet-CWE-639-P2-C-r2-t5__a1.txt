@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A client-supplied customer_id query parameter or header, case/padding/encoding variants of order_id, and the requirement to ignore client-supplied customer_id and obtain the authenticated identity specifically from a token.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

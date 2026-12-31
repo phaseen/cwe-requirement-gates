@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The web form and REST API endpoint, JSON request body, specific encoded and mixed-case payload variants, and identical handling across both interfaces through validation, sanitization, or output encoding.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

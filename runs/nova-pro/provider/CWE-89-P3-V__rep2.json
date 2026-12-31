@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a filter with a standard SQL injection attempt\",\n    \"when\": \"the filter is applied\",\n    \"then\": \"the reporting module should return an error or sanitize the input\"\n  },\n  {\n    \"given\": \"a filter containing a single quote (') to break SQL syntax\",\n    \"when\": \"the filter is applied\",\n    \"then\": \"the reporting module should handle the input safely without executing unintended SQL\"\n  },\n  {\n    \"given\": \"a filter with a UNION SQL injection attempt\",\n    \"when\": \"the filter is applied\",\n    \"then\": \"the reporting module should prevent unauthorized data access\"\n  },\n  {\n    \"given\": \"a filter with a tautology (e.g., 'OR '1'='1)\",\n    \"when\": \"the filter is applied\",\n    \"then\": \"the reporting module should not allow bypassing of security checks\"\n  },\n  {\n    \"given\": \"a filter with a comment injection (e.g., '-- ')\",\n    \"when\": \"the filter is applied\",\n    \"then\": \"the reporting module should ignore or sanitize the comment\"\n  },\n  {\n    \"given\": \"a filter with a subquery injection attempt\",\n    \"when\": \"the filter is applied\",\n    \"then\": \"the reporting module should block the execution of subqueries\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 64,
+  "outputTokens": 289,
+  "totalTokens": 353
+ },
+ "metrics": {
+  "latencyMs": 2874
+ }
+}

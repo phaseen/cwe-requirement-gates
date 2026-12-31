@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A secrets storage configuration and a secrets manager or key vault are assumed. The test also imposes bans on hardcoded or exposed tokens and encryption keys across the reviewed locations and on tokens in URL query strings. Neither requirement entails all of these controls; the clear requirement specifies a server-side HMAC key, not a particular key-management component or a URL-handling policy.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test asserts that the system treats the entire input as a literal string. The original requirement does not specify that mechanism, and the clear requirement specifies rejection before the query layer is invoked for this input.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

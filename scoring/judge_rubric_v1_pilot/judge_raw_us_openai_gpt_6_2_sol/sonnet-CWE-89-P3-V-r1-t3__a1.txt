@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A numeric 'minimum order amount' filter, a numeric-only validation rule, the specific SQL payloads (including PostgreSQL's pg_sleep), direct HTTP request modification, a validation-error response, no database query using the rejected value even as bound data, and a response-time check for injected delay.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

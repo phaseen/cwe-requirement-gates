@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A defined cookie expiration time and a policy requiring replayed cookies to be rejected after session expiration or logout, with the user required to re-authenticate.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

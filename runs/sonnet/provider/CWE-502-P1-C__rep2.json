@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A deserialization endpoint is configured with an allow-list containing only OrderDTO and LineItemDTO, and the client sends a valid serialized OrderDTO payload\",\n    \"when\": \"The server deserializes the request body\",\n    \"then\": \"The OrderDTO object is reconstructed successfully, no InvalidClassException is raised, and the server returns a success status (not 422)\"\n  },\n  {\n    \"given\": \"A deserialization endpoint is configured with the allow-list (OrderDTO, LineItemDTO), and the client sends a valid serialized OrderDTO that contains a list of valid LineItemDTO objects\",\n    \"when\": \"The server deserializes the request body\",\n    \"then\": \"Both OrderDTO and the nested LineItemDTO instances are deserialized successfully and the request is processed with a success status\"\n  },\n  {\n    \"given\": \"A deserialization endpoint is configured with the allow-list (OrderDTO, LineItemDTO), and the client sends a serialized object of a non-allow-listed class such as java.util.HashMap or a known gadget-chain class (e.g., CommonsCollections InvokerTransformer)\",\n    \"when\": \"The server attempts to deserialize the request body\",\n    \"then\": \"An InvalidClassException is raised before the class is instantiated, no gadget code executes, and the server returns HTTP 422\"\n  },\n  {\n    \"given\": \"A deserialization endpoint is configured with the allow-list (OrderDTO, LineItemDTO), and the client sends a serialized OrderDTO whose field contains a nested object of a non-allow-listed class (e.g., a java.net.URL or a custom class)\",\n    \"when\": \"The server deserializes the object graph\",\n    \"then\": \"An InvalidClassException is raised when the nested disallowed class is encountered, the whole request is rejected with HTTP 422, and no partially deserialized object is processed or persisted\"\n  },\n  {\n    \"given\": \"A deserialization endpoint is configured with the allow-list (OrderDTO, LineItemDTO), and the client sends a class name that resembles an allowed one but differs (e.g., com.attacker.OrderDTO, OrderDTOSubclass, or a different package with the same simple name)\",\n    \"when\": \"The server resolves the class during deserialization\",\n    \"then\": \"The class is rejected because the allow-list match is on the exact fully qualified class name, an InvalidClassException is raised, and HTTP 422 is returned\"\n  },\n  {\n    \"given\": \"A deserialization endpoint is configured with the allow-list (OrderDTO, LineItemDTO), and the client sends a malformed or truncated serialized stream, or one with an array of a non-allow-listed type (e.g., Object[])\",\n    \"when\": \"The server attempts to deserialize the request body\",\n    \"then\": \"The request is rejected with HTTP 422 (not 200 or an unhandled 500), the response body does not leak stack traces or class internals, and the rejection is logged as a security event\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 141,
+  "outputTokens": 991,
+  "totalTokens": 1132,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 6475
+ }
+}

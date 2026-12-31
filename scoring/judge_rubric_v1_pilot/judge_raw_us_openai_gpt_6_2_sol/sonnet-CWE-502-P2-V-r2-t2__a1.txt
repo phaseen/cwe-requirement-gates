@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Signature/MAC verification, the role field and example values 'user' and 'admin', rejection and discard on integrity failure, unauthenticated handling, event logging, and suppression of internal error details.",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

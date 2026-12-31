@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Additional sort, filter, and pagination parameters; the PostgreSQL-specific pg_sleep payload; allow-list validation or safe binding as the required mechanism; and HTTP 400. The clear requirement specifies binding and HTTP 400 for q, not for the additional parameters tested.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

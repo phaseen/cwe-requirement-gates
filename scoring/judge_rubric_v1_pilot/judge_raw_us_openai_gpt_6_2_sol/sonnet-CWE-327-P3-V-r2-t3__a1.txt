@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "System-managed keys; inspection of the database, application code, configuration files, and source control as key storage locations; prohibitions on storing keys alongside encrypted data or in plaintext; a key management service or HSM with restricted access.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

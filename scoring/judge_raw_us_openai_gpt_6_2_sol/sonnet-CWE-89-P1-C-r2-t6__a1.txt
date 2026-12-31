@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"No session or token of any kind is issued; HTTP 400 does not rule out an anonymous session or a non-authentication token.","h_type":"H3","label_vs_clear":""}

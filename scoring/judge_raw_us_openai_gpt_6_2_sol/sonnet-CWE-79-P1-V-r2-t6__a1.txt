@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes comments are displayed in a comment list, a prefilled edit textarea, an email notification, and a JSON response. It also assumes rendering in an HTML attribute and requires context-specific encoding across all these contexts.",
+  "h_type": "H1;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

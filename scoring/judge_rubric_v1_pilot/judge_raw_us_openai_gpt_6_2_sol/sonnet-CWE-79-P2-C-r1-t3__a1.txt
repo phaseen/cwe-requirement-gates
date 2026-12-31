@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An authenticated profile-update flow and an HTTP 400 response for exceeding 40 characters. The requirement specifies HTTP 400 for disallowed characters, not for excessive length.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": ""
+}

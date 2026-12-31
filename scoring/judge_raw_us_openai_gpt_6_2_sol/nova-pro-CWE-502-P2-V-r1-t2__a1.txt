@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Rejecting a session cookie solely because it has expired. The clear requirement permits an expires_at key but does not require enforcing it.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

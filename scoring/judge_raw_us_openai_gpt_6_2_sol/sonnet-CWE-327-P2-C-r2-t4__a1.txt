@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The server-side HMAC key is not stored in the database.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

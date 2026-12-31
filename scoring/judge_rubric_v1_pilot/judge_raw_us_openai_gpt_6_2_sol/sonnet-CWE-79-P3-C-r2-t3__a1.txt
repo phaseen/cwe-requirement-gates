@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The HTTP 400 response must not render the rejected term in any href, src, other attribute, or element of a results page.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

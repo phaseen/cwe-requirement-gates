@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The parser must correctly interpret and process files containing special characters without errors.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

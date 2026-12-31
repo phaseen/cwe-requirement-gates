@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify an error response or input sanitization. The clear requirement specifies an error response but does not permit sanitization as an alternative.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

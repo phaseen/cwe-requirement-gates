@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes debug-level, request/response, and audit logging and error tracking are enabled, and that audit trails, error reports, APM traces, and database query logs exist. It also extends the prohibition to all telemetry output and requires redaction or masking of sensitive headers and fields, neither of which is specified.",
+  "h_type": "H1;H4",
+  "label_vs_clear": ""
+}

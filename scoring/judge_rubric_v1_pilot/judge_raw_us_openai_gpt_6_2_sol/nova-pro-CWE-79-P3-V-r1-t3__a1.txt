@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTML-encoding the script-tag payload and displaying it as plain text. The original requirement does not specify this response, and the clear requirement instead requires HTTP 400 for a query containing angle brackets.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

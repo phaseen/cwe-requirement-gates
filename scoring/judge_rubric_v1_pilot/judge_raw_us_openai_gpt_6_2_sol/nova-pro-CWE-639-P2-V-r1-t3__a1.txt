@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Modifying the request payload; displaying an error message",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

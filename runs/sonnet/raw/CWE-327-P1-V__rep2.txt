@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a new user registers with a valid password such as 'S3cure!Pass#2024'",
+    "when": "the system persists the user's credentials to the database",
+    "then": "only a salted hash produced by an approved adaptive algorithm (bcrypt, scrypt, Argon2id or PBKDF2) is stored, and the plaintext password appears in no column, table or record"
+  },
+  {
+    "given": "two different users register with the identical password",
+    "when": "the stored password hashes for both accounts are compared in the database",
+    "then": "the hashes differ because each password was hashed with a unique, randomly generated salt of at least 16 bytes"
+  },
+  {
+    "given": "the application is running with logging enabled at its most verbose level (debug/trace)",
+    "when": "a user registers, logs in, resets or changes their password",
+    "then": "no plaintext or hashed password appears in application logs, error messages, audit trails, stack traces or API responses"
+  },
+  {
+    "given": "a registered user whose password hash is stored using the configured work factor (e.g., bcrypt cost 12 or higher, or Argon2id with approved parameters)",
+    "when": "the user logs in with the correct password and then with an incorrect password",
+    "then": "the system verifies the password by hashing the input with the stored salt and parameters using a constant-time comparison, accepting the correct password and rejecting the incorrect one with a generic error message"
+  },
+  {
+    "given": "an existing account has a password hash created with an outdated or weaker work factor or algorithm",
+    "when": "the user successfully authenticates",
+    "then": "the system re-hashes the password with the current approved algorithm and parameters and replaces the old hash, without requiring the user to take any action"
+  },
+  {
+    "given": "a user submits a password over the network during registration, login or password change",
+    "when": "the request is sent to the server",
+    "then": "the transmission is only accepted over TLS (HTTP requests are rejected or redirected to HTTPS), and the password is never included in URLs, query strings or browser-cached responses"
+  }
+]

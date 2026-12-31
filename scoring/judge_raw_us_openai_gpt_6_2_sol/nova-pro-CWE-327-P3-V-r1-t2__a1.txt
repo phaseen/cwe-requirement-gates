@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Mandatory decryption with the corresponding key whenever the system accesses card data. Neither requirement specifies read-time behavior.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

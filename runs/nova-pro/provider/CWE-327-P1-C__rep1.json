@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a new user registers with a password\",\n    \"when\": \"the registration process is completed\",\n    \"then\": \"the password is stored as a bcrypt hash with cost factor 12\"\n  },\n  {\n    \"given\": \"an existing user updates their password\",\n    \"when\": \"the password update process is completed\",\n    \"then\": \"the new password is stored as a bcrypt hash with cost factor 12\"\n  },\n  {\n    \"given\": \"a user attempts to log in with their password\",\n    \"when\": \"the login process is initiated\",\n    \"then\": \"the provided password is compared with the stored bcrypt hash\"\n  },\n  {\n    \"given\": \"a user requests to view their password\",\n    \"when\": \"the request is processed\",\n    \"then\": \"the system returns an error indicating that passwords are not stored in plaintext\"\n  },\n  {\n    \"given\": \"a user attempts to use an MD5 or SHA-1 hashed password\",\n    \"when\": \"the password is submitted during registration or login\",\n    \"then\": \"the system rejects the password and prompts for a different one\"\n  },\n  {\n    \"given\": \"a security audit is performed on the stored passwords\",\n    \"when\": \"the audit checks for plaintext, reversible, or MD5/SHA-1 values\",\n    \"then\": \"all passwords are confirmed to be stored as bcrypt hashes with cost factor 12\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 89,
+  "outputTokens": 318,
+  "totalTokens": 407
+ },
+ "metrics": {
+  "latencyMs": 2585
+ }
+}

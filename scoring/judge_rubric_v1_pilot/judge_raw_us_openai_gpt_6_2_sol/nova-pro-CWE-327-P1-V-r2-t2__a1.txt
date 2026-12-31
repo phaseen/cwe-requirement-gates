@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Hashing and salting the login password and comparing the result to a stored hash",
+  "h_type": "H1",
+  "label_vs_clear": "TRACEABLE"
+}

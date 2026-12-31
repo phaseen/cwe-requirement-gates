@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A profile edit page, a validation-error response, and encoded storage as an alternative to rejection. The clear requirement mandates rejection of this input and specifies encoding on rendering, not on storage.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

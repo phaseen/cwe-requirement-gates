@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"Customer A is authenticated with a valid token, and order 1001 exists and belongs to Customer A\",\n    \"when\": \"Customer A sends GET /orders/1001\",\n    \"then\": \"The service returns HTTP 200 with the details of order 1001, confirming that legitimate owner access still works\"\n  },\n  {\n    \"given\": \"Customer A is authenticated with a valid token, and order 2002 exists and belongs to Customer B\",\n    \"when\": \"Customer A sends GET /orders/2002\",\n    \"then\": \"The service returns HTTP 404 with a completely empty body (zero bytes) and does not include any order data, ownership hint or error detail\"\n  },\n  {\n    \"given\": \"Customer A is authenticated with a valid token, and order ID 999999 does not exist in the system\",\n    \"when\": \"Customer A sends GET /orders/999999\",\n    \"then\": \"The service returns HTTP 404 with an empty body, and the status code, headers (except permitted variable ones such as Date) and body are identical to the response for an existing order owned by another customer\"\n  },\n  {\n    \"given\": \"Customer A is authenticated, one order owned by Customer B exists, and one order ID that does not exist is selected\",\n    \"when\": \"Customer A sends at least 1000 alternating GET requests for the other-customer order and for the non-existent order, and the response times are recorded\",\n    \"then\": \"The difference between the mean and median response times of the two groups is not statistically significant (for example, a two-sample test gives p > 0.05, or the difference is within the agreed jitter threshold), so response time does not reveal whether the order exists\"\n  },\n  {\n    \"given\": \"Customer A is authenticated, and the order IDs are of different kinds: sequential neighbours of A's own order, IDs of other customers' orders, and random UUIDs or IDs that are not in the system\",\n    \"when\": \"Customer A enumerates these IDs with GET /orders/{order_id}\",\n    \"then\": \"Every ID not owned by Customer A returns HTTP 404 with an empty body, no response uses 403, 401 or 200, and Customer A cannot tell which IDs exist\"\n  },\n  {\n    \"given\": \"Customer A is authenticated, and order 2002 belongs to Customer B; the request also tries to override identity via a customer_id query parameter, a request header or a body value set to Customer B's ID\",\n    \"when\": \"Customer A sends GET /orders/2002 with the spoofed customer_id value\",\n    \"then\": \"The service ignores the client-supplied customer_id, compares the order's customer_id only with the authenticated customer_id from the token or session, and returns HTTP 404 with an empty body\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 154,
+  "outputTokens": 875,
+  "totalTokens": 1029,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 6275
+ }
+}

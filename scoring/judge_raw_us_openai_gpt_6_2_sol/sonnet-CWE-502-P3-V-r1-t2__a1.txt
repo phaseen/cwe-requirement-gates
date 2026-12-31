@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An XML configuration upload endpoint with default parser settings; disabled DTD and external entity resolution; a guarantee that no external file or network content is read or included in the output; and rejection or entity ignoring with a clear error.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

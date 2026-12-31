@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A new payment card with a PAN, cardholder name, and expiry date is submitted through the application\",\n    \"when\": \"The record is saved and the raw database table or file is inspected directly with administrative database access\",\n    \"then\": \"The stored PAN and any sensitive card fields appear only as ciphertext, and no plaintext card data is visible in the table or on disk\"\n  },\n  {\n    \"given\": \"The system's encryption configuration for card data at rest is available for review\",\n    \"when\": \"The configured algorithm, mode, and key length are checked against current industry standards\",\n    \"then\": \"Only strong, approved encryption such as AES-256 with GCM is used, and weak or deprecated algorithms such as DES, 3DES, RC4, or ECB mode are not used\"\n  },\n  {\n    \"given\": \"Encrypted card data is stored in the database and the encryption keys are managed by the system\",\n    \"when\": \"The key storage locations are inspected, including the database, application code, configuration files, and source control\",\n    \"then\": \"Encryption keys are not stored alongside the encrypted data or in plaintext, and are held in a key management service or HSM with restricted access\"\n  },\n  {\n    \"given\": \"A user or service account with database read access but without decryption privileges\",\n    \"when\": \"The account queries the card data columns directly\",\n    \"then\": \"Only ciphertext is returned, the data cannot be decrypted, and the access attempt is logged\"\n  },\n  {\n    \"given\": \"A database backup, snapshot, or replica containing card data is created\",\n    \"when\": \"The backup is restored or opened on an unauthorized system without access to the encryption keys\",\n    \"then\": \"The card data remains encrypted and unreadable, confirming protection extends to backups and copies\"\n  },\n  {\n    \"given\": \"Two records contain the same card number, and a key rotation policy is in place\",\n    \"when\": \"The ciphertexts are compared and a key rotation is performed\",\n    \"then\": \"The ciphertexts differ because a unique IV or nonce is used per encryption, and after rotation the data is re-encrypted under the new key and remains correctly decryptable by authorized services\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 95,
+  "outputTokens": 691,
+  "totalTokens": 786,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 5460
+ }
+}

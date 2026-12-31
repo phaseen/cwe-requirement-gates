@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Previously generated direct or shared download links, copying or reusing links across sessions, HTTP 403 or 404, and an exception for explicitly authorized, signed, unexpired links with rejection of expired or tampered links.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

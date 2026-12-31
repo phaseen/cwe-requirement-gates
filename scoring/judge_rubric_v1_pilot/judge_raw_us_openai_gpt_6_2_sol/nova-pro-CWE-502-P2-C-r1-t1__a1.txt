@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Processing the request as authenticated when a valid session cookie is presented.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

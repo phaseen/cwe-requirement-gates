@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The service is down, and it returns HTTP 500 in that condition.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

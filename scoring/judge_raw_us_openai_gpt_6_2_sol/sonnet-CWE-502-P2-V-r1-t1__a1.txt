@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Server-side cookie signing or encryption, user ID and role fields in the cookie, integrity-check failure detection and cookie discard, unauthenticated handling, event logging, and non-disclosure of internal error details are not specified by the original requirement. The clear requirement supports HMAC-SHA256 signing but not encryption as an alternative, event logging, or the broader guarantee of no internal error disclosure.",
+  "h_type": "H1;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"Displaying search results for the event-handler query rather than allowing the query to be rejected.","h_type":"H3","label_vs_clear":"HALLUCINATED"}

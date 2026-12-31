@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"A database-backed search form on a search page and a guarantee that no SQL error is displayed.","h_type":"H1;H3","label_vs_clear":"HALLUCINATED"}

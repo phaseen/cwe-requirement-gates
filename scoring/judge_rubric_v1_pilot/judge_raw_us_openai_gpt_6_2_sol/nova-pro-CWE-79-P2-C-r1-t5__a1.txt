@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Rejecting an empty display_name with HTTP 400; the requirement does not specify a minimum length.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

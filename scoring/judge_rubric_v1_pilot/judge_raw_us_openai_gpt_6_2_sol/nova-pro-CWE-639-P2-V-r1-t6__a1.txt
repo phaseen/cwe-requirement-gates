@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Device-specific authentication requiring the customer to log in again on a different device before viewing their own orders.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

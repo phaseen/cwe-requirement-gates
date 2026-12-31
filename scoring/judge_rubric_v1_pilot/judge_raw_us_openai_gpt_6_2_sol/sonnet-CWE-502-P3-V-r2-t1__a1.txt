@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "YAML format, authenticated uploader with upload permission, an upload size limit, accepting and storing the configuration values, and the absence of errors or security warnings.",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

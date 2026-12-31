@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Masking or removing sensitive information before processing.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

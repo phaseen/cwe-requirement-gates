@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Database storage, hashing and salting before storage, and replacement of a temporary password after reset.",
+  "h_type": "H1;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

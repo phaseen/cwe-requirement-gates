@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The original requirement does not specify that password hashes are stored in a database or that each account uses a unique, randomly generated salt of at least 16 bytes. The clear requirement specifies bcrypt, which uses a 16-byte salt, but does not require random salt generation, guarantee per-account salt uniqueness, or specify database storage.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

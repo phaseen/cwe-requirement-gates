@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An OrderDTO collection field containing several nested LineItemDTO instances; a guaranteed successful (non-422) response for the allowed payload",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

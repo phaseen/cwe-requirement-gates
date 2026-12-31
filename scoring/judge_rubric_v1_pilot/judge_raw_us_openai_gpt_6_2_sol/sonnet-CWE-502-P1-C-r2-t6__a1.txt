@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 422 for malformed or truncated streams that do not identify a non-allow-listed class; response body suppression of stack traces and class internals; security-event logging",
+  "h_type": "H3;H4",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Use of associated data for the record; an explicit authentication error rather than generic decryption failure; logging the failure without exposing card data or key material; a blanket prohibition on fallback to any other algorithm.",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": ""
+}

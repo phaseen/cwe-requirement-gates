@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An account search or list endpoint, wildcard query support (GET /accounts?name=*), sequential account IDs, and uniform error responses that conceal whether other accounts exist.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

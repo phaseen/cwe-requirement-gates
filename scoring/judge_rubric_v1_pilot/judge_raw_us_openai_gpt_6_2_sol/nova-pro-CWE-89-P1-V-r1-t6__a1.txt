@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A password-length restriction that causes the login attempt to be rejected",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Monitoring the database query log; asserting that the HTTP 400 response contains no products",
+  "h_type": "H4;H3",
+  "label_vs_clear": ""
+}

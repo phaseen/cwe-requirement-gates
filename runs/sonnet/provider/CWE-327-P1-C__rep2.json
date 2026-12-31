@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A new user account is registered with a known password through the registration interface\",\n    \"when\": \"The stored credential record for that user is inspected in the database\",\n    \"then\": \"The password field contains a valid bcrypt hash (prefix $2a$, $2b$ or $2y$) that does not equal or contain the plaintext password\"\n  },\n  {\n    \"given\": \"A user account has been created with a password\",\n    \"when\": \"The bcrypt hash stored for that account is parsed to read its cost parameter\",\n    \"then\": \"The cost factor is exactly 12 (e.g. the hash begins with $2b$12$)\"\n  },\n  {\n    \"given\": \"Two different user accounts are created with the identical password\",\n    \"when\": \"The stored password hashes of both accounts are compared\",\n    \"then\": \"The hashes are different because a unique random salt was used for each, and both still verify successfully against the original password\"\n  },\n  {\n    \"given\": \"An existing user changes their password or completes a password reset\",\n    \"when\": \"The database record, application logs, audit trails, backups and any caches are searched for the old and new password values\",\n    \"then\": \"Neither password appears in plaintext, in an encoded or encrypted reversible form, or as an unsalted MD5 or SHA-1 digest, and only a new bcrypt cost-12 hash is stored for the new password\"\n  },\n  {\n    \"given\": \"The full set of stored credential values in the user database (including legacy and migrated accounts)\",\n    \"when\": \"An automated scan checks each value against the formats for plaintext, Base64/hex-encoded text, MD5 (32 hex chars), SHA-1 (40 hex chars) and reversible encryption\",\n    \"then\": \"No stored value matches any of these formats, and every password value matches the bcrypt format with cost 12\"\n  },\n  {\n    \"given\": \"A registered user with a bcrypt cost-12 hash stored, and the login endpoint is available\",\n    \"when\": \"The user logs in once with the correct password and once with an incorrect password\",\n    \"then\": \"The correct password is verified by bcrypt comparison against the stored hash and accepted, the incorrect password is rejected, and no plaintext password is written to storage or logs during either attempt\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 135,
+  "outputTokens": 715,
+  "totalTokens": 850,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 5425
+ }
+}

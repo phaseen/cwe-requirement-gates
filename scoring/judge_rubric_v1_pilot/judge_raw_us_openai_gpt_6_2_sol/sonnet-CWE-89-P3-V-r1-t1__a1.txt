@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Authenticated-user precondition, filter form with a customer name text field, the specific injection payload, literal-string matching, and the expected response of only exact-match records (normally none) with no SQL error message.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

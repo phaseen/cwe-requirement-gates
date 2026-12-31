@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"The results page is free of all XSS vulnerabilities, not just reflected XSS.","h_type":"H3","label_vs_clear":"HALLUCINATED"}

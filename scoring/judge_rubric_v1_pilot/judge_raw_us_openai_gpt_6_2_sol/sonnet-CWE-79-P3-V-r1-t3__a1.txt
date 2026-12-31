@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Echoing the query in the search input box’s value attribute, requiring attribute-specific encoding, and using a specific onfocus/autofocus payload.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

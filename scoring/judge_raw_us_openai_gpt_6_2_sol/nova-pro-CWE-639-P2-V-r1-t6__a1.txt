@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The customer must log in again on a different device before viewing their own orders.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

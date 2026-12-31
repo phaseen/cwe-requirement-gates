@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A sandboxed parser environment, a least-privilege execution policy, a generic error message, and guarantees that the application does not crash or change the active configuration after any of the described parser errors.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

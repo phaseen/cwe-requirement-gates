@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Showing the plaintext token once at creation, never displaying the full token again through the UI or API, and showing only a masked identifier such as the last four characters. Against the clear requirement, only the masked-identifier response is unsupported.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

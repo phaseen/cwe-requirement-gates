@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"Sanitizing the script tag as the XSS protection mechanism","h_type":"H1","label_vs_clear":"TRACEABLE"}

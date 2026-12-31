@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A secrets manager for the server-side HMAC key and a database for token digest storage.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

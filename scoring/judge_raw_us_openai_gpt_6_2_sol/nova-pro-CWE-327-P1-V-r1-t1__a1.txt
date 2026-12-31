@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Database storage and the use of hashing and salting are not specified.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The server uses restored session data to render pages or build database queries and applies output encoding and query parameterization. Neither requirement nor CWE-502 establishes those uses or controls.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

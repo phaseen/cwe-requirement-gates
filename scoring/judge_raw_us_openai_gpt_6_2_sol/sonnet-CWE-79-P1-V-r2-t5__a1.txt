@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The application returns a Content-Security-Policy header that disallows inline scripts and restricts script sources, causing the browser to block inline script execution even if the payload reaches the DOM.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

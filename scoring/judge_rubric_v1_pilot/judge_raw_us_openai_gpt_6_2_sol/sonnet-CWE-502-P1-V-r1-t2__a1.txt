@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Java serialized gadget chain, Python pickle, JSON type hints '@type' and '$type', a policy of refusing unapproved classes, a generic error response, and security-event logging",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

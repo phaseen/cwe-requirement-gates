@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A database that an administrator can access to inspect stored passwords.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

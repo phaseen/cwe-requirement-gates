@@ -1,0 +1,32 @@
+[
+  {
+    "given": "An authenticated user is on a page with a comment form and the comments API is available",
+    "when": "The user submits a comment containing '<script>alert(1)</script>'",
+    "then": "The server rejects the request with HTTP 400, the comment is not stored, and nothing is rendered on the page"
+  },
+  {
+    "given": "An authenticated user is on a page with a comment form and the comments API is available",
+    "when": "The user submits a comment containing an inline event handler such as '<img src=x onerror=alert(1)>' or '<div onmouseover=\"alert(1)\">'",
+    "then": "The server rejects the request with HTTP 400 and the comment is not stored or displayed"
+  },
+  {
+    "given": "An authenticated user is on a page with a comment form and the comments API is available",
+    "when": "The user submits a comment containing a javascript: URI such as '<a href=\"javascript:alert(1)\">click</a>'",
+    "then": "The server rejects the request with HTTP 400 and the comment is not stored or displayed"
+  },
+  {
+    "given": "An authenticated user is on a page with a comment form and the comments API is available",
+    "when": "The user submits an obfuscated payload such as '<ScRiPt>alert(1)</sCrIpT>', 'JaVaScRiPt:alert(1)', or 'onerror =alert(1)' with mixed case or extra whitespace",
+    "then": "The server rejects each request with HTTP 400, demonstrating that detection is case-insensitive and whitespace-tolerant, and nothing is stored"
+  },
+  {
+    "given": "An authenticated user is on a page with a comment form and the comments API is available",
+    "when": "The user submits a benign comment containing HTML-special characters, such as 'Tom & Jerry say 5 < 6 > 3 and \"hello\"'",
+    "then": "The server accepts the comment with a success status, and when rendered the characters are HTML-entity encoded (&amp;, &lt;, &gt;, &quot;) in the page source and shown literally to viewers"
+  },
+  {
+    "given": "A previously accepted comment is stored and the comment list page is rendered for other users",
+    "when": "The page is loaded and its HTML source and DOM are inspected for the stored comment text",
+    "then": "All comment text appears HTML-entity encoded in the output, no unencoded user-supplied markup is present, and no script executes in the browser"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Rejecting a session cookie solely because it has expired",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

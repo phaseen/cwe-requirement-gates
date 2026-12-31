@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify rejection through an authentication mechanism for missing, invalid, or expired credentials, HTTP 401, or rejection before ownership is evaluated. It also does not require the entire response to be independent of order existence; the existence-independence clause applies only to response time.",
+  "h_type": "H1;H3;H4",
+  "label_vs_clear": ""
+}

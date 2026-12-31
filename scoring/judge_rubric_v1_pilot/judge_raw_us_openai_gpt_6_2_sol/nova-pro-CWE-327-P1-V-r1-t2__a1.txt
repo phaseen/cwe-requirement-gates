@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Password hashing, login-time comparison against the stored hash, and a timing-safe comparison method. The clear requirement supports hashing but does not specify the login comparison or its timing behavior.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

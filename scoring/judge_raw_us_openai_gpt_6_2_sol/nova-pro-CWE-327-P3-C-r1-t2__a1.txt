@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"Retrieving the record triggers decryption of card_number, and decryption uses a stored nonce. The requirement specifies neither decryption on retrieval nor nonce storage.","h_type":"H4","label_vs_clear":""}

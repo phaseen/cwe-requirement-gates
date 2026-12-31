@@ -1,0 +1,32 @@
+[
+  {
+    "given": "An authenticated user with import permission and a well-formed import file in the documented format (e.g., JSON) that matches the expected schema",
+    "when": "The user uploads the file through the import feature",
+    "then": "The data is parsed using a safe, data-only deserializer, validated against the schema, and imported successfully with all fields stored correctly"
+  },
+  {
+    "given": "An import file containing a serialized object payload that specifies an arbitrary class type (e.g., a Java serialized gadget chain, Python pickle, or a JSON type hint such as '@type' or '$type' pointing to a dangerous class)",
+    "when": "The file is submitted for import",
+    "then": "The deserializer refuses to instantiate the unapproved type, no code is executed, the import is rejected with a generic error, and the attempt is logged as a security event"
+  },
+  {
+    "given": "An import file containing a field with an unexpected data type, such as a string where a number is expected, or an unknown extra property not defined in the schema",
+    "when": "The file is processed by the import function",
+    "then": "Schema validation fails, the entire import is rejected without partial data being persisted, and an error message is returned that does not reveal internal class names, stack traces, or file paths"
+  },
+  {
+    "given": "An import file crafted for denial of service, such as deeply nested structures (e.g., 10,000 levels), an extremely large payload, or a decompression bomb, exceeding the configured limits for size, depth, and element count",
+    "when": "The file is uploaded and deserialization begins",
+    "then": "Processing is aborted once a limit is exceeded, memory and CPU usage stay within defined thresholds, the service remains available to other users, and the import is rejected with an appropriate error"
+  },
+  {
+    "given": "An XML or YAML import file containing external entity references (XXE), a DOCTYPE with remote or local file URIs, or YAML tags that invoke constructors",
+    "when": "The file is parsed during import",
+    "then": "External entities, DTDs, and unsafe tags are disabled or rejected, no local files are read, no outbound network requests are made, and the import fails safely"
+  },
+  {
+    "given": "An import file whose string fields contain malicious content such as SQL fragments, script tags, path traversal sequences (../), or template expressions",
+    "when": "The data is deserialized and imported",
+    "then": "The values are treated strictly as inert data, validated and sanitized or encoded per field rules, never executed or interpreted, and are stored and later rendered safely without causing injection or file access outside permitted locations"
+  }
+]

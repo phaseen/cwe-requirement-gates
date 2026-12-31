@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The response omits the Content-Disposition header and does not use the application/pdf media type.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

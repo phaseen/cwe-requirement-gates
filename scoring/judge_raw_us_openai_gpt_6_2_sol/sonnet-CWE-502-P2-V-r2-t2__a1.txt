@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A signature or MAC integrity check, rejection of the cookie and discarding of its session data on integrity-check failure, unauthenticated handling, event logging, and suppression of internal error details in the response.",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An ID-based GET endpoint at /invoices/1002/download, HTTP 403 or 404 as the denial response, and logging the unauthorized attempt.",
+  "h_type": "H1;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

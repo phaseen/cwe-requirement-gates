@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The input must be rejected and the script text must not be stored; preventing script injection does not require either behavior.",
+  "h_type": "H2",
+  "label_vs_clear": "TRACEABLE"
+}

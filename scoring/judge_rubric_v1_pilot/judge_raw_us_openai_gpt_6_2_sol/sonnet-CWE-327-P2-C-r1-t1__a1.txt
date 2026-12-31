@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An authenticated user with explicit token-creation permission, a secrets manager, and a database record with a field or column check.",
+  "h_type": "H1;H2",
+  "label_vs_clear": ""
+}

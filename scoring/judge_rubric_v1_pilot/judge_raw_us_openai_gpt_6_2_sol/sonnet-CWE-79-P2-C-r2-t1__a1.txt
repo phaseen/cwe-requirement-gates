@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An authenticated user submitting a profile update through an API; HTTP 200 or 201 on success; storing the value exactly as submitted.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": ""
+}

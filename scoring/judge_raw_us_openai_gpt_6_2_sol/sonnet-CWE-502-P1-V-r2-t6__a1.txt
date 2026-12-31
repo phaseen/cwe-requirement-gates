@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The specific policy of disabling or rejecting external entities, DTDs, and unsafe tags; the blanket guarantees that no local files are read and no outbound requests are made; and logging a security event.",
+  "h_type": "H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

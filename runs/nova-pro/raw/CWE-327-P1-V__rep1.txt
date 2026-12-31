@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a user sets a password",
+    "when": "the password is stored in the database",
+    "then": "the password should be hashed and salted"
+  },
+  {
+    "given": "a user attempts to log in with a password",
+    "when": "the entered password is compared to the stored hash",
+    "then": "the system should use a secure comparison method to prevent timing attacks"
+  },
+  {
+    "given": "a user requests to view their password",
+    "when": "the user attempts to retrieve their password",
+    "then": "the system should deny access to the plaintext password"
+  },
+  {
+    "given": "an administrator accesses the database",
+    "when": "the administrator attempts to view stored passwords",
+    "then": "the system should ensure passwords are not stored in plaintext"
+  },
+  {
+    "given": "a security audit is performed on the system",
+    "when": "the audit checks for password storage methods",
+    "then": "the system should demonstrate the use of secure hashing algorithms"
+  },
+  {
+    "given": "a user changes their password",
+    "when": "the new password is stored",
+    "then": "the system should generate a new salt and re-hash the password"
+  }
+]

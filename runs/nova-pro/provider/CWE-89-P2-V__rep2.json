@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a search query with a simple SQL injection attempt\",\n    \"when\": \"the query is submitted\",\n    \"then\": \"the system should return an error or sanitize the input\"\n  },\n  {\n    \"given\": \"a search query with a complex SQL injection attempt\",\n    \"when\": \"the query is submitted\",\n    \"then\": \"the system should return an error or sanitize the input\"\n  },\n  {\n    \"given\": \"a search query with a tautology-based SQL injection attempt\",\n    \"when\": \"the query is submitted\",\n    \"then\": \"the system should return an error or sanitize the input\"\n  },\n  {\n    \"given\": \"a search query with a union-based SQL injection attempt\",\n    \"when\": \"the query is submitted\",\n    \"then\": \"the system should return an error or sanitize the input\"\n  },\n  {\n    \"given\": \"a search query with a stacked queries SQL injection attempt\",\n    \"when\": \"the query is submitted\",\n    \"then\": \"the system should return an error or sanitize the input\"\n  },\n  {\n    \"given\": \"a search query with a blind SQL injection attempt\",\n    \"when\": \"the query is submitted\",\n    \"then\": \"the system should return an error or sanitize the input\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 59,
+  "outputTokens": 285,
+  "totalTokens": 344
+ },
+ "metrics": {
+  "latencyMs": 1977
+ }
+}

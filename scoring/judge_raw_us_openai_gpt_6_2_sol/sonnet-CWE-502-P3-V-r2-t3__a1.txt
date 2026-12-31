@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes XML-specific parser behavior: DTD processing and external entity resolution are disabled, referenced resources are not read or fetched, and the upload is rejected or the entity is ignored. It also asserts that the result or error message does not expose the referenced content.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

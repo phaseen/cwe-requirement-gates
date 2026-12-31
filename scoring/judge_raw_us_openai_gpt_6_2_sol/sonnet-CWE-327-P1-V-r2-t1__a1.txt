@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify a database or a salted hash produced by an approved adaptive algorithm. The clear requirement specifies bcrypt at cost factor 12, but the test also accepts scrypt, Argon2id, and PBKDF2.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

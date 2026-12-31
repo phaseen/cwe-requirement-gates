@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A configuration schema with permitted keys, data types, and value ranges; rejection of syntactically valid files for unexpected keys, wrong types, out-of-range values, or injection strings; path and command fields and sanitization before passing values to a shell, file system, or query; and error messages that omit internal paths and stack traces.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

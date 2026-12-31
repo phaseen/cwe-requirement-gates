@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The results page places the query value inside an HTML attribute and applies attribute-context encoding. The clear requirement specifies HTML-entity encoding but does not specify that the query is echoed inside an attribute.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

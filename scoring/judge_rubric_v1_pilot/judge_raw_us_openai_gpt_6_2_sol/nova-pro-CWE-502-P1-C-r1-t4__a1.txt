@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "JSON as the payload format for deserializing the classes",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

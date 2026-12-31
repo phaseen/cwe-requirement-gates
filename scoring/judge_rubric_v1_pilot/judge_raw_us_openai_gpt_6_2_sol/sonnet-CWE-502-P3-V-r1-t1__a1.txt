@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The authentication prerequisite, YAML format, safe loading mode, specific command-execution tag and payload, validation-error response, and logging of the rejected attempt.",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

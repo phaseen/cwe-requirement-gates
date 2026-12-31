@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A file size limit that causes oversized files to be rejected, and logging of size limit violations.",
+  "h_type": "H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

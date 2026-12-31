@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Database storage, password hashing with unique salts, and the claim that unique salts prevent login using exposed hashes",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

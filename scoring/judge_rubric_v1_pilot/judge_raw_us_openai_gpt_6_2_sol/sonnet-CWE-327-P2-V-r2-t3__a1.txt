@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Inspecting application logs and monitoring output, and requiring that full API tokens be absent from logs, stack traces, and error responses.",
+  "h_type": "H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

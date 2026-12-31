@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes that session cookies expire and that expiration alone prevents session restoration and access to a protected resource. The clear requirement names expires_at but does not require checking it or rejecting an expired cookie.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

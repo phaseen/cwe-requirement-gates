@@ -1,0 +1,32 @@
+[
+  {
+    "given": "User A (user_id=100) is authenticated and account 555 exists with owner_id=200 (owned by User B)",
+    "when": "User A sends GET /accounts/555",
+    "then": "The service returns HTTP 403 and the response body contains no account fields (no owner_id, balance, name, email or other account data)"
+  },
+  {
+    "given": "User A (user_id=100) is authenticated and account 555 exists with owner_id=200 with known original field values",
+    "when": "User A sends PUT /accounts/555 with a valid payload that changes account fields",
+    "then": "The service returns HTTP 403, the response body contains no account fields, and the stored account 555 remains unchanged"
+  },
+  {
+    "given": "User A (user_id=100) is authenticated and account 555 exists with owner_id=200",
+    "when": "User A sends DELETE /accounts/555",
+    "then": "The service returns HTTP 403, the response body contains no account fields, and account 555 still exists and is retrievable by its owner"
+  },
+  {
+    "given": "User A (user_id=100) is authenticated and owns account 777 (owner_id=100)",
+    "when": "User A sends GET, PUT (valid payload) and DELETE requests to /accounts/777",
+    "then": "The service does not return 403; GET returns 200 with the account fields, PUT returns a success status and updates the account, and DELETE returns a success status and removes the account"
+  },
+  {
+    "given": "User A (user_id=100) is authenticated and account 555 is owned by User B (owner_id=200), and the request attempts to supply a spoofed owner identity (e.g., body field owner_id=100 on PUT, or header/query parameter user_id=200 or owner_id=100)",
+    "when": "User A sends PUT /accounts/555 or GET /accounts/555?user_id=200 with the spoofed identity values",
+    "then": "The service ignores client-supplied identity values, uses only the authenticated user_id for the check, returns HTTP 403 with no account fields, and does not modify account 555"
+  },
+  {
+    "given": "User A (user_id=100) is authenticated, and account 555 (owned by another user) and a non-owned account with a different ID format (e.g., 556 with owner_id=300) both exist",
+    "when": "User A sends GET, PUT and DELETE requests to each of /accounts/555 and /accounts/556 and the error responses are compared",
+    "then": "Every request returns HTTP 403 with an identical, generic error body and no account fields, so that no account data or owner information is leaked in the body, headers or error messages"
+  }
+]

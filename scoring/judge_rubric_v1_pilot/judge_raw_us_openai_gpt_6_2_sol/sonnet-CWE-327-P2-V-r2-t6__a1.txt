@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A configured secrets-storage system; review of the source repository, configuration files, client-side code, browser local storage, and URLs; a ban on hardcoded or exposed tokens and encryption keys; mandatory storage of token keys in a secrets manager or key vault; and a ban on tokens in URL query strings.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A known baseline product row count, execution of a query for benign input, HTTP 200, and a response containing only products matching 'laptop'.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

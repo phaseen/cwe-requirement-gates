@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The response contains no SQL error details.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

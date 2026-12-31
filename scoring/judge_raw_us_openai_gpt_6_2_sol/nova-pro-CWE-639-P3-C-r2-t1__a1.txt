@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test asserts that matching account IDs guarantee the PDF is returned. The requirement makes a match necessary, but not sufficient, for returning the file.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

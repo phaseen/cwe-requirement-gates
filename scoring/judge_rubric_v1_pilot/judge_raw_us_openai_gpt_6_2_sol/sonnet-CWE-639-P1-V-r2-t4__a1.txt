@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Authentication via a valid token scoped to the user's own account; the DELETE /accounts/{userB_id} API endpoint; recording the attempt in a security audit log.",
+  "h_type": "H1;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

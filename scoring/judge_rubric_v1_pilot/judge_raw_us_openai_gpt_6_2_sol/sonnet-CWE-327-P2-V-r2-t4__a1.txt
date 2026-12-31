@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Requiring HTTPS for API token transmission, rejecting or redirecting plain HTTP requests, and prohibiting token acceptance or transmission over unencrypted connections.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

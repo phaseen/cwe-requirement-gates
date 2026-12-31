@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Empty serialized data is handled without errors.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

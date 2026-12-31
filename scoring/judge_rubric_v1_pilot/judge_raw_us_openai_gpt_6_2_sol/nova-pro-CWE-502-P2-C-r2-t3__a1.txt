@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Discarding the request itself; the requirement says to discard the cookie and treat the request as unauthenticated.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

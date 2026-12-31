@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The very long payload condition and incident logging.",
+  "h_type": "H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

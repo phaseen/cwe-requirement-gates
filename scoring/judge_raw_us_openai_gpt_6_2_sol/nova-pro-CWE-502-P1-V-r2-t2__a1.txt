@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Rejecting serialized data solely because it comes from an untrusted source, and logging a security warning.",
+  "h_type": "H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

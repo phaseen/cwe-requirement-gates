@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Token revocation and expiration, invalidation or deletion of the stored token record, a 401 Unauthorized response on subsequent use, and the guarantee that the plaintext token cannot be recovered from storage.",
+  "h_type": "H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

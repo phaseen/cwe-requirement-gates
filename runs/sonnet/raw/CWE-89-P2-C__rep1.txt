@@ -1,0 +1,32 @@
+[
+  {
+    "given": "the product search endpoint GET /products?q= is available and the product database contains products with a known baseline row count",
+    "when": "a client sends GET /products?q=laptop with a benign search term",
+    "then": "the service binds q as a prepared-statement parameter, executes the query, and returns HTTP 200 with only products matching 'laptop'"
+  },
+  {
+    "given": "the product search endpoint is available and database query logging is enabled to record executed statements",
+    "when": "a client sends GET /products?q=' UNION SELECT username,password FROM users",
+    "then": "the service returns HTTP 400, no query is executed against the database, and no user data is present in the response body"
+  },
+  {
+    "given": "the product search endpoint is available and database query logging is enabled",
+    "when": "a client sends GET /products?q=' OR 1=1",
+    "then": "the service returns HTTP 400, no query is executed, and the response does not contain the full product catalog"
+  },
+  {
+    "given": "the product search endpoint is available and database query logging is enabled",
+    "when": "a client sends GET /products?q=laptop'-- containing the comment marker --",
+    "then": "the service returns HTTP 400 and no query is executed"
+  },
+  {
+    "given": "the product search endpoint is available and database query logging is enabled",
+    "when": "a client sends GET /products?q=laptop/* containing the comment marker /*",
+    "then": "the service returns HTTP 400 and no query is executed"
+  },
+  {
+    "given": "the product search endpoint is available and the keyword filter is case-sensitive by default in a naive implementation",
+    "when": "a client sends GET /products?q=x' uNiOn   SeLeCt null,null-- with mixed case, extra whitespace, or URL-encoded characters (e.g., %55NION%20SELECT)",
+    "then": "the service decodes the input, still detects the SQL keyword sequence, returns HTTP 400, and executes no query"
+  }
+]

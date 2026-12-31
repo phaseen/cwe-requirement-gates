@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "XML and YAML as upload formats; XML entity-expansion payloads and deeply nested YAML with recursive aliases; limits on entity expansion, nesting depth, memory, and CPU time; aborting parsing on those inputs; returning a generic error; and remaining responsive to other requests.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

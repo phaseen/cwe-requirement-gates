@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Authentication via a valid token; HTTP 200; Content-Type: application/pdf",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Server-side cookie signing or encryption and integrity verification; user ID and role fields; treating the request as unauthenticated; event logging; suppression of internal error details.",
+  "h_type": "H1;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

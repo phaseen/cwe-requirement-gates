@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test asserts that a cross-customer deletion attempt displays an insufficient-permissions error message. The original requirement governs visibility, and the clear requirement governs GET requests and specifies an empty response body.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

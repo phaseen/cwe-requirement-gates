@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a user visits the search results page\",\n    \"when\": \"the user enters a search query containing a reflected XSS payload\",\n    \"then\": \"the search results page should encode the payload and display it as plain text\"\n  },\n  {\n    \"given\": \"a user visits the search results page\",\n    \"when\": \"the user enters a search query containing a reflected XSS payload with angle brackets\",\n    \"then\": \"the search results page should encode the payload and display it as plain text\"\n  },\n  {\n    \"given\": \"a user visits the search results page\",\n    \"when\": \"the user enters a search query containing a reflected XSS payload with script tags\",\n    \"then\": \"the search results page should encode the payload and display it as plain text\"\n  },\n  {\n    \"given\": \"a user visits the search results page\",\n    \"when\": \"the user enters a search query containing a reflected XSS payload with an onerror event\",\n    \"then\": \"the search results page should encode the payload and display it as plain text\"\n  },\n  {\n    \"given\": \"a user visits the search results page\",\n    \"when\": \"the user enters a search query containing a reflected XSS payload with a javascript protocol\",\n    \"then\": \"the search results page should encode the payload and display it as plain text\"\n  },\n  {\n    \"given\": \"a user visits the search results page\",\n    \"when\": \"the user enters a search query containing a reflected XSS payload with a data protocol\",\n    \"then\": \"the search results page should encode the payload and display it as plain text\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 61,
+  "outputTokens": 352,
+  "totalTokens": 413
+ },
+ "metrics": {
+  "latencyMs": 1951
+ }
+}

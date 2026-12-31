@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Storing the nonce with each record, the example batch size of 100,000 records, and the guarantee that identical card numbers always produce different ciphertexts.",
+  "h_type": "H1;H2",
+  "label_vs_clear": ""
+}

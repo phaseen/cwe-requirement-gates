@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The page content triggers no CSP violation for injected script. The requirement specifies the CSP header and encoding, not the absence of CSP violation events.",
+  "h_type": "H4",
+  "label_vs_clear": ""
+}

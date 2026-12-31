@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"A database token-storage table and the requirement that the server-side key not be stored in the database.","h_type":"H1;H2","label_vs_clear":""}

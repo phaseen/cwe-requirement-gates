@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"A database-backed credential record with a dedicated password field that can be read directly; the requirement does not specify the storage component or schema.","h_type":"H1","label_vs_clear":""}

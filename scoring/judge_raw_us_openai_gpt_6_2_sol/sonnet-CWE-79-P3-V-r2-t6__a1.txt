@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Configured security headers; a Content-Security-Policy that blocks inline scripts; X-Content-Type-Options: nosniff; Content-Type: text/html; charset=UTF-8; and a guarantee that the payload cannot execute even if encoding is bypassed.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

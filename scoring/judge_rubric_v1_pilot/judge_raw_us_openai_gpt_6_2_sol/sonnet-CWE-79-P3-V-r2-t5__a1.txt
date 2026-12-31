@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A search parameter accepting both GET and POST, the specified payload variants, and the requirement that every variant be neutralized by output encoding rather than rejected. The clear requirement specifies encoding for echoed terms but requires rejection for terms containing '<' or '>'.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

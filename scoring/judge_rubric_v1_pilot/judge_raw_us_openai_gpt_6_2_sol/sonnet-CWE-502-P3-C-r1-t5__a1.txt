@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Support for YAML anchors and aliases, guaranteed acceptance when no language-specific tag is present, and a response returning the parsed values as specific string, boolean, integer, and float types.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

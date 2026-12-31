@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A search endpoint, a normal-response-time baseline, specific time-delay SQL payloads, a no-measurable-delay criterion, and a response identical to a non-matching search.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

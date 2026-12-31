@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The specific account_id query parameter and X-Account-Id header, and the use of a token as the source of the authenticated account_id",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

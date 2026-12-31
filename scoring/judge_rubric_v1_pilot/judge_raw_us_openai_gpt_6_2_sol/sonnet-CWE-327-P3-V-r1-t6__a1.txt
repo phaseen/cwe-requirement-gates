@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A defined key rotation period, suspected compromise as a rotation trigger, a key rotation procedure that re-encrypts existing card data with a new key, policy-based retirement or destruction of the old key, uninterrupted application reads and writes during rotation, and no plaintext exposure during rotation.",
+  "h_type": "H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

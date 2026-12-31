@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A schema defining permitted keys, data types, and value ranges; schema-based rejection of the listed inputs; path or command fields and safeguards against passing unsanitized values to a shell, file system, or query; an error message that omits internal paths and stack traces.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

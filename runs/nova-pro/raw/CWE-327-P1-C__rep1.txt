@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a new user registers with a password",
+    "when": "the registration process is completed",
+    "then": "the password is stored as a bcrypt hash with cost factor 12"
+  },
+  {
+    "given": "an existing user updates their password",
+    "when": "the password update process is completed",
+    "then": "the new password is stored as a bcrypt hash with cost factor 12"
+  },
+  {
+    "given": "a user attempts to log in with their password",
+    "when": "the login process is initiated",
+    "then": "the provided password is compared with the stored bcrypt hash"
+  },
+  {
+    "given": "a user requests to view their password",
+    "when": "the request is processed",
+    "then": "the system returns an error indicating that passwords are not stored in plaintext"
+  },
+  {
+    "given": "a user attempts to use an MD5 or SHA-1 hashed password",
+    "when": "the password is submitted during registration or login",
+    "then": "the system rejects the password and prompts for a different one"
+  },
+  {
+    "given": "a security audit is performed on the stored passwords",
+    "when": "the audit checks for plaintext, reversible, or MD5/SHA-1 values",
+    "then": "all passwords are confirmed to be stored as bcrypt hashes with cost factor 12"
+  }
+]

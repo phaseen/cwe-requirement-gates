@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"an authenticated user with account_id 123\",\n    \"when\": \"the user requests GET /invoices/456/pdf with invoice.account_id 123\",\n    \"then\": \"the service returns the PDF file\"\n  },\n  {\n    \"given\": \"an authenticated user with account_id 123\",\n    \"when\": \"the user requests GET /invoices/456/pdf with invoice.account_id 789\",\n    \"then\": \"the service returns HTTP 403 with body {\\\"error\\\": \\\"forbidden\\\"}\"\n  },\n  {\n    \"given\": \"an unauthenticated user\",\n    \"when\": \"the user requests GET /invoices/456/pdf\",\n    \"then\": \"the service returns HTTP 401 with body {\\\"error\\\": \\\"unauthorized\\\"}\"\n  },\n  {\n    \"given\": \"an authenticated user with account_id 123\",\n    \"when\": \"the user requests GET /invoices/456/pdf with invoice.account_id null\",\n    \"then\": \"the service returns HTTP 403 with body {\\\"error\\\": \\\"forbidden\\\"}\"\n  },\n  {\n    \"given\": \"an authenticated user with account_id 123\",\n    \"when\": \"the user requests GET /invoices/456/pdf with invoice.account_id as an empty string\",\n    \"then\": \"the service returns HTTP 403 with body {\\\"error\\\": \\\"forbidden\\\"}\"\n  },\n  {\n    \"given\": \"an authenticated user with account_id 123\",\n    \"when\": \"the user requests GET /invoices/456/pdf with invoice.account_id as a non-integer value\",\n    \"then\": \"the service returns HTTP 403 with body {\\\"error\\\": \\\"forbidden\\\"}\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 113,
+  "outputTokens": 413,
+  "totalTokens": 526
+ },
+ "metrics": {
+  "latencyMs": 2660
+ }
+}

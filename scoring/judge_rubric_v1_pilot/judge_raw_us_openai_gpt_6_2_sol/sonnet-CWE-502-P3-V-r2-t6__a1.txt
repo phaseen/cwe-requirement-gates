@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Configuration schema validation; command fields and setting ranges and types; rejection of path traversal strings, shell metacharacters, and schema-invalid settings; guarantees against execution, filesystem or shell access, and configuration application for those values; and error messages that omit stack traces and internal paths.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

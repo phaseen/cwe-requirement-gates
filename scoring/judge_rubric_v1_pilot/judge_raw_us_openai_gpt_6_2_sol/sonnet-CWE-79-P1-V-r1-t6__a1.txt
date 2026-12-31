@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A JSON comment API, client-side validation, dynamic client rendering, the specific SVG event-handler payload, server-side sanitization or encoding, an application/json response Content-Type, and client-side insertion as text rather than HTML.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

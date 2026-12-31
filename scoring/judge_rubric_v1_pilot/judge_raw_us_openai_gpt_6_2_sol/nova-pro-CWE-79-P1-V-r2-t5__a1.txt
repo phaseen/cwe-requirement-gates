@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Sanitizing a comment's <style> tag to remove malicious CSS.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

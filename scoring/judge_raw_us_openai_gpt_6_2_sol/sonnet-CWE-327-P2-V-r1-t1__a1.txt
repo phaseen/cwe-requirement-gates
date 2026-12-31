@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify database storage, salted hashing, managed-key encryption, or the absence of plaintext in every database column. The clear requirement does not specify a database and requires SHA-256 HMAC with a server-side key, not generic salted hashing or managed-key encryption as alternatives.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

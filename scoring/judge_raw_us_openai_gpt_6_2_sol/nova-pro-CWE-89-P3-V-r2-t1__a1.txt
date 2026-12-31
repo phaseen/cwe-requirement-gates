@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Requiring an error response or input sanitization; SQL injection can be prevented without either behavior.",
+  "h_type": "H3",
+  "label_vs_clear": "TRACEABLE"
+}

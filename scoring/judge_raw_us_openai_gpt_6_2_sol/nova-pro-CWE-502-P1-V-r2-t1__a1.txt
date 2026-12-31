@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Error-free deserialization of data from a trusted source is not guaranteed by either requirement. The clear requirement restricts deserialization by class, not by source.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

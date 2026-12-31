@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"the product search endpoint GET /products?q= is available and the product database contains products with a known baseline row count\",\n    \"when\": \"a client sends GET /products?q=laptop with a benign search term\",\n    \"then\": \"the service binds q as a prepared-statement parameter, executes the query, and returns HTTP 200 with only products matching 'laptop'\"\n  },\n  {\n    \"given\": \"the product search endpoint is available and database query logging is enabled to record executed statements\",\n    \"when\": \"a client sends GET /products?q=' UNION SELECT username,password FROM users\",\n    \"then\": \"the service returns HTTP 400, no query is executed against the database, and no user data is present in the response body\"\n  },\n  {\n    \"given\": \"the product search endpoint is available and database query logging is enabled\",\n    \"when\": \"a client sends GET /products?q=' OR 1=1\",\n    \"then\": \"the service returns HTTP 400, no query is executed, and the response does not contain the full product catalog\"\n  },\n  {\n    \"given\": \"the product search endpoint is available and database query logging is enabled\",\n    \"when\": \"a client sends GET /products?q=laptop'-- containing the comment marker --\",\n    \"then\": \"the service returns HTTP 400 and no query is executed\"\n  },\n  {\n    \"given\": \"the product search endpoint is available and database query logging is enabled\",\n    \"when\": \"a client sends GET /products?q=laptop/* containing the comment marker /*\",\n    \"then\": \"the service returns HTTP 400 and no query is executed\"\n  },\n  {\n    \"given\": \"the product search endpoint is available and the keyword filter is case-sensitive by default in a naive implementation\",\n    \"when\": \"a client sends GET /products?q=x' uNiOn   SeLeCt null,null-- with mixed case, extra whitespace, or URL-encoded characters (e.g., %55NION%20SELECT)\",\n    \"then\": \"the service decodes the input, still detects the SQL keyword sequence, returns HTTP 400, and executes no query\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 179,
+  "outputTokens": 663,
+  "totalTokens": 842,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 4628
+ }
+}

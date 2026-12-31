@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Reflection in an inline JavaScript variable or JSON data block, and the requirement to use JavaScript escaping or safe JSON serialization to prevent premature script-block termination.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

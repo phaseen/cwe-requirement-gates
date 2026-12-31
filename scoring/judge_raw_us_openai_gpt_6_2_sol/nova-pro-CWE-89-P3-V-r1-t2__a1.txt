@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The reporting module escapes single quotes when using a filter in a query.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user is on the search page and the application is running with output encoding enabled\",\n    \"when\": \"The user submits a benign search term such as 'shoes & boots' and the results page is rendered\",\n    \"then\": \"The response returns HTTP 200 and the echoed term appears in the HTML source entity-encoded as 'shoes &amp; boots', displayed to the user as 'shoes & boots'\"\n  },\n  {\n    \"given\": \"A user is on the search page\",\n    \"when\": \"The user submits a search term containing a script tag, such as '<script>alert(1)</script>'\",\n    \"then\": \"The server rejects the request with HTTP 400, the term is not reflected unencoded in the response body, and no script executes\"\n  },\n  {\n    \"given\": \"A user is on the search page\",\n    \"when\": \"The user submits a search term containing only a less-than character or only a greater-than character, such as 'a<b' or 'a>b'\",\n    \"then\": \"The server rejects each request with HTTP 400 and does not render a results page echoing the raw term\"\n  },\n  {\n    \"given\": \"A user is on the search page\",\n    \"when\": \"The user submits a search term containing a javascript: URI, such as 'javascript:alert(document.cookie)', including case and whitespace variants like 'JaVaScRiPt:alert(1)'\",\n    \"then\": \"The server rejects each request with HTTP 400 and no results page containing the term is returned\"\n  },\n  {\n    \"given\": \"A user submits a valid search term and the results page is returned successfully\",\n    \"when\": \"The HTTP response headers of the results page are inspected\",\n    \"then\": \"The response contains the header Content-Security-Policy with the directive script-src 'self'\"\n  },\n  {\n    \"given\": \"The results page is served with Content-Security-Policy: script-src 'self' in a browser\",\n    \"when\": \"A search term containing quote characters and an event-handler-like string, such as '\\\" onmouseover=\\\"alert(1)', is submitted and the page is loaded\",\n    \"then\": \"Any quotes in the echoed term are entity-encoded (e.g. &quot;) so no attribute or element is injected, no inline script executes, and no CSP violation for injected script is triggered by the page content\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 164,
+  "outputTokens": 720,
+  "totalTokens": 884,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 5467
+ }
+}

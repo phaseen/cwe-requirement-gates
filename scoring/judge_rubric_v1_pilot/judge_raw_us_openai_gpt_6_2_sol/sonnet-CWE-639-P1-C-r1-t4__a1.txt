@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not guarantee that owner requests succeed or that ownership is the only reason they are blocked. It also does not specify HTTP 200 with account data for GET and PUT or HTTP 200/204 for DELETE.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

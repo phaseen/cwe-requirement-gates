@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Authenticated requester, sequential numeric invoice IDs in a download URL or request parameter, a server-side ownership check, and withholding invoice metadata.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

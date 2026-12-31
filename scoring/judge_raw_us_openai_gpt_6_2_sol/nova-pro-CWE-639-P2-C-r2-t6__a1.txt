@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The response is returned without delay; the requirement only states that response time must not depend on whether the order exists.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

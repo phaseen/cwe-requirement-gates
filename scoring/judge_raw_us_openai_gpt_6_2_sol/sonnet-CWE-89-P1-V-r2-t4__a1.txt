@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The database is assumed capable of returning verbose errors. The requirement does not specify that the response matches the generic error for a failed login or that it omits stack traces, SQL syntax, table names, and database type.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The authenticated-user prerequisite, the guarantee that a valid request triggers a database query, and the HTTP 200 response with report data.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

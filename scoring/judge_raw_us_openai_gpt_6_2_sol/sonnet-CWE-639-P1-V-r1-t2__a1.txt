@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The original requirement specifies neither HTTP 403 nor HTTP 404. The clear requirement specifies HTTP 403 only.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

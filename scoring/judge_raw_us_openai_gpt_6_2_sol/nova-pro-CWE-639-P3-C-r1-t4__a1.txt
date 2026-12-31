@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 404 for a nonexistent invoice is not specified by the requirement or CWE-639.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

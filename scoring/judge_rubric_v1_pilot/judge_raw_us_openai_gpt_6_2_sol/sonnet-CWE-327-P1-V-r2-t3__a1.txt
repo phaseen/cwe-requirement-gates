@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Debug/trace logging at maximum verbosity; registration, login, password reset, and password change flows; the prohibition on plaintext or hashed passwords appearing in application logs, audit trails, error messages, stack traces, or API responses.",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

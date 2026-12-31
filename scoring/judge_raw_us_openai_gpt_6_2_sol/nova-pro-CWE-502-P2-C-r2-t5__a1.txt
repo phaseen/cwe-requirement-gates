@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An expired expires_at value alone triggers request rejection and an HTTP 401 response.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A logged-in user is on the profile edit page",
+    "when": "They enter a display name containing a script tag such as <script>alert('XSS')</script> and submit the form",
+    "then": "The input is rejected with a validation error, or the special characters are sanitized or encoded, and no script is stored or executed"
+  },
+  {
+    "given": "A user has saved a profile name containing characters like < > \" ' &",
+    "when": "Another user views the profile page, comments, or search results where that name is displayed",
+    "then": "The name is output HTML-encoded and displayed as literal text, and no script executes in the viewer's browser"
+  },
+  {
+    "given": "A user is on the profile edit page",
+    "when": "They enter a name containing an HTML event handler payload such as <img src=x onerror=alert(1)> and submit",
+    "then": "The payload is rejected or neutralized, no HTML element is created from the name, and the onerror handler never fires"
+  },
+  {
+    "given": "A user is on the profile edit page",
+    "when": "They enter a name using obfuscated payloads such as JaVaScRiPt:alert(1), URL-encoded or HTML-entity-encoded script tags, or Unicode lookalike characters",
+    "then": "The server-side validation and encoding handle the input after normalization, and no script is executed on any page showing the name"
+  },
+  {
+    "given": "An attacker bypasses client-side validation by sending a direct API request (for example, PUT /api/profile) with a name field containing <script>alert(1)</script>",
+    "when": "The server processes the request",
+    "then": "The server enforces validation, returns a 400-level error or sanitizes the value, and the malicious payload is not persisted in the database"
+  },
+  {
+    "given": "The application sets a Content-Security-Policy header that disallows inline scripts, and a profile name containing an injection payload was submitted",
+    "when": "Any page that renders the profile name is loaded in a browser",
+    "then": "No inline script runs, the name appears as inert text, and no CSP violation originating from the profile name is reported"
+  }
+]

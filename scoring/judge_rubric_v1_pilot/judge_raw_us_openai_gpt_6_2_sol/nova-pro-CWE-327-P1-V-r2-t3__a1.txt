@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Login with an incorrect password, denial of access, and nondisclosure of stored-password information during the login attempt",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

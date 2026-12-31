@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"The per-account requirement for unique, randomly generated salts and the resulting guarantee that identical passwords produce different hashes.","h_type":"H2","label_vs_clear":""}

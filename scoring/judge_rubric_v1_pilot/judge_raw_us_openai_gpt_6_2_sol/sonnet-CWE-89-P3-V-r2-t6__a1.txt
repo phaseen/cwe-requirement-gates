@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Automated security test suite, staging instance with representative data, SQL injection scanner (sqlmap or OWASP ZAP), scanner coverage of every filter using the four specified payload classes, and a database account limited to the minimum required read privileges.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

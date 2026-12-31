@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Restricted permissions for the module's database account; use of parameterized queries through prepared statements or safe ORM calls; logging injection attempts as suspicious input for security monitoring.",
+  "h_type": "H1;H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

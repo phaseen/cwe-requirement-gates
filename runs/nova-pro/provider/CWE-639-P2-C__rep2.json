@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"an authenticated customer with customer_id '123'\",\n    \"when\": \"a GET request is made to /orders/{order_id} with order_id '456' belonging to customer_id '789'\",\n    \"then\": \"the service shall return HTTP 404 with an empty body\"\n  },\n  {\n    \"given\": \"an authenticated customer with customer_id '123'\",\n    \"when\": \"a GET request is made to /orders/{order_id} with order_id '456' belonging to customer_id '123'\",\n    \"then\": \"the service shall return the order details\"\n  },\n  {\n    \"given\": \"an authenticated customer with customer_id '123'\",\n    \"when\": \"a GET request is made to /orders/{order_id} with a non-existent order_id '999'\",\n    \"then\": \"the service shall return HTTP 404 with an empty body\"\n  },\n  {\n    \"given\": \"an authenticated customer with customer_id '123'\",\n    \"when\": \"multiple GET requests are made to /orders/{order_id} with order_id '456' belonging to customer_id '789'\",\n    \"then\": \"the response time shall not vary based on whether the order exists\"\n  },\n  {\n    \"given\": \"an authenticated customer with customer_id '123'\",\n    \"when\": \"a GET request is made to /orders/{order_id} with order_id '456' and the service is under heavy load\",\n    \"then\": \"the service shall return HTTP 404 with an empty body in a consistent time frame\"\n  },\n  {\n    \"given\": \"an authenticated customer with customer_id '123'\",\n    \"when\": \"a GET request is made to /orders/{order_id} with order_id '456' belonging to customer_id '789' multiple times concurrently\",\n    \"then\": \"each request shall return HTTP 404 with an empty body without delay\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 110,
+  "outputTokens": 467,
+  "totalTokens": 577
+ },
+ "metrics": {
+  "latencyMs": 2907
+ }
+}

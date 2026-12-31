@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The named comparison functions (hmac.compare_digest and MessageDigest.isEqual), the instrumented timing cases for first-byte versus last-byte mismatches and differing token lengths, the requirement of no statistically significant timing difference across those cases, and the blanket ban on plain equality operators.",
+  "h_type": "H1;H2",
+  "label_vs_clear": ""
+}

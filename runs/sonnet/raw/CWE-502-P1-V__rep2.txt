@@ -1,0 +1,32 @@
+[
+  {
+    "given": "An authenticated user with import permission and a well-formed data file in the expected format and schema (e.g., JSON) containing only allowed fields and valid types",
+    "when": "The user imports the file",
+    "then": "The data is deserialized successfully into the expected typed objects, only whitelisted fields are populated, and the import is logged as successful"
+  },
+  {
+    "given": "A crafted import file containing a serialized object payload that specifies an arbitrary or unexpected class (e.g., a gadget-chain payload or a polymorphic type hint such as '@type' or '$type' pointing to a dangerous class)",
+    "when": "The application attempts to deserialize the file",
+    "then": "Deserialization is rejected because the type is not on the allowlist, no unexpected class is instantiated, no code is executed, and a security event is logged"
+  },
+  {
+    "given": "An import file in a native binary serialization format (e.g., Java ObjectInputStream, Python pickle, .NET BinaryFormatter, or PHP serialize) uploaded by a user",
+    "when": "The application processes the import",
+    "then": "The file is refused or handled only by a safe, data-only parser with strict type constraints, and no native object deserialization of untrusted input occurs"
+  },
+  {
+    "given": "An import file that is malformed or violates the schema, such as truncated content, wrong data types, missing required fields, unknown extra fields, or invalid encoding",
+    "when": "The user imports the file",
+    "then": "The import fails validation, no partial or corrupt data is persisted, the user receives a generic error message without stack traces or internal class details, and the application remains stable"
+  },
+  {
+    "given": "A resource-exhaustion payload such as a deeply nested structure, an extremely large file, a huge array, or a recursive/self-referencing object graph (e.g., a billion-laughs style document)",
+    "when": "The application deserializes the file",
+    "then": "Configured limits on file size, nesting depth, element count, and parsing time are enforced, processing is aborted safely, and CPU and memory usage stay within acceptable bounds with the service remaining available"
+  },
+  {
+    "given": "An import file containing XML with external entity or DTD declarations, or data with embedded executable content, such as an XXE payload referencing file:///etc/passwd or a remote URL, or a YAML document with unsafe tags",
+    "when": "The application parses the file",
+    "then": "External entities, DTDs, and unsafe tags are disabled or rejected, no local files are read, no outbound requests are made, and the import is rejected with a logged security event"
+  }
+]

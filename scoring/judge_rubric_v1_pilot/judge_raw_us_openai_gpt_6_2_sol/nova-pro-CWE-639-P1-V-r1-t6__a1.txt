@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Denying logged-out users access to any account record and prompting them to log in.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

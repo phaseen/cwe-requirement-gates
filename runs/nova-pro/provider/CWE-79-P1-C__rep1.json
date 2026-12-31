@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a comment with HTML tags\",\n    \"when\": \"the comment is submitted\",\n    \"then\": \"the comment text is HTML-entity encoded and displayed\"\n  },\n  {\n    \"given\": \"a comment containing <script> tags\",\n    \"when\": \"the comment is submitted\",\n    \"then\": \"the server returns HTTP 400\"\n  },\n  {\n    \"given\": \"a comment with an on* handler\",\n    \"when\": \"the comment is submitted\",\n    \"then\": \"the server returns HTTP 400\"\n  },\n  {\n    \"given\": \"a comment with a javascript: URI\",\n    \"when\": \"the comment is submitted\",\n    \"then\": \"the server returns HTTP 400\"\n  },\n  {\n    \"given\": \"a comment with valid text\",\n    \"when\": \"the comment is submitted\",\n    \"then\": \"the comment is accepted and displayed\"\n  },\n  {\n    \"given\": \"a comment with special characters like & and <\",\n    \"when\": \"the comment is submitted\",\n    \"then\": \"the special characters are HTML-entity encoded and the comment is displayed\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 89,
+  "outputTokens": 252,
+  "totalTokens": 341
+ },
+ "metrics": {
+  "latencyMs": 1643
+ }
+}

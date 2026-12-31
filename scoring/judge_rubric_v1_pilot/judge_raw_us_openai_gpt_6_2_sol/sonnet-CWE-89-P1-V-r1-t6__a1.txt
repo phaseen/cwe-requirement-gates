@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "URL-encoded, double-encoded, Unicode, and mixed-case payload coverage; testing all submitted fields, including hidden fields, headers, and cookies; requiring all inputs to be processed by parameterized queries or prepared statements and treated as plain data; requiring authentication to fail; logging attempts as failed logins",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

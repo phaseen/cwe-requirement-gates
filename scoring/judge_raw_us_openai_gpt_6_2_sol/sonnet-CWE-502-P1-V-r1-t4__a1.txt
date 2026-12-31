@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Configured size, depth, and element-count limits; processing aborts when a limit is exceeded; defined memory and CPU thresholds; and continued service availability to other users during the attempted import.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The server ignores client-supplied ownership parameters and uses the authenticated session identity as its sole basis for authorization. Neither requirement specifies session-based authorization or rules out additional authorization checks.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

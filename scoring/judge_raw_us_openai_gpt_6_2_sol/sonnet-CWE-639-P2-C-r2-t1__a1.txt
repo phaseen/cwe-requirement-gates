@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Authentication uses a token; owner access returns HTTP 200 with the order details.",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

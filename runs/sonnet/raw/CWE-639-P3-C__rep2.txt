@@ -1,0 +1,32 @@
+[
+  {
+    "given": "An authenticated account A (account_id=1001) that owns invoice INV-1 (invoice.account_id=1001) and has a valid session token",
+    "when": "Account A sends GET /invoices/INV-1/pdf",
+    "then": "The service returns HTTP 200 with Content-Type application/pdf and the PDF content of INV-1"
+  },
+  {
+    "given": "An authenticated account A (account_id=1001) and an existing invoice INV-2 that belongs to account B (invoice.account_id=2002)",
+    "when": "Account A sends GET /invoices/INV-2/pdf",
+    "then": "The service returns HTTP 403 with the body {\"error\": \"forbidden\"} and no PDF content, and no Content-Disposition or application/pdf response is sent"
+  },
+  {
+    "given": "An authenticated account A (account_id=1001) that iterates through sequential or guessable invoice IDs (e.g., INV-2, INV-3, INV-4) belonging to other accounts",
+    "when": "Account A sends GET /invoices/{invoice_id}/pdf for each of these IDs",
+    "then": "Every response is HTTP 403 with the body {\"error\": \"forbidden\"}, and the responses contain no file bytes or invoice metadata that would reveal the content of other accounts' invoices"
+  },
+  {
+    "given": "An authenticated account A (account_id=1001) whose request includes a manipulated account identifier, such as a query parameter account_id=2002, an X-Account-Id header with 2002, or a body field, while invoice INV-2 belongs to account 2002",
+    "when": "Account A sends GET /invoices/INV-2/pdf?account_id=2002 with the header X-Account-Id: 2002",
+    "then": "The service ignores the client-supplied account identifiers, compares invoice.account_id with the account_id from the authenticated session or token (1001), and returns HTTP 403 with {\"error\": \"forbidden\"} and no file content"
+  },
+  {
+    "given": "Account A (account_id=1001) has a valid token and its invoice INV-1 exists, and account B (account_id=2002) has a valid token",
+    "when": "Account B sends GET /invoices/INV-1/pdf using B's own valid token",
+    "then": "The service returns HTTP 403 with the body {\"error\": \"forbidden\"} and no file content, and the same request from account A afterward still returns HTTP 200 with the PDF (no ownership change or caching leak)"
+  },
+  {
+    "given": "An authenticated account A (account_id=1001) whose invoice INV-1 PDF was previously served to A and may be cached, and a different authenticated account B (account_id=2002)",
+    "when": "Account B sends GET /invoices/INV-1/pdf with headers such as If-None-Match or If-Modified-Since matching the previously served PDF's ETag or timestamp",
+    "then": "The service still performs the ownership check and returns HTTP 403 with {\"error\": \"forbidden\"} and an empty file body, not 304 or 200, and the response is not served from a shared cache"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A stored name containing <, >, &, and quotes; the profile page, comment sections, and user lists as display locations; and HTML encoding that renders those characters as literal text.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

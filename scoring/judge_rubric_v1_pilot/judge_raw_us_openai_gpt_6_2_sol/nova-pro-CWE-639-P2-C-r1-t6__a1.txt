@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The specific customer_id '123', the invalid order_id format, HTTP 400, and the error message",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

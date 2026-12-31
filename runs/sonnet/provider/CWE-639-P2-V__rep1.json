@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"Customer A and Customer B each have their own orders, and Customer A is logged in\",\n    \"when\": \"Customer A opens their order history page\",\n    \"then\": \"Only orders belonging to Customer A are listed and none of Customer B's orders appear\"\n  },\n  {\n    \"given\": \"Customer A is logged in and Customer B has an order with ID 5002\",\n    \"when\": \"Customer A requests the order details for ID 5002 by changing the order ID in the URL or API path\",\n    \"then\": \"The system denies access with a 403 or 404 response and reveals no data from order 5002\"\n  },\n  {\n    \"given\": \"A user is not authenticated\",\n    \"when\": \"The user requests the order list or any order detail endpoint\",\n    \"then\": \"The system rejects the request with a 401 response or redirects to login, and returns no order data\"\n  },\n  {\n    \"given\": \"Customer A is logged in and the orders API supports filtering and search parameters, such as customerId, email or wildcard queries\",\n    \"when\": \"Customer A submits a request that sets the customerId parameter to Customer B's ID or uses a wildcard to broaden the results\",\n    \"then\": \"The system ignores or rejects the parameter, and the results are limited to Customer A's orders based on the authenticated session\"\n  },\n  {\n    \"given\": \"Customer A is logged in and Customer B has an existing order\",\n    \"when\": \"Customer A attempts to modify, cancel, or download an invoice for Customer B's order via the API\",\n    \"then\": \"The system rejects the action with an authorization error, and Customer B's order remains unchanged and unexposed\"\n  },\n  {\n    \"given\": \"Customer A has logged out, or their session token has expired, and Customer B logs in on the same browser or device\",\n    \"when\": \"Customer B views their orders, uses the back button, or reuses Customer A's old session token\",\n    \"then\": \"Customer B sees only their own orders, no cached Customer A data is displayed, and the old token is rejected\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 89,
+  "outputTokens": 644,
+  "totalTokens": 733,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 4736
+ }
+}

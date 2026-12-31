@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes client-side validation and requires a 4xx response or sanitization, neither of which the original requirement specifies. It also requires that the payload not be stored in a database, although preventing script execution does not by itself require preventing storage. The clear requirement specifies HTTP 400, but still does not establish client-side validation or permit sanitization instead of rejection.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

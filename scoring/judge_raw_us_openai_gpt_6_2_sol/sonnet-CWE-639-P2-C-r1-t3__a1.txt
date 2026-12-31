@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Response headers must match between nonexistent and unauthorized existing orders, with exceptions for variable headers such as Date.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

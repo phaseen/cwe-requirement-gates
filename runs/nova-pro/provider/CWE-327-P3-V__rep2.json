@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a new card is added to the database\",\n    \"when\": \"the card data is stored\",\n    \"then\": \"the card data must be encrypted using strong encryption\"\n  },\n  {\n    \"given\": \"an existing card record in the database\",\n    \"when\": \"the card data is updated\",\n    \"then\": \"the updated card data must be re-encrypted using strong encryption\"\n  },\n  {\n    \"given\": \"a request to retrieve card data from the database\",\n    \"when\": \"the card data is accessed\",\n    \"then\": \"the card data must be decrypted only if strong encryption was used\"\n  },\n  {\n    \"given\": \"a security audit of the database\",\n    \"when\": \"card data encryption is reviewed\",\n    \"then\": \"all card data must be found to be protected with strong encryption\"\n  },\n  {\n    \"given\": \"a breach in the database security\",\n    \"when\": \"an attempt is made to access card data\",\n    \"then\": \"the encrypted card data must remain secure and unreadable without decryption\"\n  },\n  {\n    \"given\": \"a change in encryption standards\",\n    \"when\": \"the system is updated to comply with new standards\",\n    \"then\": \"all card data must be re-encrypted using the new strong encryption standards\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 62,
+  "outputTokens": 285,
+  "totalTokens": 347
+ },
+ "metrics": {
+  "latencyMs": 2156
+ }
+}

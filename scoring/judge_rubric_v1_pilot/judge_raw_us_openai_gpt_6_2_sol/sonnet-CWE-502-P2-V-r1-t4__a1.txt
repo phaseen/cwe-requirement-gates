@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Display name and preferences as restored cookie fields; script tags, SQL fragments, CRLF sequences, and oversized strings as test inputs; value validation, length limits, contextual encoding, and parameterization as required controls; and prevention of script execution, injection, and header splitting as explicit outcomes.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Discarding the request and returning HTTP 401 solely because the session cookie lacks user_id.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

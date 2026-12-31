@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system denies unauthorized retrieval and logs the attempt.",
+  "h_type": "H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

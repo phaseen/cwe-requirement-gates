@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "URL manipulation as the access mechanism, detection of the manipulation itself, and a displayed error message",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

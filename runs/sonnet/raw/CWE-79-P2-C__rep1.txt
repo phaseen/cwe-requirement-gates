@@ -1,0 +1,32 @@
+[
+  {
+    "given": "an authenticated user submitting a profile update with a display_name containing only letters, digits, spaces, hyphens and apostrophes, such as \"Mary-Jane O'Neil 3rd\" (21 characters)",
+    "when": "the client sends the update request to the API",
+    "then": "the server accepts the request with a success status (e.g. HTTP 200), and the value is stored exactly as submitted"
+  },
+  {
+    "given": "an authenticated user submitting a profile update with a display_name of exactly 40 valid characters",
+    "when": "the client sends the update request",
+    "then": "the server accepts the request with a success status and stores all 40 characters unchanged"
+  },
+  {
+    "given": "an authenticated user submitting a profile update with a display_name of 41 otherwise valid characters",
+    "when": "the client sends the update request",
+    "then": "the server rejects the request with HTTP 400, and the previously stored display_name remains unchanged"
+  },
+  {
+    "given": "an authenticated user submitting a profile update with a display_name containing an XSS payload such as \"<script>alert(1)</script>\"",
+    "when": "the client sends the update request",
+    "then": "the server rejects the request with HTTP 400 because '<', '>', '(' , ')' and '/' are not permitted, and nothing is stored"
+  },
+  {
+    "given": "an authenticated user submitting display_name values that each include one disallowed character, such as \"Bob&Alice\", \"Eve\\\"x\", \"Tom;DROP\", \"Ann_1\", \"Joe@home\", \"Zoë<emoji 😀>\", a tab, a newline or a null byte (%00)",
+    "when": "the client sends each update request separately",
+    "then": "the server rejects every request with HTTP 400 and does not modify the stored display_name"
+  },
+  {
+    "given": "a user whose stored display_name is \"O'Brien-Smith\" and legacy data that contains markup such as \"<b>x</b>\" in another user's display_name",
+    "when": "any page or API response renders these display_name values into HTML",
+    "then": "the output is HTML-entity encoded (e.g. the apostrophe as &#39; or &apos;, and \"<b>x</b>\" as &lt;b&gt;x&lt;/b&gt;), so the browser displays the text literally and executes no script or markup"
+  }
+]

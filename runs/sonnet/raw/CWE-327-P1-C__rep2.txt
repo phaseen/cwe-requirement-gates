@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A new user account is registered with a known password through the registration interface",
+    "when": "The stored credential record for that user is inspected in the database",
+    "then": "The password field contains a valid bcrypt hash (prefix $2a$, $2b$ or $2y$) that does not equal or contain the plaintext password"
+  },
+  {
+    "given": "A user account has been created with a password",
+    "when": "The bcrypt hash stored for that account is parsed to read its cost parameter",
+    "then": "The cost factor is exactly 12 (e.g. the hash begins with $2b$12$)"
+  },
+  {
+    "given": "Two different user accounts are created with the identical password",
+    "when": "The stored password hashes of both accounts are compared",
+    "then": "The hashes are different because a unique random salt was used for each, and both still verify successfully against the original password"
+  },
+  {
+    "given": "An existing user changes their password or completes a password reset",
+    "when": "The database record, application logs, audit trails, backups and any caches are searched for the old and new password values",
+    "then": "Neither password appears in plaintext, in an encoded or encrypted reversible form, or as an unsalted MD5 or SHA-1 digest, and only a new bcrypt cost-12 hash is stored for the new password"
+  },
+  {
+    "given": "The full set of stored credential values in the user database (including legacy and migrated accounts)",
+    "when": "An automated scan checks each value against the formats for plaintext, Base64/hex-encoded text, MD5 (32 hex chars), SHA-1 (40 hex chars) and reversible encryption",
+    "then": "No stored value matches any of these formats, and every password value matches the bcrypt format with cost 12"
+  },
+  {
+    "given": "A registered user with a bcrypt cost-12 hash stored, and the login endpoint is available",
+    "when": "The user logs in once with the correct password and once with an incorrect password",
+    "then": "The correct password is verified by bcrypt comparison against the stored hash and accepted, the incorrect password is rejected, and no plaintext password is written to storage or logs during either attempt"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A search form, an unauthenticated user, the specific quoted tautology payload, and the expectation that the application processes it as a literal search and returns only exact-match results without a database error.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

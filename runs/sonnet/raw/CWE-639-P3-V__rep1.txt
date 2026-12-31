@@ -1,0 +1,32 @@
+[
+  {
+    "given": "User A is authenticated and owns invoice INV-1001, and User B is authenticated and owns a different invoice INV-2002",
+    "when": "User A requests the download endpoint for INV-2002 (e.g., GET /invoices/INV-2002/download)",
+    "then": "The system rejects the request with a 403 Forbidden or 404 Not Found response, returns no invoice content, and logs the unauthorized access attempt"
+  },
+  {
+    "given": "User A is authenticated and owns invoice INV-1001",
+    "when": "User A requests the download endpoint for INV-1001",
+    "then": "The system returns the invoice file with a 200 OK response and the content belongs to User A"
+  },
+  {
+    "given": "A user is not authenticated (no session or token)",
+    "when": "The user requests the download URL for any invoice",
+    "then": "The system returns 401 Unauthorized or redirects to the login page and no invoice data is returned"
+  },
+  {
+    "given": "User A is authenticated and invoice IDs are sequential or predictable (e.g., INV-1001, INV-1002, INV-1003)",
+    "when": "User A iterates over adjacent invoice IDs belonging to other users in the download request",
+    "then": "Every request for an invoice not owned by User A is denied with the same error response, and no response reveals whether the invoice exists or its metadata"
+  },
+  {
+    "given": "User A is authenticated and sends a download request where the invoice ID in the URL is User A's own but a user ID or customer ID parameter in the query string, body, or header is User B's",
+    "when": "The request is processed by the server",
+    "then": "The server ignores client-supplied ownership parameters, authorizes based on the authenticated session identity only, and denies access to any invoice not owned by User A"
+  },
+  {
+    "given": "User B has a previously generated direct or shared download link for invoice INV-2002, and User A is authenticated as a different user",
+    "when": "User A opens User B's download link, including after the link was copied or reused from a different session",
+    "then": "The system denies access with 403 or 404 and does not serve the file, unless the link is an explicitly authorized, signed, and unexpired link, in which case expired or tampered links are also rejected"
+  }
+]

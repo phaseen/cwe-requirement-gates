@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Logging the download attempt and sending a security alert to the admin",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

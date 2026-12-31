@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test requires malformed or oversized cookies to be handled without crashing, leaking stack traces, or consuming excessive resources, and specifies a new session or HTTP 400 as acceptable outcomes. Neither requirement specifies those outcomes; the clear requirement specifies HTTP 401 when signature verification fails or an unlisted key is present.",
+  "h_type": "H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

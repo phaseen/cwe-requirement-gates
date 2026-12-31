@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Sessions time out, and orders from a previous session are not viewable after login even if they belong to the authenticated customer.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

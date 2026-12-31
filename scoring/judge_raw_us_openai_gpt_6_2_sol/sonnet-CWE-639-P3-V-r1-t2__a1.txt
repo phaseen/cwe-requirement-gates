@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A successful download of the user's own invoice and the specific HTTP 200 OK status are not guaranteed by the requirement.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

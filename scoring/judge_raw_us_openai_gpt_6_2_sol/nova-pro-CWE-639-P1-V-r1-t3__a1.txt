@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Granting an administrator access to another user's account records contradicts the required denial.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

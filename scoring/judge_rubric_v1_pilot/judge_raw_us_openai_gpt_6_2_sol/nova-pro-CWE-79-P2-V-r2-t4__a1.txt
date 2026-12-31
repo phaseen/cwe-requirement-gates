@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement that script-bearing profile names must not be stored; the requirement only prohibits script injection.",
+  "h_type": "H2",
+  "label_vs_clear": "TRACEABLE"
+}

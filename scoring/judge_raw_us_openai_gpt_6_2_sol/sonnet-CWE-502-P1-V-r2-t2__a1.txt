@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Class allowlist and security event logging",
+  "h_type": "H1;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

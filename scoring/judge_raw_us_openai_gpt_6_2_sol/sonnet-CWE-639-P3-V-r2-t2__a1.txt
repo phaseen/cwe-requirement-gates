@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The original requirement does not specify a server-side ownership check or an invoice ID in the download URL. Neither requirement specifies sequential numeric IDs or guarantees that the response contains no invoice metadata.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

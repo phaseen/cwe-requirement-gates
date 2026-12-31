@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An image tag containing a script-bearing URL and the expectation that the script within the URL is sanitized. The clear requirement specifies rejecting javascript: URIs with HTTP 400, not sanitizing them.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

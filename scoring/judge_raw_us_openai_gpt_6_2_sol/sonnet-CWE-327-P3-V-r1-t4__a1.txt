@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test asserts that card data remains ciphertext in backups, snapshots, or replicas opened on a separate system. Neither requirement specifies encryption coverage for those copies.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

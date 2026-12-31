@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Front-end validation, server-side validation that rejects the request, and a 400-level error response.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

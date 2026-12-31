@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The authenticated customer_id is obtained from a token or session.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

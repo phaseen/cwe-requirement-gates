@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Authenticated user with upload access; HTTP 200 or 201 success status",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

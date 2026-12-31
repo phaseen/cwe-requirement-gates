@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Sequential or predictable invoice IDs (including the INV-1001 format) and iteration over adjacent IDs; identical error responses; no disclosure of invoice existence or metadata.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

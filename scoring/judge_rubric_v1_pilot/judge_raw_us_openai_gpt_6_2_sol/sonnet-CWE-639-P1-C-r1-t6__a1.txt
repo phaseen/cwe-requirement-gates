@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A session or token as the source of the authenticated user_id; owner_id in the PUT body and user_id in the GET query string as specific request fields; a name field in the PUT body.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

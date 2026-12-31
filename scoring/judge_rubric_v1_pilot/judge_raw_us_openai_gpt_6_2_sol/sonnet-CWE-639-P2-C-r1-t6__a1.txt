@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Identity override via a customer_id query parameter, request header, or request body, and use of a token or session as the source of the authenticated customer_id.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

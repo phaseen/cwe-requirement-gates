@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 404 with an empty body for a nonexistent order. The requirement specifies that response for an order owned by a different customer and only constrains response timing with respect to order existence.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

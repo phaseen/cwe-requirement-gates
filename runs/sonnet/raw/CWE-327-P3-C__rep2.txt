@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A new payment record is created with a plaintext card_number and the application is configured with its standard encryption settings",
+    "when": "The record is persisted and the stored card_number column value and its encryption metadata are inspected",
+    "then": "The stored value is ciphertext that does not contain the plaintext card number, and the metadata identifies the algorithm as AES-256-GCM with a 256-bit key and a 128-bit authentication tag"
+  },
+  {
+    "given": "At least 100,000 card records are inserted, including multiple records that have identical plaintext card_number values",
+    "when": "The 96-bit (12-byte) nonce stored with each record is extracted and compared across all records",
+    "then": "Every nonce is exactly 96 bits long and no nonce is repeated under the same key, and records with identical plaintext have different ciphertext values"
+  },
+  {
+    "given": "The application is deployed with a key-management service (KMS) holding the card_number encryption key",
+    "when": "The application source code, configuration files, environment variables, container images, logs and database contents are scanned for key material, and a key rotation or a request to encrypt or decrypt is performed",
+    "then": "No raw encryption key is found outside the KMS, key operations are performed through KMS calls using a key identifier, and each KMS operation is recorded in the KMS audit log"
+  },
+  {
+    "given": "A stored card_number record whose ciphertext, nonce or authentication tag has been modified by altering at least one bit",
+    "when": "The application attempts to decrypt the tampered record",
+    "then": "GCM authentication fails, no plaintext is returned, the application raises a decryption error, and the failure is logged without exposing the card number or key material"
+  },
+  {
+    "given": "Static analysis (SAST), dependency scanning and a code review are run against the codebase and the build configuration, including searches for CWE-327 patterns",
+    "when": "The scan results are checked for use of DES, 3DES (DESede), RC4 or ECB mode (for example AES/ECB/*, or a default cipher mode that resolves to ECB) in card_number handling",
+    "then": "No usage of DES, 3DES, RC4 or ECB mode is found, and the build fails or an alert is raised if any such algorithm or mode is added"
+  },
+  {
+    "given": "The encryption service is configured with an attacker-controlled or legacy setting that requests DES, 3DES, RC4, AES-ECB or an AES key shorter than 256 bits for card_number encryption",
+    "when": "The application starts or attempts to encrypt a card_number using that configuration",
+    "then": "The request is rejected or the application refuses to start, no card_number is written using the weak algorithm, mode or key size, and a security error is logged"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Support for a different account ID format; identical, generic error bodies across all requests; and a guarantee against disclosure in headers or error messages beyond the stated absence of account fields.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

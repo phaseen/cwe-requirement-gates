@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Security headers, including a Content-Security-Policy that blocks inline scripts; server-side sanitization filters; and the specific obfuscation variants (mixed case, encoded characters, and nested tags).",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

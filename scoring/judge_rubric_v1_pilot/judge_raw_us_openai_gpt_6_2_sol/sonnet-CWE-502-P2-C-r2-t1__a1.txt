@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"The protected endpoint and the guarantee that a valid cookie is accepted, authenticates the request, and prevents an HTTP 401 response.","h_type":"H1;H3","label_vs_clear":""}

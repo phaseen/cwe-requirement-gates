@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Guaranteed success for owner requests, including HTTP 200 with account data for GET and PUT and HTTP 200 or 204 for DELETE. The requirement specifies only the response for non-owner requests.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

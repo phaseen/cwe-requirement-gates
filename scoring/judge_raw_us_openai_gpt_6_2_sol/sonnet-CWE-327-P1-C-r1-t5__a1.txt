@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A successful login triggers rehashing of the password and replacement of the legacy hash in the database.",
+  "h_type": "H4",
+  "label_vs_clear": ""
+}

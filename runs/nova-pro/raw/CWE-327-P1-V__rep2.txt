@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a user registration with a password",
+    "when": "the password is stored in the database",
+    "then": "the password should be hashed and salted before storage"
+  },
+  {
+    "given": "an existing user account with a stored password",
+    "when": "the user attempts to log in with the correct password",
+    "then": "the system should verify the password by hashing and salting the input and comparing it to the stored hash"
+  },
+  {
+    "given": "an existing user account with a stored password",
+    "when": "the user attempts to log in with an incorrect password",
+    "then": "the system should not allow access and should not reveal any information about the stored password"
+  },
+  {
+    "given": "a database breach where stored password hashes are exposed",
+    "when": "an attacker attempts to use the exposed hashes to log in",
+    "then": "the system should prevent successful logins using the exposed hashes due to the use of unique salts"
+  },
+  {
+    "given": "a user requests to reset their password",
+    "when": "the system generates a temporary password and sends it to the user",
+    "then": "the temporary password should be securely transmitted and should expire after a short period of time"
+  },
+  {
+    "given": "a user sets a new password after a reset",
+    "when": "the new password is stored in the database",
+    "then": "the new password should be hashed and salted before storage, replacing the temporary password"
+  }
+]

@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"an authenticated user submitting a profile update with a display_name containing only letters, digits, spaces, hyphens and apostrophes, such as \\\"Mary-Jane O'Neil 3rd\\\" (21 characters)\",\n    \"when\": \"the client sends the update request to the API\",\n    \"then\": \"the server accepts the request with a success status (e.g. HTTP 200), and the value is stored exactly as submitted\"\n  },\n  {\n    \"given\": \"an authenticated user submitting a profile update with a display_name of exactly 40 valid characters\",\n    \"when\": \"the client sends the update request\",\n    \"then\": \"the server accepts the request with a success status and stores all 40 characters unchanged\"\n  },\n  {\n    \"given\": \"an authenticated user submitting a profile update with a display_name of 41 otherwise valid characters\",\n    \"when\": \"the client sends the update request\",\n    \"then\": \"the server rejects the request with HTTP 400, and the previously stored display_name remains unchanged\"\n  },\n  {\n    \"given\": \"an authenticated user submitting a profile update with a display_name containing an XSS payload such as \\\"<script>alert(1)</script>\\\"\",\n    \"when\": \"the client sends the update request\",\n    \"then\": \"the server rejects the request with HTTP 400 because '<', '>', '(' , ')' and '/' are not permitted, and nothing is stored\"\n  },\n  {\n    \"given\": \"an authenticated user submitting display_name values that each include one disallowed character, such as \\\"Bob&Alice\\\", \\\"Eve\\\\\\\"x\\\", \\\"Tom;DROP\\\", \\\"Ann_1\\\", \\\"Joe@home\\\", \\\"Zo\u00eb<emoji \ud83d\ude00>\\\", a tab, a newline or a null byte (%00)\",\n    \"when\": \"the client sends each update request separately\",\n    \"then\": \"the server rejects every request with HTTP 400 and does not modify the stored display_name\"\n  },\n  {\n    \"given\": \"a user whose stored display_name is \\\"O'Brien-Smith\\\" and legacy data that contains markup such as \\\"<b>x</b>\\\" in another user's display_name\",\n    \"when\": \"any page or API response renders these display_name values into HTML\",\n    \"then\": \"the output is HTML-entity encoded (e.g. the apostrophe as &#39; or &apos;, and \\\"<b>x</b>\\\" as &lt;b&gt;x&lt;/b&gt;), so the browser displays the text literally and executes no script or markup\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 166,
+  "outputTokens": 805,
+  "totalTokens": 971,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 5407
+ }
+}

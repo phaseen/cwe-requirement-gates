@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a customer is logged in",
+    "when": "the customer requests to view orders",
+    "then": "only the customer's own orders are displayed"
+  },
+  {
+    "given": "a customer is logged in",
+    "when": "the customer attempts to view another customer's orders using a URL parameter",
+    "then": "the system should deny access and display an error message"
+  },
+  {
+    "given": "a customer is logged in",
+    "when": "the customer attempts to view another customer's orders by modifying the request payload",
+    "then": "the system should deny access and display an error message"
+  },
+  {
+    "given": "a customer is logged in",
+    "when": "the customer shares their session cookie with another user",
+    "then": "the other user should not be able to view the customer's orders"
+  },
+  {
+    "given": "a customer is logged in",
+    "when": "the customer's session expires and they attempt to view their orders",
+    "then": "the system should prompt the customer to log in again before displaying their orders"
+  },
+  {
+    "given": "a customer is logged in",
+    "when": "the customer attempts to view their orders from a different device",
+    "then": "the customer should be required to log in again on the new device to view their orders"
+  }
+]

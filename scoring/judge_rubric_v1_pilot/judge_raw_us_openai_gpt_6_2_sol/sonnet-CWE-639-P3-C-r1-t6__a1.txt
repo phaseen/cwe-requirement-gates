@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Range header with bytes=0-99; If-None-Match header matching the file's ETag",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

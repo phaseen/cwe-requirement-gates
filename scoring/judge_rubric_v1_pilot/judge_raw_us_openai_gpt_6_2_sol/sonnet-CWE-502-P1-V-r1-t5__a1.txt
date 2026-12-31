@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "XML/YAML import formats, XXE, DOCTYPE/DTD handling with local or remote URIs, YAML constructor tags, and guarantees that no local files are read or outbound requests are made",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

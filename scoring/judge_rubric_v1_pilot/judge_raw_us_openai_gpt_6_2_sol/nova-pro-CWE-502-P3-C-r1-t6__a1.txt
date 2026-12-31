@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The file is accepted and parsed successfully, ignoring the tag in the comment.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

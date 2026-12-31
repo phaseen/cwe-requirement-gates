@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Keys are managed by a KMS or HSM with restricted access, held separately from encrypted data, and not stored in plaintext in the database, source code, or configuration files.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

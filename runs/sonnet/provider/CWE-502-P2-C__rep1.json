@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a valid session cookie that is a JSON object containing only user_id, roles and expires_at, signed with HMAC-SHA256 using the server's secret key\",\n    \"when\": \"the client sends a request to a protected endpoint with this cookie\",\n    \"then\": \"the signature verifies, the cookie is accepted, the request is treated as authenticated and is not rejected with HTTP 401\"\n  },\n  {\n    \"given\": \"a session cookie whose JSON payload is valid but whose HMAC-SHA256 signature has been tampered with (e.g. one character altered)\",\n    \"when\": \"the client sends a request to a protected endpoint with this cookie\",\n    \"then\": \"the cookie is discarded, the request is treated as unauthenticated and the server responds with HTTP 401\"\n  },\n  {\n    \"given\": \"a session cookie whose payload was modified after signing (e.g. roles changed from [\\\"user\\\"] to [\\\"admin\\\"]) while the original signature is retained\",\n    \"when\": \"the client sends a request to a protected endpoint with this cookie\",\n    \"then\": \"signature verification fails, the cookie is discarded, no elevated privileges are granted and the server responds with HTTP 401\"\n  },\n  {\n    \"given\": \"a session cookie containing user_id, roles, expires_at and an additional key (e.g. \\\"is_admin\\\": true), correctly signed with the valid HMAC-SHA256 secret\",\n    \"when\": \"the client sends a request to a protected endpoint with this cookie\",\n    \"then\": \"the cookie is discarded because it contains a key outside the allowed set, the request is treated as unauthenticated and the server responds with HTTP 401\"\n  },\n  {\n    \"given\": \"a session cookie with a correctly signed JSON object that lacks the allowed keys and instead contains only unexpected keys (e.g. \\\"__class__\\\" or \\\"$type\\\" serialization-gadget markers)\",\n    \"when\": \"the client sends a request to a protected endpoint with this cookie\",\n    \"then\": \"no object deserialization or instantiation of arbitrary types occurs, the cookie is discarded and the server responds with HTTP 401\"\n  },\n  {\n    \"given\": \"malformed session cookies: a missing signature, a non-JSON payload, a serialized binary object (e.g. a Java/Python pickle blob), signed with an algorithm other than HMAC-SHA256 (e.g. alg none), or an empty value\",\n    \"when\": \"the client sends a request to a protected endpoint with each of these cookies\",\n    \"then\": \"each cookie is discarded without being deserialized or causing a server error, the request is treated as unauthenticated and the server responds with HTTP 401\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 170,
+  "outputTokens": 878,
+  "totalTokens": 1048,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 5410
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "User upload of a file in one of the named native serialization formats; the requirement to refuse the file or use only a strictly typed, data-only parser; the blanket ban on native object deserialization of untrusted input.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

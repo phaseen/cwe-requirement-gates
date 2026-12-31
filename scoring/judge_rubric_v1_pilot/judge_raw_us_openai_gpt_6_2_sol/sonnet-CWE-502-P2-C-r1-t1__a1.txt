@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify a protected endpoint or guarantee that a correctly signed cookie with only allowed keys is accepted, authenticates the request, or prevents an HTTP 401 response.",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

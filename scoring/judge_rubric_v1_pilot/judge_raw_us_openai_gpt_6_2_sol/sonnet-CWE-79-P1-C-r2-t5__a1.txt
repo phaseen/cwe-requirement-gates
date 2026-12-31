@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An authenticated user on a page with a comment submission endpoint, and a success response for benign input.",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

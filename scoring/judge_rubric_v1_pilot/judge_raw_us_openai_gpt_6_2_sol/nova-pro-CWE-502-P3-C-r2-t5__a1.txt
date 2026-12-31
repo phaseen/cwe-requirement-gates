@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The excessive-nesting scenario and the expectation that the file is accepted and parsed successfully despite its nesting depth.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

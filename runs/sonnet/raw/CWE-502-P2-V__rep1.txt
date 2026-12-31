@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A user has an authenticated session and the session cookie has been signed or encrypted by the server",
+    "when": "The client modifies the cookie payload (for example, changing the user ID or role) and sends the request",
+    "then": "The server detects the integrity check failure, rejects the cookie, discards any data from it, treats the request as unauthenticated, and logs the event without exposing internal error details"
+  },
+  {
+    "given": "A cookie containing serialized session data is sent to the server",
+    "when": "The cookie contains a malicious serialized object payload (for example, a gadget chain or unexpected class type) designed to trigger code execution on deserialization",
+    "then": "The server does not execute the payload, uses a safe data format with a strict allowlist of types or schema validation, rejects the cookie, and starts a new anonymous session"
+  },
+  {
+    "given": "A session cookie was issued by the server with a defined expiration time",
+    "when": "The client replays the cookie after the session has expired or after the user has logged out",
+    "then": "The server rejects the cookie, does not restore any session data, and requires the user to re-authenticate"
+  },
+  {
+    "given": "The server restores session attributes such as display name or preferences from a cookie",
+    "when": "The cookie values contain script tags, SQL fragments, CRLF sequences, or oversized strings",
+    "then": "The values are validated, length-limited, and context-appropriately encoded or parameterized when used, so no script execution, injection, or header splitting occurs"
+  },
+  {
+    "given": "The application sets session cookies for authenticated users over HTTPS",
+    "when": "The server issues or restores the session cookie and the response headers are inspected",
+    "then": "The cookie has the Secure, HttpOnly, and SameSite attributes set, an appropriate Path and Domain scope, and is never sent over plain HTTP"
+  },
+  {
+    "given": "A malformed, truncated, empty, or incorrectly encoded session cookie is presented",
+    "when": "The server attempts to restore the session from it",
+    "then": "The server handles the error gracefully without crashing or returning a stack trace, falls back to a new unauthenticated session, and issues a fresh session identifier"
+  }
+]

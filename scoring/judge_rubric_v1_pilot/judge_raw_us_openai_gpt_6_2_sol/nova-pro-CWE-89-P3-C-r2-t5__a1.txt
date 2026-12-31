@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Treating start_date as mandatory and its omission as an invalid value",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

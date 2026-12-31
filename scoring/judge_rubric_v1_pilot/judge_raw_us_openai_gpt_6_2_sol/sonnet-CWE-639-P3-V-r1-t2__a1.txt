@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 200 OK and the assertion that an authenticated owner can successfully download their own invoice. The original requirement only prohibits cross-user downloads, and the clear requirement does not specify a success status code.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

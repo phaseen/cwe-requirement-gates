@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Treating the entire input as a literal string is not required. The clear requirement instead calls for rejecting the input before the query layer is invoked.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

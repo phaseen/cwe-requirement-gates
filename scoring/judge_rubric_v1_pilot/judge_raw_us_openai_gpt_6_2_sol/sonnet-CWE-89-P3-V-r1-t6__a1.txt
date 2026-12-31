@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Low-privilege user access, restricted database-account permissions, a salaries table, parameterized queries implemented with prepared statements or safe ORM calls, and logging suspicious input for security monitoring.",
+  "h_type": "H1;H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

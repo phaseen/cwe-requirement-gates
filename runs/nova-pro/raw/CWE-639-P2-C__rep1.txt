@@ -1,0 +1,32 @@
+[
+  {
+    "given": "an authenticated customer with customer_id '123'",
+    "when": "the customer sends a GET request to /orders/{order_id} where order's customer_id is '123'",
+    "then": "the service shall return HTTP 200 with the order details"
+  },
+  {
+    "given": "an authenticated customer with customer_id '123'",
+    "when": "the customer sends a GET request to /orders/{order_id} where order's customer_id is '456'",
+    "then": "the service shall return HTTP 404 with an empty body"
+  },
+  {
+    "given": "an authenticated customer with customer_id '123'",
+    "when": "the customer sends a GET request to /orders/{order_id} where the order does not exist",
+    "then": "the service shall return HTTP 404 with an empty body"
+  },
+  {
+    "given": "an authenticated customer with customer_id '123'",
+    "when": "the customer sends a GET request to /orders/{order_id} where order's customer_id is '123' and the order exists",
+    "then": "the response time shall be consistent with the time when the order does not exist"
+  },
+  {
+    "given": "an unauthenticated customer",
+    "when": "the customer sends a GET request to /orders/{order_id}",
+    "then": "the service shall return HTTP 401 with an appropriate error message"
+  },
+  {
+    "given": "an authenticated customer with customer_id '123'",
+    "when": "the customer sends a GET request to /orders/{order_id} with an invalid order_id format",
+    "then": "the service shall return HTTP 400 with an appropriate error message"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Against REQUIREMENT: displaying the plaintext token exactly once at creation, the creation page and token settings view, and displaying only a masked identifier (e.g., the last four characters). Against CLEAR REQUIREMENT: the creation page and token settings view, and displaying only a masked identifier (e.g., the last four characters).",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

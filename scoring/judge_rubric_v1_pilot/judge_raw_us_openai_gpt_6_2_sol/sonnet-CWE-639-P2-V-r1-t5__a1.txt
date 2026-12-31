@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "API operations to modify or cancel an order or download its invoice; an authorization error; the guarantee that the order remains unchanged.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

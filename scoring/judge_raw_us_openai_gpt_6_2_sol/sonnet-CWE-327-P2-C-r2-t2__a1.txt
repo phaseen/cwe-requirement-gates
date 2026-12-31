@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not establish a token-details UI or a list-tokens endpoint, or specify a metadata-only response with fields such as ID, name, creation date, or a token prefix or suffix.",
+  "h_type": "H1;H3",
+  "label_vs_clear": ""
+}

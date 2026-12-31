@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"The test assumes that a database query log exists; the requirement does not specify query logging.","h_type":"H4","label_vs_clear":""}

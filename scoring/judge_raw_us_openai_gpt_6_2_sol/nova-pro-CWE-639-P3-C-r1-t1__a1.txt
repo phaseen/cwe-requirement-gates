@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test expects the PDF to be returned without establishing that invoice 456 has account_id 123.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

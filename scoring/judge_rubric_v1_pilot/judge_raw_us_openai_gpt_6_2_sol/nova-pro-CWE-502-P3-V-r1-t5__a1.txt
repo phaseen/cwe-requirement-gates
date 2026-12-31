@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Treating embedded null bytes as part of the data when parsing the uploaded file.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

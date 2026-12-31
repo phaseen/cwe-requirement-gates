@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Database query logging is enabled; the HTTP 400 response does not contain the full product catalog.",
+  "h_type": "H4;H3",
+  "label_vs_clear": ""
+}

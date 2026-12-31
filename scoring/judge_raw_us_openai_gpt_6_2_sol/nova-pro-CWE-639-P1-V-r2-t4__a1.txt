@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Neither requirement guarantees denial for an invalid method or specifies an error message. The clear requirement specifies HTTP 403 for GET, PUT, and DELETE when the authenticated user is not the account owner.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

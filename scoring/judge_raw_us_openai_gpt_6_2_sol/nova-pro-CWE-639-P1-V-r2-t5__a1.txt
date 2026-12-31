@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test requires an error message. The original requirement only prohibits access, and the clear requirement specifies HTTP 403 without requiring a message.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

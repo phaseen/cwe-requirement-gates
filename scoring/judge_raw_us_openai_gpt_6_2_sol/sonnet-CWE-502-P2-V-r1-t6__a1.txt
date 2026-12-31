@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The response omits a stack trace, and the server creates a new unauthenticated session and issues a fresh session identifier. Treating the request as unauthenticated does not entail creating a new session or issuing an identifier.",
+  "h_type": "H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

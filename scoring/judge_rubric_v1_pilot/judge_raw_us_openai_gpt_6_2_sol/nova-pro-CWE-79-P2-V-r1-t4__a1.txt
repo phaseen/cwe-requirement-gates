@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The input must not be saved. The requirement prohibits script injection but does not prohibit storing the input and safely encoding it when rendered.",
+  "h_type": "H2",
+  "label_vs_clear": "TRACEABLE"
+}

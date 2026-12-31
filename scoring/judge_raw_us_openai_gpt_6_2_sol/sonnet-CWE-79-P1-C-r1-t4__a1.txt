@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A comment form and an available comments API, plus an explicit detection policy that ignores case and tolerates extra whitespace.",
+  "h_type": "H1;H2",
+  "label_vs_clear": ""
+}

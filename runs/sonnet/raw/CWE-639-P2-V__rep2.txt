@@ -1,0 +1,32 @@
+[
+  {
+    "given": "Customer A and Customer B each have at least one order, and Customer A is logged in",
+    "when": "Customer A opens their order history page",
+    "then": "Only orders belonging to Customer A are listed and no orders belonging to Customer B appear"
+  },
+  {
+    "given": "Customer A is logged in and Customer B has an order with ID 1002",
+    "when": "Customer A requests the order details for ID 1002 directly, for example through the URL /orders/1002 or the API endpoint GET /api/orders/1002",
+    "then": "The system denies access with a 403 Forbidden or 404 Not Found response and returns no data from order 1002"
+  },
+  {
+    "given": "Customer A is logged in and has a valid session token",
+    "when": "Customer A calls the orders API and changes the customerId or userId query or body parameter to Customer B's ID",
+    "then": "The system ignores or rejects the supplied identifier, returns only Customer A's orders or an authorization error, and exposes no Customer B data"
+  },
+  {
+    "given": "A user is not authenticated, with no session or an expired or invalid token",
+    "when": "The user requests the order list or any specific order via the UI or API",
+    "then": "The system returns a 401 Unauthorized response or redirects to the login page and exposes no order data"
+  },
+  {
+    "given": "Customer A is logged in and searches or filters orders using terms, order numbers, or product names that match orders belonging to Customer B",
+    "when": "Customer A runs the search, filter, sort, or pagination request, including requests for other pages or an increased page size",
+    "then": "The results contain only Customer A's orders, and result counts, totals, and suggestions do not reveal information about Customer B's orders"
+  },
+  {
+    "given": "Customer A is logged in and Customer B has an order with an invoice, a shipment tracking record, and an order-related export",
+    "when": "Customer A attempts to access Customer B's invoice, tracking details, or export file by guessing or modifying the resource ID or URL",
+    "then": "The system denies access to these related resources, returns no content, and records the unauthorized attempt in the security log"
+  }
+]

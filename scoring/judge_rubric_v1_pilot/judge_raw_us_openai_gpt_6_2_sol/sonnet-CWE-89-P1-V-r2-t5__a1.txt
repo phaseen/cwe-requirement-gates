@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The username field, the specific time-delay payloads, and the expectation that response time match a normal failed login. The clear requirement names the username field and mandates HTTP 400 before query execution, but does not require matching response times.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

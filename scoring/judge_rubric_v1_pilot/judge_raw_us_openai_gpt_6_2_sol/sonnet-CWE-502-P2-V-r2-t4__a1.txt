@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Specific cookie parsing cases (malformation, truncation, invalid encoding, and oversized input), the several-megabyte example, and specific expectations for crash prevention, stack-trace suppression, resource usage, and a new session or HTTP 400 response.",
+  "h_type": "H1;H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

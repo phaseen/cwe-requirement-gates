@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "File-based input, the specific resource-exhaustion payload forms, configured limits on file size, nesting depth, element count, and parsing time, and guarantees of bounded CPU and memory usage and continued service availability.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The order-detail routes /orders/{order_id} and GET /api/orders/{order_id}, and the expected HTTP 403 or 404 response.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

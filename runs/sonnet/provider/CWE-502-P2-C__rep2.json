@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user has authenticated and the server has issued a session cookie that is a JSON object containing only user_id, roles and expires_at, signed with HMAC-SHA256 using the server's secret key\",\n    \"when\": \"The client sends a request to a protected endpoint with this unmodified cookie\",\n    \"then\": \"The signature verifies, the cookie is accepted, the request is treated as authenticated and the endpoint does not return HTTP 401\"\n  },\n  {\n    \"given\": \"A valid signed session cookie exists for a user with the role 'user'\",\n    \"when\": \"An attacker alters the payload (for example changing roles to ['admin']) without recomputing the signature and sends the cookie to a protected endpoint\",\n    \"then\": \"The signature verification fails, the cookie is discarded, the request is treated as unauthenticated and the server responds with HTTP 401\"\n  },\n  {\n    \"given\": \"An attacker crafts a session cookie with a valid-looking JSON payload and a signature generated with a different secret key (or a missing/empty/truncated signature)\",\n    \"when\": \"The cookie is sent to a protected endpoint\",\n    \"then\": \"The signature does not verify, the cookie is discarded without its contents being used, and the server responds with HTTP 401\"\n  },\n  {\n    \"given\": \"A session cookie whose JSON payload contains user_id, roles and expires_at plus an extra key such as 'is_admin', and which is correctly signed with the server's HMAC-SHA256 key (e.g. via a test signing helper)\",\n    \"when\": \"The cookie is sent to a protected endpoint\",\n    \"then\": \"The cookie is discarded because it contains a key outside the allowed set, no value from it is applied to the session, and the server responds with HTTP 401\"\n  },\n  {\n    \"given\": \"A correctly signed session cookie whose payload contains only allowed keys but is missing none of them, plus a nested or serialized-object style key such as '__class__' or '$type' intended to trigger deserialization of arbitrary types (CWE-502)\",\n    \"when\": \"The cookie is sent to a protected endpoint\",\n    \"then\": \"The cookie is rejected and discarded, no object instantiation or code execution occurs from the payload, and the server responds with HTTP 401\"\n  },\n  {\n    \"given\": \"Cookies that are not valid signed JSON objects, such as a non-JSON string, a base64-encoded native serialized object (e.g. Python pickle or Java serialized stream) with an invalid signature, or a JSON array instead of an object\",\n    \"when\": \"Each cookie is sent in turn to a protected endpoint\",\n    \"then\": \"Each is discarded without being deserialized into native objects, no exception details are leaked, the request is treated as unauthenticated, and the server responds with HTTP 401\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 170,
+  "outputTokens": 920,
+  "totalTokens": 1090,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 6348
+ }
+}

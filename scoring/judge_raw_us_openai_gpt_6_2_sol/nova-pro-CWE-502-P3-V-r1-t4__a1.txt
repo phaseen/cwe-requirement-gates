@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The guarantee that parsing a very large configuration file causes neither memory overflow nor performance degradation.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

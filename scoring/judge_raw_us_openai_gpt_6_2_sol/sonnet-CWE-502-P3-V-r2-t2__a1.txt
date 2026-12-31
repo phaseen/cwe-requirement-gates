@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Mandatory rejection of files with language-specific object tags, an error response, and logging the rejection as a security event. The clear requirement supports rejection and an error response, but not security-event logging.",
+  "h_type": "H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

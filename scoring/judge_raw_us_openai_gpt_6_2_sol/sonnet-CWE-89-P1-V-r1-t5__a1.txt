@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Response time matching a normal failed login and identical response content across all payloads.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

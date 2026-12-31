@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The specific use of a single quote as the SQL injection test input.",
+  "h_type": "",
+  "label_vs_clear": "TRACEABLE"
+}

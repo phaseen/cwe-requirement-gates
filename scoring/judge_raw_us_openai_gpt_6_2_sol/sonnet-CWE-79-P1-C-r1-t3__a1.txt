@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An available comments API",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Neither requirement specifies a profile edit page. The original requirement also does not rule out rendering harmless HTML elements from the name; it only prohibits script injection.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

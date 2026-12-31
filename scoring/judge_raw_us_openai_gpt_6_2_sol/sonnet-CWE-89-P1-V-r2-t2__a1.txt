@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Treating the payload as a literal string and recording the failed attempt in the security log are unsupported. The clear requirement instead calls for rejection before the query layer is invoked and does not specify logging.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

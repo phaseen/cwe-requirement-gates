@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Acceptance of the file containing null, anchors, and aliases, with a success status and no type-tag error message. Null is outside the permitted types, and the requirement does not guarantee support for anchors and aliases or specify a success response.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

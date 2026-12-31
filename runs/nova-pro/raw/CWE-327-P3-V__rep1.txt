@@ -1,0 +1,32 @@
+[
+  {
+    "given": "card data is stored in the database",
+    "when": "the system stores card data",
+    "then": "the card data must be encrypted using strong encryption"
+  },
+  {
+    "given": "card data is retrieved from the database",
+    "when": "the system accesses card data",
+    "then": "the card data must be decrypted using the corresponding strong encryption key"
+  },
+  {
+    "given": "an unauthorized user attempts to access card data",
+    "when": "the unauthorized user tries to retrieve card data",
+    "then": "the system must deny access and log the attempt"
+  },
+  {
+    "given": "the encryption algorithm is updated",
+    "when": "a stronger encryption algorithm is implemented",
+    "then": "all existing card data must be re-encrypted using the new algorithm"
+  },
+  {
+    "given": "a security audit is performed on the system",
+    "when": "the audit checks for encryption strength",
+    "then": "the system must pass the audit with the card data encrypted using strong encryption"
+  },
+  {
+    "given": "a data breach occurs",
+    "when": "an attacker attempts to decrypt stolen card data",
+    "then": "the strong encryption must prevent the attacker from accessing the card data"
+  }
+]

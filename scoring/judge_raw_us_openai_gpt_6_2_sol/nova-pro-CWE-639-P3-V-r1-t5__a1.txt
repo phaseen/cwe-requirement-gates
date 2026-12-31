@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Invalidating the shared session and logging the security breach.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

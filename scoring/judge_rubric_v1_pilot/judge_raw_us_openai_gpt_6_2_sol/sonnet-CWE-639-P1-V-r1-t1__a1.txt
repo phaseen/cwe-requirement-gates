@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A valid login session, lookup by account identifier, and a successful response returning the user's own account record with HTTP 200 OK.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A restrictive Content-Security-Policy that blocks inline scripts, X-Content-Type-Options: nosniff, Content-Type: text/html; charset=UTF-8, and the guarantee that the payload does not execute even if encoding is bypassed. The clear requirement supports the stated CSP behavior but not the other headers or the encoding-bypass guarantee.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

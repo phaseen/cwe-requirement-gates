@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system generates a unique random salt for each account, guaranteeing different hashes for identical passwords. The requirement specifies bcrypt and its cost factor, but not a salt-generation or uniqueness policy.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

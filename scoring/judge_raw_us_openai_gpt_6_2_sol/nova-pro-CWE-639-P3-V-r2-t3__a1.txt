@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system detects URL manipulation and displays an error message. The clear requirement specifies an error response but does not require detecting URL manipulation itself.",
+  "h_type": "H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

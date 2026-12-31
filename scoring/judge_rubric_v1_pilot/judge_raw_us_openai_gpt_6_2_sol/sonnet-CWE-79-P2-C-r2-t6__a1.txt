@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The existence of a legacy record stored before validation; the named rendering contexts (an API-driven view, a profile page, and a comment list); the specific entity spellings &#39; and &lt;, which the requirement does not prescribe.",
+  "h_type": "H1;H3;H4",
+  "label_vs_clear": ""
+}

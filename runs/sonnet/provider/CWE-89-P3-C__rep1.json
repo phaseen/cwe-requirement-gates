@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"an authenticated user requesting a report with start_date=2024-01-01, end_date=2024-01-31 and region=EU, all of which match the allow-list\",\n    \"when\": \"the report endpoint receives the request\",\n    \"then\": \"the request passes validation, the database is queried using parameter-bound values only, and the response is HTTP 200 with the report data\"\n  },\n  {\n    \"given\": \"an authenticated user submitting a report request where region=\\\"NA' OR '1'='1\\\" (a SQL injection payload)\",\n    \"when\": \"the report endpoint receives the request\",\n    \"then\": \"the request is rejected with HTTP 422, no database query is executed, and no SQL error details are returned in the response\"\n  },\n  {\n    \"given\": \"an authenticated user submitting a report request where start_date=\\\"2024-01-01'; DROP TABLE reports;--\\\"\",\n    \"when\": \"the report endpoint receives the request\",\n    \"then\": \"the value fails ISO 8601 validation, the response is HTTP 422, the database is not queried, and the reports table remains intact\"\n  },\n  {\n    \"given\": \"an authenticated user submitting a report request with region=\\\"eu\\\" or region=\\\"LATAM\\\" (values not in the allow-list {NA, EU, APAC})\",\n    \"when\": \"the report endpoint receives the request\",\n    \"then\": \"the request is rejected with HTTP 422 identifying region as invalid, and the database is not queried\"\n  },\n  {\n    \"given\": \"an authenticated user submitting a report request with end_date in a non-ISO 8601 format such as \\\"31/01/2024\\\" or an impossible date such as \\\"2024-02-30\\\"\",\n    \"when\": \"the report endpoint receives the request\",\n    \"then\": \"the request is rejected with HTTP 422 identifying end_date as invalid, and the database is not queried\"\n  },\n  {\n    \"given\": \"the report data-access code and a test database with query logging enabled, and a valid request with start_date=2024-01-01, end_date=2024-01-31 and region=APAC\",\n    \"when\": \"the report query is executed and the code and query logs are inspected (static analysis and runtime)\",\n    \"then\": \"the query uses placeholders with bound parameters for start_date, end_date and region, no filter value is concatenated or interpolated into the SQL string, and static analysis reports no CWE-89 findings\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 172,
+  "outputTokens": 769,
+  "totalTokens": 941,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 5170
+ }
+}

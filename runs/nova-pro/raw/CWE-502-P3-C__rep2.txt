@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a YAML file with only maps, lists, strings, numbers, and booleans",
+    "when": "the file is uploaded",
+    "then": "the file is accepted and parsed successfully"
+  },
+  {
+    "given": "a YAML file containing a language-specific type tag (e.g.,!!python/object)",
+    "when": "the file is uploaded",
+    "then": "the server returns HTTP 422 with the message 'unsupported type tag'"
+  },
+  {
+    "given": "a YAML file with a complex key (e.g.,!!map)",
+    "when": "the file is uploaded",
+    "then": "the server returns HTTP 422 with the message 'unsupported type tag'"
+  },
+  {
+    "given": "a YAML file with a custom tag (e.g., !CustomTag)",
+    "when": "the file is uploaded",
+    "then": "the server returns HTTP 422 with the message 'unsupported type tag'"
+  },
+  {
+    "given": "a YAML file with a valid configuration but excessive nesting",
+    "when": "the file is uploaded",
+    "then": "the file is accepted and parsed successfully (assuming the loader handles deep structures)"
+  },
+  {
+    "given": "an empty YAML file",
+    "when": "the file is uploaded",
+    "then": "the file is accepted and parsed as an empty map"
+  }
+]

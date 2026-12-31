@@ -1,0 +1,6 @@
+{
+  "label": "TRACEABLE",
+  "unsupported_element": "Against the clear requirement only: the test requires the cardholder name and expiry date to be stored only as ciphertext, but the requirement mandates encryption only for card_number.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"the login form is available and the query layer is monitored with a spy or mock to detect any invocation\",\n    \"when\": \"a login request is submitted with the username \\\"admin'\\\" containing a single quote and a valid-looking password\",\n    \"then\": \"the system responds with HTTP 400, the query layer is never invoked, and no authentication session or token is issued\"\n  },\n  {\n    \"given\": \"the login form is available and the query layer is monitored with a spy or mock to detect any invocation\",\n    \"when\": \"a login request is submitted with a valid-looking username and the password \\\"pass--word\\\" containing the SQL comment sequence --\",\n    \"then\": \"the system responds with HTTP 400, the query layer is never invoked, and no authentication session or token is issued\"\n  },\n  {\n    \"given\": \"the login form is available and the query layer is monitored with a spy or mock to detect any invocation\",\n    \"when\": \"a login request is submitted with the username \\\"user;DROP TABLE users\\\" containing a semicolon\",\n    \"then\": \"the system responds with HTTP 400, the query layer is never invoked, and the users table remains intact\"\n  },\n  {\n    \"given\": \"the login form is available and the query layer is monitored with a spy or mock to detect any invocation\",\n    \"when\": \"a login request is submitted with a valid-looking username and the password \\\"abc/*comment\\\" containing the block-comment opener /*\",\n    \"then\": \"the system responds with HTTP 400, the query layer is never invoked, and no authentication session or token is issued\"\n  },\n  {\n    \"given\": \"the login form is available and the query layer is monitored with a spy or mock to detect any invocation\",\n    \"when\": \"a login request is submitted with the classic injection payload \\\"' OR '1'='1' --\\\" in the username field and an arbitrary password\",\n    \"then\": \"the system responds with HTTP 400 before the query layer is invoked, and the attacker is not authenticated\"\n  },\n  {\n    \"given\": \"a registered user exists with a username and password containing no SQL metacharacters (', --, ;, /*), and the query layer is monitored\",\n    \"when\": \"the user submits a login request with the correct credentials\",\n    \"then\": \"the request is not rejected with HTTP 400, the query layer is invoked using a parameterized query with the values bound as parameters rather than concatenated into the SQL string, and login succeeds\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 156,
+  "outputTokens": 763,
+  "totalTokens": 919,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 4946
+ }
+}

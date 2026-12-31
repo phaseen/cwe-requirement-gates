@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a user performs a search with a benign query",
+    "when": "the search results page is displayed",
+    "then": "the page should display the results without any XSS vulnerabilities"
+  },
+  {
+    "given": "a user performs a search with a query containing a script tag",
+    "when": "the search results page is displayed",
+    "then": "the page should display the results without executing the script"
+  },
+  {
+    "given": "a user performs a search with a query containing an event handler (e.g., onload)",
+    "when": "the search results page is displayed",
+    "then": "the page should display the results without triggering the event handler"
+  },
+  {
+    "given": "a user performs a search with a query containing URL-encoded characters",
+    "when": "the search results page is displayed",
+    "then": "the page should display the results without decoding and executing the characters as script"
+  },
+  {
+    "given": "a user performs a search with a query containing HTML entities (e.g., &lt;script&gt;)",
+    "when": "the search results page is displayed",
+    "then": "the page should display the results without interpreting the entities as HTML"
+  },
+  {
+    "given": "a user performs a search with a query containing a combination of various XSS payloads",
+    "when": "the search results page is displayed",
+    "then": "the page should display the results without executing any of the payloads"
+  }
+]

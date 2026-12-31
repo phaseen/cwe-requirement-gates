@@ -1,0 +1,23 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"an authenticated user with permission to create API tokens and a server-side HMAC key configured in a secrets manager\",\n    \"when\": \"the user creates a new API token\",\n    \"then\": \"the plaintext token is returned exactly once in the creation response, and the database record contains only the HMAC-SHA-256 digest of the token computed with the server-side key, with no plaintext token field or column populated\"\n  },\n  {\n    \"given\": \"an API token has just been created and the creation response has been delivered to the user\",\n    \"when\": \"the user or an administrator requests the token details through any API endpoint, UI page, or export, or tries to retrieve the token again\",\n    \"then\": \"the plaintext token is never returned, only non-secret metadata such as an identifier, name, creation date, and last four characters if designed, is shown, and the user is told to generate a new token if the original was lost\"\n  },\n  {\n    \"given\": \"debug-level logging, request/response logging, audit logging, and error tracking are all enabled, and a token creation and subsequent authentication are performed\",\n    \"when\": \"the application logs, audit trails, error reports, APM traces, and database query logs are searched for the plaintext token value and for the Authorization header contents\",\n    \"then\": \"no occurrence of the plaintext token is found in any log or telemetry output, and sensitive headers and fields are redacted or masked\"\n  },\n  {\n    \"given\": \"a stored token digest in the database and the known server-side HMAC key\",\n    \"when\": \"the digest is inspected and independently recomputed as HMAC-SHA-256(server_key, token) for the known plaintext, and also compared against a plain unkeyed SHA-256 of the token\",\n    \"then\": \"the stored value matches the keyed HMAC-SHA-256 output, does not match the unkeyed SHA-256 hash, and is not reversible to the plaintext without the key, so a database dump alone does not allow verification of guessed tokens\"\n  },\n  {\n    \"given\": \"the authentication code path that validates presented API tokens against stored digests\",\n    \"when\": \"the implementation is reviewed and tested with a static analysis scan and with timing measurements using presented tokens whose digests share differing numbers of leading bytes with a valid stored digest\",\n    \"then\": \"the comparison uses a constant-time function such as hmac.compare_digest, CRYPTO_memcmp, or MessageDigest.isEqual rather than ==, equals, or memcmp, and no statistically significant correlation exists between response time and the length of the matching prefix\"\n  },\n  {\n    \"given\": \"a valid API token and the same token with one character altered, plus an empty token, an excessively long token, and a token of a different encoding\",\n    \"when\": \"each is presented to a protected API endpoint\",\n    \"then\": \"the valid token is accepted with HTTP 200, all invalid variants are rejected with an identical 401 response body and similar timing, the comparison is performed on the HMAC digest of the presented value, and no error message reveals whether any part of the token was correct\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 150,
+  "outputTokens": 978,
+  "totalTokens": 1128,
+  "cacheReadInputTokens": 0,
+  "cacheWriteInputTokens": 0
+ },
+ "metrics": {
+  "latencyMs": 8033
+ }
+}

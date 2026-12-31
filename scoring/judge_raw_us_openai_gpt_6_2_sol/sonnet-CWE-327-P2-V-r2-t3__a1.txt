@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Full API token values are absent from all logs, stack traces, and error responses.",
+  "h_type": "H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

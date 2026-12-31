@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Rendering comment links as clickable hyperlinks, including Markdown-style links, and specifically removing or blocking javascript: URLs are not specified by the original requirement. The clear requirement specifies rejection of javascript: input, but does not establish clickable-link rendering or permit URL removal as an alternative to rejection.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

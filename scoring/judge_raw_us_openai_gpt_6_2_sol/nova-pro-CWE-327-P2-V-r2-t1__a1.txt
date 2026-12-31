@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Encryption before storage: the original requirement does not specify a storage mechanism, and the clear requirement specifies HMAC digests, not encryption.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

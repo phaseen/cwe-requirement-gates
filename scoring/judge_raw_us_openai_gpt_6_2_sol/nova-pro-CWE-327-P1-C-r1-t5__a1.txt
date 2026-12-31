@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Rejecting a submitted password because it is an MD5 or SHA-1 hash, and prompting the user for a different password. The requirement governs password storage, not submission handling.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

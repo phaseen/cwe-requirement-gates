@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test expects acceptance and storage based on the allowed characters alone, without requiring the display_name to be at most 40 characters.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

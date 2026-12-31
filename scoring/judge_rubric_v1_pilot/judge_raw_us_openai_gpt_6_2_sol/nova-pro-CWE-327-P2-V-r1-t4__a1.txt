@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Token revocation and removal of the revoked token from storage.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

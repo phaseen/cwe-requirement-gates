@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify HTTP 200 or Content-Type application/pdf for an authorized request.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not guarantee acceptance and successful parsing when language-specific type tag text appears in a YAML comment.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify HTTP 200 for permitted terms.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

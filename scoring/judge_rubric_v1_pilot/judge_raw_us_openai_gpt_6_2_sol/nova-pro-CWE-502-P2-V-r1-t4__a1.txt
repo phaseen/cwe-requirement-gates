@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A domain-based policy that rejects a session cookie and denies access because the cookie comes from a different domain.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

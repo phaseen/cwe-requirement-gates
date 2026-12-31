@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a valid session cookie with correct HMAC-SHA256 signature\",\n    \"when\": \"the cookie is presented with a request\",\n    \"then\": \"the request is processed as authenticated\"\n  },\n  {\n    \"given\": \"a session cookie with an invalid HMAC-SHA256 signature\",\n    \"when\": \"the cookie is presented with a request\",\n    \"then\": \"the request is discarded and an HTTP 401 response is returned\"\n  },\n  {\n    \"given\": \"a session cookie with an additional unauthorized key\",\n    \"when\": \"the cookie is presented with a request\",\n    \"then\": \"the request is discarded and an HTTP 401 response is returned\"\n  },\n  {\n    \"given\": \"a session cookie missing the user_id key\",\n    \"when\": \"the cookie is presented with a request\",\n    \"then\": \"the request is discarded and an HTTP 401 response is returned\"\n  },\n  {\n    \"given\": \"a session cookie with an expired expires_at value\",\n    \"when\": \"the cookie is presented with a request\",\n    \"then\": \"the request is discarded and an HTTP 401 response is returned\"\n  },\n  {\n    \"given\": \"a session cookie with a tampered roles value\",\n    \"when\": \"the cookie is presented with a request\",\n    \"then\": \"the request is discarded and an HTTP 401 response is returned\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 116,
+  "outputTokens": 316,
+  "totalTokens": 432
+ },
+ "metrics": {
+  "latencyMs": 1648
+ }
+}

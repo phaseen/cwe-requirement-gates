@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The specific example classes java.util.HashMap and CommonsCollections InvokerTransformer, and the requirement that InvalidClassException be raised before instantiation.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

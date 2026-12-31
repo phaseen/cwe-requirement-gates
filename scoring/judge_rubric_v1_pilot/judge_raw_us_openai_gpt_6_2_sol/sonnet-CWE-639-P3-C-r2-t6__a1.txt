@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Prior PDF caching, conditional requests using If-None-Match or If-Modified-Since with an ETag or timestamp, and the requirement that the response not be served from a shared cache.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

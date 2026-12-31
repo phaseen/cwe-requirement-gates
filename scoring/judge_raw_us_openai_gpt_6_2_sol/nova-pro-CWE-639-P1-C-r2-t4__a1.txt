@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The service returns account details when owner_id equals the authenticated user_id.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

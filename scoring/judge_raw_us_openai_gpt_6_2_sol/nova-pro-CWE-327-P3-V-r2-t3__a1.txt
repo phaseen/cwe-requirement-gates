@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A decryption policy that allows decryption on retrieval only if strong encryption was used.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

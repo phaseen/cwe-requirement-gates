@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"User A is logged in\",\n    \"when\": \"User A attempts to download User B's invoice\",\n    \"then\": \"The system denies the download request\"\n  },\n  {\n    \"given\": \"User A is logged in\",\n    \"when\": \"User A attempts to access the download URL of User B's invoice\",\n    \"then\": \"The system returns an error message indicating unauthorized access\"\n  },\n  {\n    \"given\": \"User A is logged in\",\n    \"when\": \"User A tries to manipulate the URL to download User B's invoice\",\n    \"then\": \"The system detects the manipulation and denies the request\"\n  },\n  {\n    \"given\": \"User A is logged in\",\n    \"when\": \"User A uses a script to automate downloading User B's invoice\",\n    \"then\": \"The system identifies the script as malicious and blocks the attempt\"\n  },\n  {\n    \"given\": \"User A is logged in\",\n    \"when\": \"User A shares their session cookie with User B to download an invoice\",\n    \"then\": \"The system invalidates the session and logs the security breach\"\n  },\n  {\n    \"given\": \"User A is logged in\",\n    \"when\": \"User A attempts to download an invoice using another user's ID in the request\",\n    \"then\": \"The system logs the attempt and sends a security alert to the admin\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 62,
+  "outputTokens": 305,
+  "totalTokens": 367
+ },
+ "metrics": {
+  "latencyMs": 2130
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The authenticated-user precondition and the guarantee that the response contains no SQL error details",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

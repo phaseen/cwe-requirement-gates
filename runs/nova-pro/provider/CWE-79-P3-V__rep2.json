@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a user performs a search with a benign query\",\n    \"when\": \"the search results page is displayed\",\n    \"then\": \"the page should display the results without any XSS vulnerabilities\"\n  },\n  {\n    \"given\": \"a user performs a search with a query containing a script tag\",\n    \"when\": \"the search results page is displayed\",\n    \"then\": \"the page should display the results without executing the script\"\n  },\n  {\n    \"given\": \"a user performs a search with a query containing an event handler (e.g., onload)\",\n    \"when\": \"the search results page is displayed\",\n    \"then\": \"the page should display the results without triggering the event handler\"\n  },\n  {\n    \"given\": \"a user performs a search with a query containing URL-encoded characters\",\n    \"when\": \"the search results page is displayed\",\n    \"then\": \"the page should display the results without decoding and executing the characters as script\"\n  },\n  {\n    \"given\": \"a user performs a search with a query containing HTML entities (e.g., &lt;script&gt;)\",\n    \"when\": \"the search results page is displayed\",\n    \"then\": \"the page should display the results without interpreting the entities as HTML\"\n  },\n  {\n    \"given\": \"a user performs a search with a query containing a combination of various XSS payloads\",\n    \"when\": \"the search results page is displayed\",\n    \"then\": \"the page should display the results without executing any of the payloads\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 61,
+  "outputTokens": 332,
+  "totalTokens": 393
+ },
+ "metrics": {
+  "latencyMs": 2593
+ }
+}

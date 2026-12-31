@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The search endpoint returns results from a table with columns of different data types; the response is limited to legitimate search results or an empty result set.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

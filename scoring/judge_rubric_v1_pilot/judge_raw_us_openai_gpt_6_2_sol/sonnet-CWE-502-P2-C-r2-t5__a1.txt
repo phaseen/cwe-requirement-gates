@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"The test assumes that '__class__' or '$type' has special meaning as an arbitrary-type deserialization trigger. The requirement supports rejecting those names as extra keys, but neither it nor CWE-502 establishes that trigger mechanism for this cookie.","h_type":"H1","label_vs_clear":""}

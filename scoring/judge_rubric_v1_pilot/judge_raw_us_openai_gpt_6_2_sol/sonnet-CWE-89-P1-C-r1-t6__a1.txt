@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Query-layer monitoring is not specified. The requirement does not guarantee that a request with correct credentials and no listed metacharacters avoids HTTP 400, reaches the query layer, or succeeds.",
+  "h_type": "H3;H4",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test requires response-time consistency between an existing order owned by the authenticated customer and a nonexistent order. The requirement only specifies timing independence for requests that do not identify an order owned by that customer.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}
