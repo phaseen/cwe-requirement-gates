@@ -1,8 +1,7 @@
 # Replication package: CWE-specific requirement gates against security-test hallucination
 
-Companion data and code for "Evolving CWE-Specific Requirement Gates Against Security-Test
-Hallucination: A Two-Model, Two-Rater Study and NSGA-II Optimisation for LLM-Generated
-Vulnerability Tests" (submitted to SN Computer Science).
+Companion data and code for "CWE-Specific Requirement Gates Against Hallucination in LLM-Generated
+Security Tests: A Two-Rater Study and a Multi-Objective Design-Space Analysis" (submitted to SN Computer Science).
 
 | Path | Content |
 |---|---|
@@ -12,7 +11,7 @@ Vulnerability Tests" (submitted to SN Computer Science).
 | `make_score_sheet.py` | Builds the 720-test sheet `scoring/score_sheet.csv` |
 | `RUBRIC.md` | Traceability rubric (version 2, frozen before human rating) |
 | `make_blinded_sheets.py` | Blinded rating sheets and the key |
-| `scoring/blind/` | Blank sheets, both raters' labels (calibration set and 180-test sample) and the key |
+| `scoring/blind/` | Blank sheets, both raters' labels (calibration set and 180-test sample), the raters' consensus on their 40 disagreements (`consensus_40.filled.xlsx`) and the key |
 | `judge_tests.py` | LLM judge (OpenAI gpt-6.2-sol on Bedrock); results and raw replies in `scoring/` |
 | `scoring/judge_rubric_v1_pilot/` | First judge pass with rubric version 1 (not analysed; kept for transparency) |
 | `analyze.py` | All rates, Wilson intervals, cluster bootstrap, GEE, kappas, reference effect |
