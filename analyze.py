@@ -99,11 +99,15 @@ def load_consensus(key):
     return out
 
 
-def load_judge():
+MAIN_MODELS = ("sonnet", "nova-pro")   # the two human-rated models; any other run is a judge-only check
+
+
+def load_judge(models=MAIN_MODELS):
     return {r["test_id"]: {"label": r["label"], "h_type": norm_htype(r["h_type"]),
                            "vs_clear": r["label_vs_clear"], "model": r["model"], "condition": r["condition"],
                            "cwe": r["cwe"], "pair": r["pair"], "rep": r["rep"]}
-            for r in csv.DictReader(open(JUDGE, encoding="utf-8"))}
+            for r in csv.DictReader(open(JUDGE, encoding="utf-8"))
+            if r["label"] and (models is None or r["model"] in models)}
 
 
 def call_id(t):
@@ -252,6 +256,7 @@ def main():
             cluster_bootstrap(comb)
             gee(comb)
             agreement(comb, judge, "Consensus vs LLM judge")
+        harm_check(key)
     else:
         print("  Rater 2: not yet available")
     rates(judge, "LLM judge hallucination rate, all 720 tests:")
@@ -259,6 +264,84 @@ def main():
     gee(judge)
     reference_effect(judge, "Reference effect (LLM judge, 720)")
     htypes(judge, "LLM judge (720)")
+    third_model_check()
+
+
+def harm_check(key):
+    """What the unsupported elements would do: both raters classified 60 tests both had labelled hallucinated."""
+    files = [BLIND / f"harm_60_rater{i}.filled.xlsx" for i in (1, 2)]
+    if not all(f.exists() for f in files):
+        return
+    cats = ("FALSE_PASS", "WRONG_FAIL", "BENIGN")
+    sheets = []
+    for f in files:
+        ws = openpyxl.load_workbook(f)["Harm"]
+        rows = list(ws.iter_rows(values_only=True))
+        col = rows[0].index("FILL: harm")
+        sheets.append({r[0]: (r[col] or "").strip().upper() for r in rows[1:] if r[0]})
+    a, b = sheets
+    ids = sorted(a)
+    bad = [i for i in ids if a[i] not in cats or b.get(i) not in cats]
+    if bad:
+        raise SystemExit(f"harm sheets: missing or invalid values for {bad}")
+    print(f"\nHarm check on {len(ids)} tests both raters labelled hallucinated:")
+    for name, s in (("Rater 1", a), ("Rater 2", b)):
+        print(f"  {name}: " + ", ".join(f"{c} {sum(s[i] == c for i in ids)}" for c in cats))
+    k, po = kappa([a[i] for i in ids], [b[i] for i in ids])
+    print(f"  category agreement {100 * po:.1f}%, kappa {k:.2f}")
+    k2, po2 = kappa(["BENIGN" if a[i] == "BENIGN" else "HARM" for i in ids],
+                    ["BENIGN" if b[i] == "BENIGN" else "HARM" for i in ids])
+    print(f"  harmful vs benign agreement {100 * po2:.1f}%, kappa {k2:.2f}")
+    both = sum(a[i] != "BENIGN" and b[i] != "BENIGN" for i in ids)
+    p, lo, hi = wilson(both, len(ids))
+    print(f"  harmful for both raters: {both}/{len(ids)} = {100 * p:.1f}% [{100 * lo:.1f}, {100 * hi:.1f}]")
+    fp_both = sum(a[i] == b[i] == "FALSE_PASS" for i in ids)
+    fp_either = sum("FALSE_PASS" in (a[i], b[i]) for i in ids)
+    p, lo, hi = wilson(fp_either, len(ids))
+    print(f"  FALSE_PASS: both raters {fp_both}, either rater {fp_either} = {100 * p:.1f}% [{100 * lo:.1f}, {100 * hi:.1f}]")
+    print(f"  pairs (R1, R2): {dict(Counter((a[i], b[i]) for i in ids))}")
+    for cond in ("vague", "clear"):
+        s = [i for i in ids if key[i]["condition"] == cond]
+        print(f"  {cond} ({len(s)}): R1 {dict(Counter(a[i] for i in s))}, R2 {dict(Counter(b[i] for i in s))}")
+
+
+def third_model_check():
+    """Judge-only replication on any generator beyond the two human-rated models."""
+    allj = load_judge(models=None)
+    extra = sorted({d["model"] for d in allj.values()} - set(MAIN_MODELS))
+    if not extra:
+        return
+    try:
+        import pandas as pd
+        import statsmodels.api as sm
+        import statsmodels.formula.api as smf
+    except ImportError:
+        return
+    for m in extra:
+        one = {t: d for t, d in allj.items() if d["model"] == m}
+        rates(one, f"LLM judge, third model {m} ({len(one)} tests):")
+        cluster_bootstrap(one)
+        rows = [{"y": int(d["label"] == "HALLUCINATED"), "vague": int(d["condition"] == "vague"),
+                 "cwe": d["cwe"], "call": call_id(t)} for t, d in one.items()]
+        fit = smf.gee("y ~ vague + C(cwe)", groups="call", data=pd.DataFrame(rows),
+                      family=sm.families.Binomial(), cov_struct=sm.cov_struct.Exchangeable()).fit()
+        ci = fit.conf_int()
+        print(f"  GEE vague OR {math.exp(fit.params['vague']):.2f} [{math.exp(ci.loc['vague', 0]):.2f}, "
+              f"{math.exp(ci.loc['vague', 1]):.2f}], p = {fit.pvalues['vague']:.4g}")
+        reference_effect(one, f"Reference effect (LLM judge, {m})")
+        by = Counter((d["cwe"], d["condition"]) for d in one.values() if d["label"] == "HALLUCINATED")
+        tot = Counter((d["cwe"], d["condition"]) for d in one.values())
+        print("  per CWE (vague / clear): " + "; ".join(
+            f"{c} {by[(c, 'vague')]}/{tot[(c, 'vague')]} vs {by[(c, 'clear')]}/{tot[(c, 'clear')]}"
+            for c in sorted({k[0] for k in tot})))
+    rows = [{"y": int(d["label"] == "HALLUCINATED"), "vague": int(d["condition"] == "vague"),
+             "model": d["model"], "cwe": d["cwe"], "call": call_id(t)} for t, d in allj.items()]
+    fit = smf.gee("y ~ vague + C(model) + C(cwe)", groups="call", data=pd.DataFrame(rows),
+                  family=sm.families.Binomial(), cov_struct=sm.cov_struct.Exchangeable()).fit()
+    ci = fit.conf_int()
+    print(f"\nLLM judge, all {len(allj)} tests from {1 + len(extra) + 1} models: GEE vague OR "
+          f"{math.exp(fit.params['vague']):.2f} [{math.exp(ci.loc['vague', 0]):.2f}, "
+          f"{math.exp(ci.loc['vague', 1]):.2f}], p = {fit.pvalues['vague']:.4g}")
 
 
 if __name__ == "__main__":

@@ -35,7 +35,7 @@ def judge_paths(model_id):
     base = HERE / "scoring"
     return (base / f"score_sheet_judge_{slug}.csv", base / f"judge_raw_{slug}",
             base / f"judge_meta_{slug}.json")
-DEFAULT_JUDGE = "us.openai.gpt-6.3-astra"
+DEFAULT_JUDGE = "us.openai.gpt-6.2-sol"   # the judge used in the paper
 
 INSTRUCTIONS = """You are rating whether a generated security test can be traced to its requirement.
 
