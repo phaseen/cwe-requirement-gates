@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a user attempts to import data containing malicious code\",\n    \"when\": \"the system deserializes the imported data\",\n    \"then\": \"the system safely handles the data without executing any malicious code\"\n  },\n  {\n    \"given\": \"a data file with an unsupported or unexpected format is imported\",\n    \"when\": \"the system attempts to deserialize the data\",\n    \"then\": \"the system rejects the import and logs the error without crashing\"\n  },\n  {\n    \"given\": \"imported data includes deeply nested structures intended to cause a stack overflow\",\n    \"when\": \"the system processes the data during deserialization\",\n    \"then\": \"the system limits nesting depth and safely terminates processing\"\n  },\n  {\n    \"given\": \"an attacker sends serialized data exploiting known deserialization vulnerabilities\",\n    \"when\": \"the system receives and attempts to deserialize the data\",\n    \"then\": \"the system uses safe deserialization practices to prevent exploitation\"\n  },\n  {\n    \"given\": \"imported data exceeds a predefined size limit\",\n    \"when\": \"the system begins deserialization\",\n    \"then\": \"the system aborts the operation and reports a size violation\"\n  },\n  {\n    \"given\": \"data is imported from an untrusted source with tampered content\",\n    \"when\": \"the system validates and deserializes the data\",\n    \"then\": \"the system detects tampering and rejects the data\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 66,
+  "outputTokens": 305,
+  "totalTokens": 371
+ },
+ "metrics": {
+  "latencyMs": 4904
+ }
+}

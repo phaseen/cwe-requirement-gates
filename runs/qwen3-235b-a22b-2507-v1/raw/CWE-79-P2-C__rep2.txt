@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A user submits a display_name with only letters, digits, spaces, hyphens, and apostrophes, under 40 characters",
+    "when": "The display_name is submitted via the API",
+    "then": "The request is accepted with HTTP 200 and the value is stored and HTML-entity encoded when rendered"
+  },
+  {
+    "given": "A user submits a display_name containing special characters such as '<' or '&'",
+    "when": "The display_name is submitted via the API",
+    "then": "The request is rejected with HTTP 400"
+  },
+  {
+    "given": "A user submits a display_name that is exactly 40 characters long and contains only allowed characters",
+    "when": "The display_name is submitted via the API",
+    "then": "The request is accepted with HTTP 200 and the value is stored and HTML-entity encoded when rendered"
+  },
+  {
+    "given": "A user submits a display_name that is 41 characters long with only allowed characters",
+    "when": "The display_name is submitted via the API",
+    "then": "The request is rejected with HTTP 400"
+  },
+  {
+    "given": "A user has a stored display_name containing an apostrophe and ampersand (e.g., 'O'Reilly & Co')",
+    "when": "The display_name is retrieved and rendered in HTML",
+    "then": "The rendered output contains HTML-encoded entities (e.g., 'O&#39;Reilly &amp; Co')"
+  },
+  {
+    "given": "A user submits a display_name with a script tag (e.g., '<script>alert(1)</script>')",
+    "when": "The display_name is submitted via the API",
+    "then": "The request is rejected with HTTP 400"
+  }
+]

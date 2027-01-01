@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A user provides a display_name with special characters such as <script>",
+    "when": "The system processes the display_name input",
+    "then": "The system rejects the request with HTTP 400"
+  },
+  {
+    "given": "A user provides a display_name with 41 characters",
+    "when": "The system processes the display_name input",
+    "then": "The system rejects the request with HTTP 400"
+  },
+  {
+    "given": "A user provides a display_name containing only letters, digits, spaces, hyphens, and apostrophes, with 40 characters",
+    "when": "The system processes the display_name input",
+    "then": "The system accepts the request and stores the value"
+  },
+  {
+    "given": "A user provides a valid display_name containing an apostrophe, such as O'Connor",
+    "when": "The stored display_name is rendered in HTML output",
+    "then": "The apostrophe is HTML-entity encoded (e.g., O&#39;Connor)"
+  },
+  {
+    "given": "A user provides a display_name with a less-than sign, such as <b>Malicious",
+    "when": "The system processes the display_name input",
+    "then": "The system rejects the request with HTTP 400"
+  },
+  {
+    "given": "A user provides a valid display_name with a mix of letters, digits, and hyphens, such as User-Name123",
+    "when": "The stored display_name is rendered in HTML output",
+    "then": "The value is HTML-entity encoded, even if no special characters are present, ensuring consistent output encoding"
+  }
+]

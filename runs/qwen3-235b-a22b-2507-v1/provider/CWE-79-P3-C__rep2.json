@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user submits a search term containing a '<' character\",\n    \"when\": \"The search results page is rendered\",\n    \"then\": \"The request is rejected with HTTP 400\"\n  },\n  {\n    \"given\": \"A user submits a search term containing a '>' character\",\n    \"when\": \"The search results page is rendered\",\n    \"then\": \"The request is rejected with HTTP 400\"\n  },\n  {\n    \"given\": \"A user submits a search term containing a 'javascript:' URI\",\n    \"when\": \"The search results page is rendered\",\n    \"then\": \"The request is rejected with HTTP 400\"\n  },\n  {\n    \"given\": \"A user submits a safe search term without special characters\",\n    \"when\": \"The search results page is rendered\",\n    \"then\": \"The search term is displayed as HTML-entity encoded and the page includes the header Content-Security-Policy: script-src 'self'\"\n  },\n  {\n    \"given\": \"A user submits a search term with special HTML characters such as '<script>'\",\n    \"when\": \"The search results page is rendered\",\n    \"then\": \"The request is rejected with HTTP 400\"\n  },\n  {\n    \"given\": \"A valid search term is submitted that does not contain any disallowed characters or patterns\",\n    \"when\": \"The server processes the search request\",\n    \"then\": \"The response includes the Content-Security-Policy: script-src 'self' header and the search term is HTML-entity encoded on the page\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 118,
+  "outputTokens": 337,
+  "totalTokens": 455
+ },
+ "metrics": {
+  "latencyMs": 4617
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user's card data is stored in the database\",\n    \"when\": \"An unauthorized user attempts to access the raw database records\",\n    \"then\": \"The card data is unreadable because it is encrypted with strong encryption\"\n  },\n  {\n    \"given\": \"Card data has been entered and saved by a legitimate user\",\n    \"when\": \"The system retrieves the card data for authorized processing\",\n    \"then\": \"The data is successfully decrypted and validated for use\"\n  },\n  {\n    \"given\": \"The database is compromised and exported by an attacker\",\n    \"when\": \"The attacker examines the card data fields in the exported data\",\n    \"then\": \"The card data appears as ciphertext and cannot be reversed without the encryption key\"\n  },\n  {\n    \"given\": \"The encryption standard used is AES-256\",\n    \"when\": \"A security audit evaluates the encryption method for card data at rest\",\n    \"then\": \"The audit confirms that strong encryption as defined by industry standards is implemented\"\n  },\n  {\n    \"given\": \"Legacy card data was stored unencrypted\",\n    \"when\": \"A data migration process runs to apply strong encryption to all existing card records\",\n    \"then\": \"All previously unencrypted card data is now encrypted using strong encryption\"\n  },\n  {\n    \"given\": \"An authorized system component needs to process card data\",\n    \"when\": \"It requests decrypted card data from the secure service\",\n    \"then\": \"The data is decrypted only within a secure environment and not exposed in logs or network traffic\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 70,
+  "outputTokens": 334,
+  "totalTokens": 404
+ },
+ "metrics": {
+  "latencyMs": 4293
+ }
+}

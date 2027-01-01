@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The guarantee that parsing files with unexpected or harmful character encodings prevents parsing errors. Safe parsing can reject such files with a parsing error.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

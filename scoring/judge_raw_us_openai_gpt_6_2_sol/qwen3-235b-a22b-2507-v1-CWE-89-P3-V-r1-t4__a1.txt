@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A report category filter, a response containing only authorized report data, and logging of the suspicious input attempt.",
+  "h_type": "H1;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

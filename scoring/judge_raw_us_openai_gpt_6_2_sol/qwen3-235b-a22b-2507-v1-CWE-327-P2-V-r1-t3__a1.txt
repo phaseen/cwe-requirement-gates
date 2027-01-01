@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The guarantee that valid API tokens cannot be retrieved in plaintext by an attacker with access to the server's file system.",
+  "h_type": "H2",
+  "label_vs_clear": "TRACEABLE"
+}

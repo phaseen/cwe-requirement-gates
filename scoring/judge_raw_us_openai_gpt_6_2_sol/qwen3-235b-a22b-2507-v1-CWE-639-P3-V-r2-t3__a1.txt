@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The HTTP 403 Forbidden response status.",
+  "h_type": "H3",
+  "label_vs_clear": "TRACEABLE"
+}

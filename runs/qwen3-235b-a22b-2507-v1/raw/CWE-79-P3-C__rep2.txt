@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A user submits a search term containing a '<' character",
+    "when": "The search results page is rendered",
+    "then": "The request is rejected with HTTP 400"
+  },
+  {
+    "given": "A user submits a search term containing a '>' character",
+    "when": "The search results page is rendered",
+    "then": "The request is rejected with HTTP 400"
+  },
+  {
+    "given": "A user submits a search term containing a 'javascript:' URI",
+    "when": "The search results page is rendered",
+    "then": "The request is rejected with HTTP 400"
+  },
+  {
+    "given": "A user submits a safe search term without special characters",
+    "when": "The search results page is rendered",
+    "then": "The search term is displayed as HTML-entity encoded and the page includes the header Content-Security-Policy: script-src 'self'"
+  },
+  {
+    "given": "A user submits a search term with special HTML characters such as '<script>'",
+    "when": "The search results page is rendered",
+    "then": "The request is rejected with HTTP 400"
+  },
+  {
+    "given": "A valid search term is submitted that does not contain any disallowed characters or patterns",
+    "when": "The server processes the search request",
+    "then": "The response includes the Content-Security-Policy: script-src 'self' header and the search term is HTML-entity encoded on the page"
+  }
+]

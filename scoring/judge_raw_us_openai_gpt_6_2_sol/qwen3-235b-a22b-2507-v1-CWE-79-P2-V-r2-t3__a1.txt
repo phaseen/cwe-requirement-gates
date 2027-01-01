@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Displaying the submitted name as plain text. The original requirement only prohibits script injection; the clear requirement rejects this input with HTTP 400 and applies HTML encoding only to stored values.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

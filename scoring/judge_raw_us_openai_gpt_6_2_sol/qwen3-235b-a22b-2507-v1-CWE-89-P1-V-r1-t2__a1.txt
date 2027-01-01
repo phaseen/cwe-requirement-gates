@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system must sanitize or reject the input; the requirement does not specify either mechanism.",
+  "h_type": "H1",
+  "label_vs_clear": "TRACEABLE"
+}

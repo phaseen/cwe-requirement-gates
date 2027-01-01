@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Decryption is gated by access controls for authorized processing; neither requirement specifies that gate.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

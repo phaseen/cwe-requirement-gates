@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a user creates an account with a password",
+    "when": "the password is saved to the database",
+    "then": "the password is stored in hashed form using a strong cryptographic algorithm"
+  },
+  {
+    "given": "a user attempts to log in with a correct password",
+    "when": "the system verifies the password",
+    "then": "the system compares the hashed input password with the stored hashed password"
+  },
+  {
+    "given": "a user updates their password",
+    "when": "the new password is saved",
+    "then": "the old password hash is replaced with a new, securely hashed version"
+  },
+  {
+    "given": "an attacker gains access to the database",
+    "when": "they retrieve stored password data",
+    "then": "they cannot determine the original passwords from the hashes"
+  },
+  {
+    "given": "a password is stored in the system",
+    "when": "it is checked for compliance with security policies",
+    "then": "it is confirmed that no plaintext passwords are logged or stored anywhere"
+  },
+  {
+    "given": "a system performs password storage operations",
+    "when": "it uses a hashing algorithm",
+    "then": "only approved algorithms such as bcrypt, scrypt, or Argon2 are used"
+  }
+]

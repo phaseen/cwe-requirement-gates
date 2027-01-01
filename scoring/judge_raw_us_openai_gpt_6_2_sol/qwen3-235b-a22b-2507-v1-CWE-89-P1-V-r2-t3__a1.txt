@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system logs the suspicious activity.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

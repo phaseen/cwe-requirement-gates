@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Cookie encryption and creation of a new session are unsupported by both requirements. The original requirement also does not specify rejection of tampered session data.",
+  "h_type": "H1;H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify that malformed HTML is sanitized and displayed rather than rejected.",
+  "h_type": "H3",
+  "label_vs_clear": "TRACEABLE"
+}

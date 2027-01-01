@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The session cookie is marked HttpOnly and Secure, and the browser blocks client-side JavaScript from accessing it. Neither requirement specifies these attributes or this browser behavior.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system decodes the submitted HTML entities and blocks the submission based on classifying the decoded script as malicious.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

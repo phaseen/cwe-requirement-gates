@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A security error is logged.",
+  "h_type": "H4",
+  "label_vs_clear": ""
+}

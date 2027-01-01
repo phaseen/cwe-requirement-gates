@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The original requirement does not require the reflected URL to be non-clickable. The clear requirement calls for rejecting the query, but the test assumes its term is reflected in the results page.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A user has generated an API token for accessing the service",
+    "when": "The system stores the API token in the database",
+    "then": "The API token is encrypted using strong encryption before being persisted"
+  },
+  {
+    "given": "An API token exists in the system's database",
+    "when": "An administrator accesses the database directly",
+    "then": "The API token is not readable in plaintext"
+  },
+  {
+    "given": "The application server is compromised",
+    "when": "An attacker gains access to the server's file system",
+    "then": "The attacker cannot retrieve valid API tokens in plaintext"
+  },
+  {
+    "given": "API tokens are transmitted from the client to the server",
+    "when": "The tokens are sent over the network",
+    "then": "The tokens are transmitted over encrypted channels (e.g., HTTPS)"
+  },
+  {
+    "given": "An old API token is no longer in use",
+    "when": "The token is deleted from the system",
+    "then": "The token is securely erased and cannot be recovered"
+  },
+  {
+    "given": "API tokens are cached in memory for performance",
+    "when": "The application processes API requests",
+    "then": "Tokens in memory are protected from unauthorized access and cleared promptly after use"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system Base64-decodes the username and detects the decoded SQL injection payload.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

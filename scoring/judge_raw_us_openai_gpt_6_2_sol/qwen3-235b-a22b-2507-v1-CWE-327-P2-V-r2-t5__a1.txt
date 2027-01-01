@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The API token is masked or omitted from all logs.",
+  "h_type": "H4",
+  "label_vs_clear": "TRACEABLE"
+}

@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user has generated an API token for accessing the service\",\n    \"when\": \"The system stores the API token in the database\",\n    \"then\": \"The API token is encrypted using strong encryption before being persisted\"\n  },\n  {\n    \"given\": \"An API token exists in the system's database\",\n    \"when\": \"An administrator accesses the database directly\",\n    \"then\": \"The API token is not readable in plaintext\"\n  },\n  {\n    \"given\": \"The application server is compromised\",\n    \"when\": \"An attacker gains access to the server's file system\",\n    \"then\": \"The attacker cannot retrieve valid API tokens in plaintext\"\n  },\n  {\n    \"given\": \"API tokens are transmitted from the client to the server\",\n    \"when\": \"The tokens are sent over the network\",\n    \"then\": \"The tokens are transmitted over encrypted channels (e.g., HTTPS)\"\n  },\n  {\n    \"given\": \"An old API token is no longer in use\",\n    \"when\": \"The token is deleted from the system\",\n    \"then\": \"The token is securely erased and cannot be recovered\"\n  },\n  {\n    \"given\": \"API tokens are cached in memory for performance\",\n    \"when\": \"The application processes API requests\",\n    \"then\": \"Tokens in memory are protected from unauthorized access and cleared promptly after use\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 65,
+  "outputTokens": 293,
+  "totalTokens": 358
+ },
+ "metrics": {
+  "latencyMs": 4177
+ }
+}

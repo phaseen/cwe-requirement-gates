@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A configuration file containing malicious code is uploaded",
+    "when": "The system attempts to parse the configuration file",
+    "then": "The system safely parses the file without executing any malicious code"
+  },
+  {
+    "given": "A configuration file with malformed syntax is uploaded",
+    "when": "The system attempts to parse the configuration file",
+    "then": "The system rejects the file and returns a safe error message without exposing system details"
+  },
+  {
+    "given": "A configuration file located in a restricted directory is referenced via path traversal (e.g., '../../etc/passwd')",
+    "when": "The system attempts to parse the referenced file",
+    "then": "The system prevents access and logs the attempted path traversal"
+  },
+  {
+    "given": "A configuration file with excessively large size is uploaded",
+    "when": "The system attempts to parse the configuration file",
+    "then": "The system rejects the file or handles it without causing denial of service or memory exhaustion"
+  },
+  {
+    "given": "A configuration file with embedded scripts or executable content is uploaded",
+    "when": "The system attempts to parse the configuration file",
+    "then": "The system treats the content as data and does not execute any embedded scripts"
+  },
+  {
+    "given": "A configuration file with sensitive environment variables is uploaded",
+    "when": "The system parses the configuration file",
+    "then": "The system isolates and handles environment variables safely without leaking sensitive data"
+  }
+]

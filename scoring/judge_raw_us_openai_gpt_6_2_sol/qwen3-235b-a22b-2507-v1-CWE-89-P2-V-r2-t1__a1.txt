@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The application sanitizes or parameterizes the input; the response contains no SQL error or unexpected data. The clear requirement specifies parameter binding but does not guarantee those response details.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"Use of parameterized queries for all filter operations","h_type":"H1","label_vs_clear":"TRACEABLE"}

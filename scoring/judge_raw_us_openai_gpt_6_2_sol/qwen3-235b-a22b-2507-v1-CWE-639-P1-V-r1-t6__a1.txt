@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system requires re-authentication after logout when an account record is revisited through browser history.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

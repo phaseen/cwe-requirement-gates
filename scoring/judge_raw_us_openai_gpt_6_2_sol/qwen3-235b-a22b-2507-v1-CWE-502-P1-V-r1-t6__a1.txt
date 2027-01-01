@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system detects tampering and rejects data on that basis.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

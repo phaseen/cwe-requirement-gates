@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The server validates and sanitizes the input by removing or escaping potentially harmful content. The requirement specifies the outcome, not these mechanisms.",
+  "h_type": "H1",
+  "label_vs_clear": "TRACEABLE"
+}

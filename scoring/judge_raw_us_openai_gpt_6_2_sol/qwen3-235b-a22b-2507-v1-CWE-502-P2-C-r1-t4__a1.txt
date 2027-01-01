@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not make expires_at mandatory or specify that a validly signed cookie missing it must be discarded with HTTP 401.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

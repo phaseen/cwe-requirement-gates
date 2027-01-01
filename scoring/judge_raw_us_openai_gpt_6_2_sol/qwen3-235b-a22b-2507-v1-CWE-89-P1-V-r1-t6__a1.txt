@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system decodes the base64-encoded username input. Neither requirement specifies this decoding step.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

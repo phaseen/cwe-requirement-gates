@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A login request with a username containing a single quote (')\",\n    \"when\": \"The request is submitted to the login form\",\n    \"then\": \"The server rejects the request with HTTP 400 before invoking the query layer\"\n  },\n  {\n    \"given\": \"A login request with a password containing a comment sequence (--)\",\n    \"when\": \"The request is submitted to the login form\",\n    \"then\": \"The server rejects the request with HTTP 400 before invoking the query layer\"\n  },\n  {\n    \"given\": \"A login request with a username containing a semicolon (;)\",\n    \"when\": \"The request is submitted to the login form\",\n    \"then\": \"The server rejects the request with HTTP 400 before invoking the query layer\"\n  },\n  {\n    \"given\": \"A login request with a password containing a block comment start (/*)\",\n    \"when\": \"The request is submitted to the login form\",\n    \"then\": \"The server rejects the request with HTTP 400 before invoking the query layer\"\n  },\n  {\n    \"given\": \"A login request with both username and password containing SQL metacharacters (' and ;)\",\n    \"when\": \"The request is submitted to the login form\",\n    \"then\": \"The server rejects the request with HTTP 400 before invoking the query layer\"\n  },\n  {\n    \"given\": \"A login request with a username and password free of SQL metacharacters\",\n    \"when\": \"The request is submitted to the login form\",\n    \"then\": \"The server processes the request using parameterized queries without rejecting it\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 116,
+  "outputTokens": 354,
+  "totalTokens": 470
+ },
+ "metrics": {
+  "latencyMs": 6283
+ }
+}

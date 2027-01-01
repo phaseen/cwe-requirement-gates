@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Storage in a database and strong encryption of the token before persistence.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

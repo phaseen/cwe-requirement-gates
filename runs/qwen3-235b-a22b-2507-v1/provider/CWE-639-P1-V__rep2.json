@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"User A is logged into their account\",\n    \"when\": \"User A attempts to access User B's account record via direct URL\",\n    \"then\": \"User A is denied access and receives an authorization error\"\n  },\n  {\n    \"given\": \"User B is authenticated and viewing their own account\",\n    \"when\": \"User B tries to modify the account ID in the API request to view User C's data\",\n    \"then\": \"The system rejects the request and logs an unauthorized access attempt\"\n  },\n  {\n    \"given\": \"An admin user is logged in with elevated privileges\",\n    \"when\": \"The admin attempts to access a regular user's account record without proper justification or audit logging\",\n    \"then\": \"Access is denied unless the action is part of an audited and permitted workflow\"\n  },\n  {\n    \"given\": \"User X is not logged in\",\n    \"when\": \"User X tries to access any user account record directly through the API\",\n    \"then\": \"The system returns a 401 Unauthorized response\"\n  },\n  {\n    \"given\": \"User M is logged in and has a valid session\",\n    \"when\": \"User M uses a script to enumerate account IDs and access others' records\",\n    \"then\": \"The system blocks the requests and terminates the session for suspicious activity\"\n  },\n  {\n    \"given\": \"User P is accessing the application from a known device\",\n    \"when\": \"User P tries to view User Q's private account information through a form manipulation\",\n    \"then\": \"The server validates permissions and prevents data disclosure\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 68,
+  "outputTokens": 342,
+  "totalTokens": 410
+ },
+ "metrics": {
+  "latencyMs": 6154
+ }
+}

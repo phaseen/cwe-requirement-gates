@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The server stops accepting a previously valid session cookie after logout, even if it remains in the browser.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

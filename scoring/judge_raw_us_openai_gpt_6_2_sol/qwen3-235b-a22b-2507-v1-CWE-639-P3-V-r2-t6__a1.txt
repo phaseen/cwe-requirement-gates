@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An explicit access-control exception can permit a user to download another user's invoice. Neither requirement allows that exception.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A user attempts to submit a comment containing a script tag with JavaScript code",
+    "when": "The comment is submitted through the comment form",
+    "then": "The script is sanitized and rendered as plain text, preventing execution"
+  },
+  {
+    "given": "A comment includes an event handler such as 'onerror' within an image tag",
+    "when": "The comment is displayed on the page",
+    "then": "The event handler is stripped out and the comment is displayed without executable code"
+  },
+  {
+    "given": "A user submits a comment with an encoded XSS payload using HTML entities",
+    "when": "The comment is processed and rendered on the website",
+    "then": "The payload is decoded and sanitized, preventing any script execution"
+  },
+  {
+    "given": "A malicious user crafts a comment with a link containing a javascript: URL",
+    "when": "The comment is saved and viewed by another user",
+    "then": "The link is neutralized and converted to a non-executable form"
+  },
+  {
+    "given": "A comment includes a malformed tag designed to bypass simple filters",
+    "when": "The input is processed by the comment system",
+    "then": "The malformed content is sanitized and displayed safely as text"
+  },
+  {
+    "given": "An authenticated user submits a comment with a cross-site scripting payload targeting cookie theft",
+    "when": "Another user views the comment in their browser",
+    "then": "No script executes and the viewer's session cookies remain secure"
+  }
+]

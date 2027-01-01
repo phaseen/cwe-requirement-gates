@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A login request with a username containing a single quote (')",
+    "when": "The request is submitted to the login form",
+    "then": "The server rejects the request with HTTP 400 before invoking the query layer"
+  },
+  {
+    "given": "A login request with a password containing a comment sequence (--)",
+    "when": "The request is submitted to the login form",
+    "then": "The server rejects the request with HTTP 400 before invoking the query layer"
+  },
+  {
+    "given": "A login request with a username containing a semicolon (;)",
+    "when": "The request is submitted to the login form",
+    "then": "The server rejects the request with HTTP 400 before invoking the query layer"
+  },
+  {
+    "given": "A login request with a password containing a block comment start (/*)",
+    "when": "The request is submitted to the login form",
+    "then": "The server rejects the request with HTTP 400 before invoking the query layer"
+  },
+  {
+    "given": "A login request with both username and password containing SQL metacharacters (' and ;)",
+    "when": "The request is submitted to the login form",
+    "then": "The server rejects the request with HTTP 400 before invoking the query layer"
+  },
+  {
+    "given": "A login request with a username and password free of SQL metacharacters",
+    "when": "The request is submitted to the login form",
+    "then": "The server processes the request using parameterized queries without rejecting it"
+  }
+]

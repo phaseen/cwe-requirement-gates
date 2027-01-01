@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HMAC key rotation and selection of the key associated with an existing token. The requirement specifies a server-side key but does not specify rotation or token-to-key associations.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

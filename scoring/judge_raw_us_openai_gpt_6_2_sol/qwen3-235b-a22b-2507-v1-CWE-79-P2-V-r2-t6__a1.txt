@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A user list page that displays profile names, and the claim that the injected name is rendered as plain text rather than rejected or otherwise handled safely.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

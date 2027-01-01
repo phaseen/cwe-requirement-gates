@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test requires the submitted profile name to be stored without executable code. The original requirement does not specify how names are stored, and the clear requirement requires rejecting this input rather than storing it.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

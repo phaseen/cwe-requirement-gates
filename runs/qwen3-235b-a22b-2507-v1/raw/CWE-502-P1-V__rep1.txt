@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a user attempts to import data containing malicious code",
+    "when": "the system deserializes the imported data",
+    "then": "the system safely handles the data without executing any malicious code"
+  },
+  {
+    "given": "a data file with an unsupported or unexpected format is imported",
+    "when": "the system attempts to deserialize the data",
+    "then": "the system rejects the import and logs the error without crashing"
+  },
+  {
+    "given": "imported data includes deeply nested structures intended to cause a stack overflow",
+    "when": "the system processes the data during deserialization",
+    "then": "the system limits nesting depth and safely terminates processing"
+  },
+  {
+    "given": "an attacker sends serialized data exploiting known deserialization vulnerabilities",
+    "when": "the system receives and attempts to deserialize the data",
+    "then": "the system uses safe deserialization practices to prevent exploitation"
+  },
+  {
+    "given": "imported data exceeds a predefined size limit",
+    "when": "the system begins deserialization",
+    "then": "the system aborts the operation and reports a size violation"
+  },
+  {
+    "given": "data is imported from an untrusted source with tampered content",
+    "when": "the system validates and deserializes the data",
+    "then": "the system detects tampering and rejects the data"
+  }
+]

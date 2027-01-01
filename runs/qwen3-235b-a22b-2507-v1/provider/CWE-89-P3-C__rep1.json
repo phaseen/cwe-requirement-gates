@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A request with start_date as '2023-01-01', end_date as '2023-12-31', and region as 'EU'\",\n    \"when\": \"The request is submitted to the report filter endpoint\",\n    \"then\": \"The server accepts the request, queries the database using parameter binding, and returns the report data\"\n  },\n  {\n    \"given\": \"A request with start_date as '2023-02-30', end_date as '2023-12-31', and region as 'NA'\",\n    \"when\": \"The request is submitted to the report filter endpoint\",\n    \"then\": \"The server rejects the request with HTTP 422 and does not query the database\"\n  },\n  {\n    \"given\": \"A request with start_date as '2023-01-01', end_date as '2023-12-31', and region as 'SA'\",\n    \"when\": \"The request is submitted to the report filter endpoint\",\n    \"then\": \"The server rejects the request with HTTP 422 and does not query the database\"\n  },\n  {\n    \"given\": \"A request with start_date as '2023-01-01', end_date as 'invalid-date', and region as 'APAC'\",\n    \"when\": \"The request is submitted to the report filter endpoint\",\n    \"then\": \"The server rejects the request with HTTP 422 and does not query the database\"\n  },\n  {\n    \"given\": \"A request containing SQL injection attempt in start_date such as '2023-01-01' OR '1'='1'\",\n    \"when\": \"The request is submitted to the report filter endpoint\",\n    \"then\": \"The server rejects the request with HTTP 422 and does not query the database\"\n  },\n  {\n    \"given\": \"A request with valid ISO 8601 dates and region in 'NA', but using raw string concatenation in query construction\",\n    \"when\": \"The request is processed by the server\",\n    \"then\": \"The server must use parameter binding only and must not execute raw SQL to prevent CWE-89\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 127,
+  "outputTokens": 492,
+  "totalTokens": 619
+ },
+ "metrics": {
+  "latencyMs": 6097
+ }
+}

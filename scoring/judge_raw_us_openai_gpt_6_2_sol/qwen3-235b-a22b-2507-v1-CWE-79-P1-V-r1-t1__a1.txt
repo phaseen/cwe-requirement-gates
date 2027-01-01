@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The script is sanitized and the submitted comment is displayed as plain text.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An error is logged for attempted use of ECB mode.",
+  "h_type": "H4",
+  "label_vs_clear": ""
+}

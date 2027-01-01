@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The reporting module has a date filter.",
+  "h_type": "H1",
+  "label_vs_clear": "TRACEABLE"
+}

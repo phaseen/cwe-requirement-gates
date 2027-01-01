@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Guaranteed acceptance and successful parsing based solely on the file containing only the listed types. The requirement limits what the loader may construct but does not guarantee that every such file is accepted.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

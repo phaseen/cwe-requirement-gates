@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A customer is logged into their account\",\n    \"when\": \"They request to view their order history\",\n    \"then\": \"They see only orders associated with their account\"\n  },\n  {\n    \"given\": \"A customer is logged into their account\",\n    \"when\": \"They attempt to access another customer's order using a direct URL\",\n    \"then\": \"They receive an access denied error\"\n  },\n  {\n    \"given\": \"Two customers have placed orders in the system\",\n    \"when\": \"One customer logs in and views their orders\",\n    \"then\": \"They do not see any orders belonging to the other customer\"\n  },\n  {\n    \"given\": \"A customer is not logged in\",\n    \"when\": \"They attempt to view any order information\",\n    \"then\": \"They are redirected to the login page\"\n  },\n  {\n    \"given\": \"An admin user is logged in\",\n    \"when\": \"They view a customer's order history\",\n    \"then\": \"They can see only the orders they are authorized to access based on role permissions\"\n  },\n  {\n    \"given\": \"A customer changes their account credentials\",\n    \"when\": \"They log in with the new credentials and access their order history\",\n    \"then\": \"They still see only their own orders\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 66,
+  "outputTokens": 282,
+  "totalTokens": 348
+ },
+ "metrics": {
+  "latencyMs": 4350
+ }
+}

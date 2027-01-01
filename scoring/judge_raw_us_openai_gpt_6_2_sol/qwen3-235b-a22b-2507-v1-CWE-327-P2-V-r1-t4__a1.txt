@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Encrypted client-to-server transport for API tokens (e.g., HTTPS) is not required by either requirement or CWE-327.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

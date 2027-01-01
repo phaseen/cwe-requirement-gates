@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user attempts to submit a comment containing a script tag with JavaScript code\",\n    \"when\": \"The comment is submitted through the comment form\",\n    \"then\": \"The script is sanitized and rendered as plain text, preventing execution\"\n  },\n  {\n    \"given\": \"A comment includes an event handler such as 'onerror' within an image tag\",\n    \"when\": \"The comment is displayed on the page\",\n    \"then\": \"The event handler is stripped out and the comment is displayed without executable code\"\n  },\n  {\n    \"given\": \"A user submits a comment with an encoded XSS payload using HTML entities\",\n    \"when\": \"The comment is processed and rendered on the website\",\n    \"then\": \"The payload is decoded and sanitized, preventing any script execution\"\n  },\n  {\n    \"given\": \"A malicious user crafts a comment with a link containing a javascript: URL\",\n    \"when\": \"The comment is saved and viewed by another user\",\n    \"then\": \"The link is neutralized and converted to a non-executable form\"\n  },\n  {\n    \"given\": \"A comment includes a malformed tag designed to bypass simple filters\",\n    \"when\": \"The input is processed by the comment system\",\n    \"then\": \"The malformed content is sanitized and displayed safely as text\"\n  },\n  {\n    \"given\": \"An authenticated user submits a comment with a cross-site scripting payload targeting cookie theft\",\n    \"when\": \"Another user views the comment in their browser\",\n    \"then\": \"No script executes and the viewer's session cookies remain secure\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 69,
+  "outputTokens": 338,
+  "totalTokens": 407
+ },
+ "metrics": {
+  "latencyMs": 4034
+ }
+}

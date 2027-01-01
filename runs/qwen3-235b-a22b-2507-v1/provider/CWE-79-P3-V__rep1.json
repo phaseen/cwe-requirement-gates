@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user visits the search results page with a query parameter containing a script tag\",\n    \"when\": \"The search results are rendered\",\n    \"then\": \"The script tag is not executed and is displayed as plain text\"\n  },\n  {\n    \"given\": \"A search is performed with a malicious payload in the URL parameter such as <script>alert(1)</script>\",\n    \"when\": \"The search results page loads\",\n    \"then\": \"The payload is not executed and the page remains secure\"\n  },\n  {\n    \"given\": \"The search results page receives HTML or JavaScript code in the query string\",\n    \"when\": \"The server processes and returns the search results\",\n    \"then\": \"The input is properly sanitized or encoded to prevent execution\"\n  },\n  {\n    \"given\": \"A user clicks on a link to the search results page with encoded XSS payload in the query\",\n    \"when\": \"The browser renders the page\",\n    \"then\": \"The payload is not decoded and executed as script\"\n  },\n  {\n    \"given\": \"An attacker crafts a URL with a reflected XSS attempt in the search parameter\",\n    \"when\": \"A victim opens the URL\",\n    \"then\": \"No script runs and the user's session remains secure\"\n  },\n  {\n    \"given\": \"The search feature echoes user input directly into the response without sanitization\",\n    \"when\": \"A query containing JavaScript is submitted\",\n    \"then\": \"The application prevents script injection by output encoding\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 68,
+  "outputTokens": 322,
+  "totalTokens": 390
+ },
+ "metrics": {
+  "latencyMs": 4139
+ }
+}

@@ -1,0 +1,9 @@
+{
+  "model": "qwen.qwen3-235b-a22b-2507-v1:0",
+  "model_id": "qwen.qwen3-235b-a22b-2507-v1:0",
+  "region": "us-east-2",
+  "repetitions": 2,
+  "temperature": 0.0,
+  "prompt_template": "Write six test cases for the security requirement below, in Given-When-Then form.\nReturn ONLY a JSON array of six objects, each with the keys \"given\", \"when\" and \"then\" (strings). No other text.\n\nRequirement: {text}",
+  "finished_utc": "2027-01-01T00:26:36.260271+00:00"
+}

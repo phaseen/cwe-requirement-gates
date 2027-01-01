@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"The deserialization request contains a payload of class OrderDTO\",\n    \"when\": \"The system processes the deserialization request\",\n    \"then\": \"The system successfully deserializes the payload and returns HTTP 200\"\n  },\n  {\n    \"given\": \"The deserialization request contains a payload of class LineItemDTO\",\n    \"when\": \"The system processes the deserialization request\",\n    \"then\": \"The system successfully deserializes the payload and returns HTTP 200\"\n  },\n  {\n    \"given\": \"The deserialization request contains a payload of class UserDTO, which is not in the allow-list\",\n    \"when\": \"The system processes the deserialization request\",\n    \"then\": \"The system raises InvalidClassException and returns HTTP 422\"\n  },\n  {\n    \"given\": \"The deserialization request contains a payload of class java.lang.Runtime, which is not in the allow-list\",\n    \"when\": \"The system processes the deserialization request\",\n    \"then\": \"The system raises InvalidClassException and returns HTTP 422\"\n  },\n  {\n    \"given\": \"The deserialization request contains a nested object with an inner class PaymentDTO, not in the allow-list\",\n    \"when\": \"The system processes the deserialization request\",\n    \"then\": \"The system raises InvalidClassException and returns HTTP 422\"\n  },\n  {\n    \"given\": \"The deserialization request is empty or contains no class identifier\",\n    \"when\": \"The system processes the deserialization request\",\n    \"then\": \"The system raises InvalidClassException and returns HTTP 422\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 99,
+  "outputTokens": 352,
+  "totalTokens": 451
+ },
+ "metrics": {
+  "latencyMs": 5095
+ }
+}

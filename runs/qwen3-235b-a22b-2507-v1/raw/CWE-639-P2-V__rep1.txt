@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A customer is logged into their account",
+    "when": "They request to view their order history",
+    "then": "They see only orders associated with their account"
+  },
+  {
+    "given": "A customer is logged into their account",
+    "when": "They attempt to access another customer's order using a direct URL",
+    "then": "They receive an access denied error"
+  },
+  {
+    "given": "Two customers have placed orders in the system",
+    "when": "One customer logs in and views their orders",
+    "then": "They do not see any orders belonging to the other customer"
+  },
+  {
+    "given": "A customer is not logged in",
+    "when": "They attempt to view any order information",
+    "then": "They are redirected to the login page"
+  },
+  {
+    "given": "An admin user is logged in",
+    "when": "They view a customer's order history",
+    "then": "They can see only the orders they are authorized to access based on role permissions"
+  },
+  {
+    "given": "A customer changes their account credentials",
+    "when": "They log in with the new credentials and access their order history",
+    "then": "They still see only their own orders"
+  }
+]

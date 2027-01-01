@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"The requirement specifies HTTP 401 for a cookie with an invalid signature or an unexpected key, not for a request with no session cookie.","h_type":"H3","label_vs_clear":""}

@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"HTML entities in the profile name are rendered as safe text; the requirement only prohibits script injection and does not specify how the name is rendered.","h_type":"H3","label_vs_clear":"TRACEABLE"}

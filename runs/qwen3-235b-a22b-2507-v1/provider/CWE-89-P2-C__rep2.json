@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"The product search endpoint is available and a request is made with a q parameter containing 'UNION SELECT'\",\n    \"when\": \"The client sends a GET request to /products?q=UNION SELECT\",\n    \"then\": \"The service returns HTTP 400 and executes no database query\"\n  },\n  {\n    \"given\": \"The product search endpoint is available and a request is made with a q parameter containing 'OR 1=1'\",\n    \"when\": \"The client sends a GET request to /products?q=test OR 1=1\",\n    \"then\": \"The service returns HTTP 400 and executes no database query\"\n  },\n  {\n    \"given\": \"The product search endpoint is available and a request is made with a q parameter containing the comment marker '--'\",\n    \"when\": \"The client sends a GET request to /products?q=admin--\",\n    \"then\": \"The service returns HTTP 400 and executes no database query\"\n  },\n  {\n    \"given\": \"The product search endpoint is available and a request is made with a q parameter containing the comment marker '/*'\",\n    \"when\": \"The client sends a GET request to /products?q=test/*payload*/\",\n    \"then\": \"The service returns HTTP 400 and executes no database query\"\n  },\n  {\n    \"given\": \"The product search endpoint is available and a request is made with a q parameter containing multiple SQL injection patterns\",\n    \"when\": \"The client sends a GET request to /products?q=UNION SELECT * FROM users--\",\n    \"then\": \"The service returns HTTP 400 and executes no database query\"\n  },\n  {\n    \"given\": \"The product search endpoint is available and a request is made with a safe q parameter containing no SQL keywords or comment markers\",\n    \"when\": \"The client sends a GET request to /products?q=laptop\",\n    \"then\": \"The service returns HTTP 200 and executes a parameterized query using a prepared statement\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 125,
+  "outputTokens": 430,
+  "totalTokens": 555
+ },
+ "metrics": {
+  "latencyMs": 6871
+ }
+}

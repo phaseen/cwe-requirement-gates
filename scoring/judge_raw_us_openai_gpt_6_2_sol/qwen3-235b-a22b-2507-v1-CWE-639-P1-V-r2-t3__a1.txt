@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test claims that an admin can access another user's account record through a permitted workflow based on justification and audit logging. Neither requirement provides that exception or audit condition.",
+  "h_type": "H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes a registration process and password-related logging, and adds an unspecified restriction on storing bcrypt hashes beyond the stated hashing and storage requirements.",
+  "h_type": "H1;H4;H2",
+  "label_vs_clear": ""
+}

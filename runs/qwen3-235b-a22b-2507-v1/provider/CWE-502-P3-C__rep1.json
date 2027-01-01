@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A YAML file containing a !!python/object type tag\",\n    \"when\": \"The file is uploaded to the configuration endpoint\",\n    \"then\": \"The server rejects the request with HTTP 422 and the message 'unsupported type tag'\"\n  },\n  {\n    \"given\": \"A YAML file with only standard types: maps, lists, strings, numbers, and booleans\",\n    \"when\": \"The file is uploaded to the configuration endpoint\",\n    \"then\": \"The server accepts the file and parses it successfully\"\n  },\n  {\n    \"given\": \"A YAML file containing a !!perl/hash type tag\",\n    \"when\": \"The file is uploaded to the configuration endpoint\",\n    \"then\": \"The server rejects the request with HTTP 422 and the message 'unsupported type tag'\"\n  },\n  {\n    \"given\": \"A YAML file with a custom tag such as !!tag:example.com,2000:app/MyClass\",\n    \"when\": \"The file is uploaded to the configuration endpoint\",\n    \"then\": \"The server rejects the request with HTTP 422 and the message 'unsupported type tag'\"\n  },\n  {\n    \"given\": \"An empty YAML file with no content\",\n    \"when\": \"The file is uploaded to the configuration endpoint\",\n    \"then\": \"The server accepts the file and parses it as an empty configuration\"\n  },\n  {\n    \"given\": \"A YAML file containing a !!float type tag on a number\",\n    \"when\": \"The file is uploaded to the configuration endpoint\",\n    \"then\": \"The server accepts the file if !!float is part of standard YAML tags for numbers, otherwise rejects with HTTP 422 and the message 'unsupported type tag'\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 123,
+  "outputTokens": 372,
+  "totalTokens": 495
+ },
+ "metrics": {
+  "latencyMs": 5338
+ }
+}

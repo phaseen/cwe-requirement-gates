@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The SVG tag is displayed as plain text; the requirement only prohibits script injection and does not require the payload to be displayed.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

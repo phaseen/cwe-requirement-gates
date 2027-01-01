@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A request with a session cookie that has an invalid HMAC-SHA256 signature\",\n    \"when\": \"The server receives the request and attempts to verify the cookie's signature\",\n    \"then\": \"The server discards the cookie and returns HTTP 401 Unauthorized\"\n  },\n  {\n    \"given\": \"A request with a session cookie containing a valid HMAC-SHA256 signature but an additional key 'admin=true'\",\n    \"when\": \"The server receives the request and validates the cookie contents\",\n    \"then\": \"The server discards the cookie and returns HTTP 401 Unauthorized\"\n  },\n  {\n    \"given\": \"A request with a session cookie containing only the allowed keys: user_id, roles, and expires_at, with a valid HMAC-SHA256 signature\",\n    \"when\": \"The server receives the request and verifies the signature and structure\",\n    \"then\": \"The server accepts the cookie and processes the request as authenticated\"\n  },\n  {\n    \"given\": \"A request with a session cookie missing the 'expires_at' key but containing 'user_id' and 'roles' with a valid signature\",\n    \"when\": \"The server receives the request and checks the required keys\",\n    \"then\": \"The server discards the cookie and returns HTTP 401 Unauthorized\"\n  },\n  {\n    \"given\": \"A request with a session cookie that has been tampered with, altering the user_id after signature\",\n    \"when\": \"The server attempts to verify the HMAC-SHA256 signature\",\n    \"then\": \"The server detects signature mismatch, discards the cookie, and returns HTTP 401 Unauthorized\"\n  },\n  {\n    \"given\": \"A request without any session cookie\",\n    \"when\": \"The server processes the request\",\n    \"then\": \"The server treats the request as unauthenticated and returns HTTP 401 Unauthorized\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 122,
+  "outputTokens": 408,
+  "totalTokens": 530
+ },
+ "metrics": {
+  "latencyMs": 4641
+ }
+}

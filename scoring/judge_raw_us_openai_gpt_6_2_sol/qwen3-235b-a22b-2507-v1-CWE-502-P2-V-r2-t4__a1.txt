@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The server rejects the session whenever the cookie contains malformed data or unexpected data types.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

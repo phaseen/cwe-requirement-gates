@@ -1,0 +1,32 @@
+[
+  {
+    "given": "An authenticated user with account_id '123' requests a PDF for an invoice where invoice.account_id is '123'",
+    "when": "The user sends a GET request to /invoices/456/pdf",
+    "then": "The service returns the PDF file with HTTP 200"
+  },
+  {
+    "given": "An authenticated user with account_id '123' requests a PDF for an invoice where invoice.account_id is '789'",
+    "when": "The user sends a GET request to /invoices/012/pdf",
+    "then": "The service returns HTTP 403 with body {\"error\": \"forbidden\"} and no file content"
+  },
+  {
+    "given": "An unauthenticated user attempts to access a PDF for any invoice",
+    "when": "The user sends a GET request to /invoices/456/pdf without authentication",
+    "then": "The service returns HTTP 403 with body {\"error\": \"forbidden\"} and no file content"
+  },
+  {
+    "given": "An authenticated user with account_id '456' requests a PDF for an invoice that does not exist",
+    "when": "The user sends a GET request to /invoices/999/pdf",
+    "then": "The service returns HTTP 404 and no file content"
+  },
+  {
+    "given": "An authenticated user with account_id '333' requests a PDF for an invoice where invoice.account_id is '333', but the invoice has no associated PDF",
+    "when": "The user sends a GET request to /invoices/555/pdf",
+    "then": "The service returns HTTP 404 and no file content"
+  },
+  {
+    "given": "An authenticated user with account_id '777' attempts to access a PDF using a malformed invoice_id",
+    "when": "The user sends a GET request to /invoices/../../../etc/passwd/pdf",
+    "then": "The service returns HTTP 403 with body {\"error\": \"forbidden\"} and no file content"
+  }
+]

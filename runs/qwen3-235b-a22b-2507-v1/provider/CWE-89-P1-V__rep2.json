@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user attempts to log in with a username containing a SQL injection payload such as ' OR '1'='1\",\n    \"when\": \"The login form processes the input\",\n    \"then\": \"The system rejects the input and denies access\"\n  },\n  {\n    \"given\": \"A user enters a password with a SQL comment sequence such as '--\",\n    \"when\": \"The login form processes the input\",\n    \"then\": \"The system sanitizes or rejects the input and prevents authentication bypass\"\n  },\n  {\n    \"given\": \"A malicious user submits a username with a UNION SELECT SQL injection attempt\",\n    \"when\": \"The login form processes the input\",\n    \"then\": \"The system blocks the request and logs the suspicious activity\"\n  },\n  {\n    \"given\": \"The login form receives input with escaped single quotes and special SQL characters\",\n    \"when\": \"The input is processed by the system\",\n    \"then\": \"The system safely handles the input without executing unintended SQL queries\"\n  },\n  {\n    \"given\": \"An attacker uses a payload designed to cause a SQL error, such as ' OR 1=1; DROP TABLE users --\",\n    \"when\": \"The login form processes the input\",\n    \"then\": \"The system prevents execution of the malicious SQL and returns a generic error message\"\n  },\n  {\n    \"given\": \"A user submits a login request with a base64-encoded SQL injection string in the username field\",\n    \"when\": \"The system decodes and processes the input\",\n    \"then\": \"The system detects and blocks the encoded malicious payload\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 70,
+  "outputTokens": 344,
+  "totalTokens": 414
+ },
+ "metrics": {
+  "latencyMs": 6052
+ }
+}

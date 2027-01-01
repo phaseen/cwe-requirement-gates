@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Debug logging of user authentication data on login attempts.",
+  "h_type": "H4",
+  "label_vs_clear": ""
+}

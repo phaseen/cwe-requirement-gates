@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Returning HTTP 401 for a request with no session cookie. The requirement specifies HTTP 401 for a cookie with an invalid signature or an unexpected key, not for an absent cookie.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A redirect to login or an HTTP 401 Unauthorized response.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Secure erasure on deletion, guaranteeing that the deleted token cannot be recovered.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

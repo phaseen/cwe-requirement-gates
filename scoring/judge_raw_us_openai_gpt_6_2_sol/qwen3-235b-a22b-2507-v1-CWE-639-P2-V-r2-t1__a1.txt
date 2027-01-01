@@ -1,0 +1,6 @@
+{
+  "label": "TRACEABLE",
+  "unsupported_element": "Against the clear requirement, the test assumes an order-history view that lists only the customer's orders; the requirement specifies only a single-order lookup.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

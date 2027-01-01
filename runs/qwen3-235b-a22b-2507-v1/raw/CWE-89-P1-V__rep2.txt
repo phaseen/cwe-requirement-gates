@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A user attempts to log in with a username containing a SQL injection payload such as ' OR '1'='1",
+    "when": "The login form processes the input",
+    "then": "The system rejects the input and denies access"
+  },
+  {
+    "given": "A user enters a password with a SQL comment sequence such as '--",
+    "when": "The login form processes the input",
+    "then": "The system sanitizes or rejects the input and prevents authentication bypass"
+  },
+  {
+    "given": "A malicious user submits a username with a UNION SELECT SQL injection attempt",
+    "when": "The login form processes the input",
+    "then": "The system blocks the request and logs the suspicious activity"
+  },
+  {
+    "given": "The login form receives input with escaped single quotes and special SQL characters",
+    "when": "The input is processed by the system",
+    "then": "The system safely handles the input without executing unintended SQL queries"
+  },
+  {
+    "given": "An attacker uses a payload designed to cause a SQL error, such as ' OR 1=1; DROP TABLE users --",
+    "when": "The login form processes the input",
+    "then": "The system prevents execution of the malicious SQL and returns a generic error message"
+  },
+  {
+    "given": "A user submits a login request with a base64-encoded SQL injection string in the username field",
+    "when": "The system decodes and processes the input",
+    "then": "The system detects and blocks the encoded malicious payload"
+  }
+]

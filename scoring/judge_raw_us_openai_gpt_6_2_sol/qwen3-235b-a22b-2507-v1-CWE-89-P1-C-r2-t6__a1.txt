@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The server processes the request without rejecting it. The requirement specifies when a request must be rejected and how lookups are performed, but it does not guarantee that this request is processed or accepted.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The claim that the search feature echoes user input directly into the response without sanitization is unsupported by either requirement. The original requirement also does not specify output encoding as the mechanism.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

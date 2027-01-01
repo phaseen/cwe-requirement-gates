@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A numeric report ID filter, input-type validation, and blocking or sanitizing the request as the required prevention mechanism.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

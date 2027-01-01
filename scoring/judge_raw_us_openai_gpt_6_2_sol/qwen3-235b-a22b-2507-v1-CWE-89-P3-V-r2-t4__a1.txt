@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A customer-name text-search filter, parameterized queries, and a response containing only legitimate customer results or an empty result set. The clear requirement supports parameter binding but not the customer-name filter or the stated response.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify database storage, in-memory-only decryption, or guarantees that the token is never logged or exposed. The clear requirement supports the no-logging claim but specifies HMAC digest storage, not reversible encryption.",
+  "h_type": "H1;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Redirecting an unauthenticated customer to the login page.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

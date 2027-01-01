@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Error logging is not specified. The clear requirement also does not specify rejection based on file format; it specifies rejection based on the class being deserialized.",
+  "h_type": "H4;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

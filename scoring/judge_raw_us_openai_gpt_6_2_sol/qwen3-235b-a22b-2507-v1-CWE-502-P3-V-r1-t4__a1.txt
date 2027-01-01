@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A maximum allowed file size and a requirement to reject oversized files without crashing or leaking memory.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

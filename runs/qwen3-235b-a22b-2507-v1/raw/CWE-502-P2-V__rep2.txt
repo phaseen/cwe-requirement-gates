@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A user's session data is stored in an encrypted cookie",
+    "when": "The cookie is modified by the user before being sent back to the server",
+    "then": "The server rejects the session data and invalidates the session"
+  },
+  {
+    "given": "A user accesses the application with a valid session cookie",
+    "when": "The session cookie is expired",
+    "then": "The server refuses to restore the session and prompts the user to log in"
+  },
+  {
+    "given": "An attacker intercepts a session cookie from a previous user session",
+    "when": "The attacker attempts to replay the cookie to gain access",
+    "then": "The server detects the invalid or reused session and blocks the request"
+  },
+  {
+    "given": "Session data is serialized and stored in a cookie",
+    "when": "The cookie contains malformed or unexpected data types",
+    "then": "The server safely handles the deserialization and rejects the session"
+  },
+  {
+    "given": "A user logs out of the application",
+    "when": "The session cookie remains in the browser",
+    "then": "The server no longer accepts the cookie for session restoration"
+  },
+  {
+    "given": "A session cookie is marked as HttpOnly and Secure",
+    "when": "A script attempts to access the cookie via client-side JavaScript",
+    "then": "The browser prevents access to the cookie, protecting it from XSS attacks"
+  }
+]

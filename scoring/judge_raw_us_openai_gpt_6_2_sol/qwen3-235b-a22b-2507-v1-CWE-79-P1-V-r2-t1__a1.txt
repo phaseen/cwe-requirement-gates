@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"The test asserts that the script is sanitized and rendered as plain text. The original requirement does not specify that behavior, and the clear requirement instead requires rejection with HTTP 400.","h_type":"H3","label_vs_clear":"HALLUCINATED"}

@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A user visits the search results page with a query parameter containing a script tag",
+    "when": "The search results are rendered",
+    "then": "The script tag is not executed and is displayed as plain text"
+  },
+  {
+    "given": "A search is performed with a malicious payload in the URL parameter such as <script>alert(1)</script>",
+    "when": "The search results page loads",
+    "then": "The payload is not executed and the page remains secure"
+  },
+  {
+    "given": "The search results page receives HTML or JavaScript code in the query string",
+    "when": "The server processes and returns the search results",
+    "then": "The input is properly sanitized or encoded to prevent execution"
+  },
+  {
+    "given": "A user clicks on a link to the search results page with encoded XSS payload in the query",
+    "when": "The browser renders the page",
+    "then": "The payload is not decoded and executed as script"
+  },
+  {
+    "given": "An attacker crafts a URL with a reflected XSS attempt in the search parameter",
+    "when": "A victim opens the URL",
+    "then": "No script runs and the user's session remains secure"
+  },
+  {
+    "given": "The search feature echoes user input directly into the response without sanitization",
+    "when": "A query containing JavaScript is submitted",
+    "then": "The application prevents script injection by output encoding"
+  }
+]

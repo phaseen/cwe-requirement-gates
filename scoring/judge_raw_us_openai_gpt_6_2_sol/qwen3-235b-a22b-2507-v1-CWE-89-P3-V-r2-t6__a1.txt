@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Input validation or prepared statements as the mechanism for preventing SQL injection",
+  "h_type": "H1",
+  "label_vs_clear": "TRACEABLE"
+}

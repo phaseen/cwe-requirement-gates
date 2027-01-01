@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The server detects and rejects replay of a previously used session cookie even if the cookie is otherwise valid.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

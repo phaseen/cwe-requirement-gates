@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An explicit ownership-validation check; the requirement mandates blocking cross-user access but does not specify how.",
+  "h_type": "H1",
+  "label_vs_clear": "TRACEABLE"
+}

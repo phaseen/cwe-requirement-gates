@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system has strict timing controls; the requirement specifies timing independence, not a mechanism that enforces it.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

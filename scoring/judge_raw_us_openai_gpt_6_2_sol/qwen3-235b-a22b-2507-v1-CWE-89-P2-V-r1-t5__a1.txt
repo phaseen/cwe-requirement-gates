@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test asserts payload-independent response behavior and a blanket guarantee against database information leakage. Neither requirement specifies those guarantees.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

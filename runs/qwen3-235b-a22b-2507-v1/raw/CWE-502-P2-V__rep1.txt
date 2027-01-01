@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A user's session data is stored in an encrypted cookie",
+    "when": "The user presents a modified cookie with tampered session data",
+    "then": "The system rejects the session data and creates a new session"
+  },
+  {
+    "given": "A user's session cookie contains valid, unexpired session data",
+    "when": "The system attempts to restore the session from the cookie",
+    "then": "The session data is decrypted and validated before use"
+  },
+  {
+    "given": "A user's session cookie has expired",
+    "when": "The user sends the expired cookie in a request",
+    "then": "The system invalidates the session and prompts re-authentication"
+  },
+  {
+    "given": "An attacker intercepts a session cookie over an insecure channel",
+    "when": "The attacker attempts to replay the cookie to gain access",
+    "then": "The system detects the invalid origin or replay and blocks the request"
+  },
+  {
+    "given": "A session cookie includes sensitive user data in plaintext",
+    "when": "The system processes the cookie for session restoration",
+    "then": "The system refuses to restore the session and logs a security warning"
+  },
+  {
+    "given": "A user logs out of the application",
+    "when": "The session cookie is still present and used in a subsequent request",
+    "then": "The system recognizes the invalidated session and denies access"
+  }
+]

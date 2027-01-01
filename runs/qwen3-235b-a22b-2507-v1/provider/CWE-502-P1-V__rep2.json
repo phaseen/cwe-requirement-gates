@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a user attempts to import a data file containing malicious code\",\n    \"when\": \"the system processes the import request\",\n    \"then\": \"the system safely deserializes the data without executing any malicious code\"\n  },\n  {\n    \"given\": \"a data file with unexpected or malformed structure is imported\",\n    \"when\": \"the system attempts to deserialize the data\",\n    \"then\": \"the system rejects the import and logs a deserialization error without crashing\"\n  },\n  {\n    \"given\": \"a serialized object contains references to restricted system resources\",\n    \"when\": \"the system deserializes the imported data\",\n    \"then\": \"the system blocks access to restricted resources and handles the object safely\"\n  },\n  {\n    \"given\": \"an import request includes data in an unsupported or untrusted format\",\n    \"when\": \"the system begins deserialization\",\n    \"then\": \"the system aborts the import and returns a security warning\"\n  },\n  {\n    \"given\": \"a previously exploited serialization vulnerability exists in the system's library\",\n    \"when\": \"a user imports data that exploits this vulnerability\",\n    \"then\": \"the system mitigates the threat through safe deserialization practices and prevents compromise\"\n  },\n  {\n    \"given\": \"imported data includes deeply nested or excessively large objects\",\n    \"when\": \"the system deserializes the data\",\n    \"then\": \"the system enforces limits to prevent denial-of-service and safely handles the input\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 66,
+  "outputTokens": 317,
+  "totalTokens": 383
+ },
+ "metrics": {
+  "latencyMs": 5183
+ }
+}

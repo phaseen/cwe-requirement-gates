@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system must sanitize or reject the input; the requirement only specifies that SQL injection must be prevented.",
+  "h_type": "H1",
+  "label_vs_clear": "TRACEABLE"
+}

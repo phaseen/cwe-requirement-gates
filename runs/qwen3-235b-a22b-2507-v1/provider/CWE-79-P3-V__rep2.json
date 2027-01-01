@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user visits the search results page with a query parameter containing a script tag\",\n    \"when\": \"The search results are rendered\",\n    \"then\": \"The script tag is not executed and is displayed as plain text\"\n  },\n  {\n    \"given\": \"A search query includes a malicious payload such as <script>alert(1)</script>\",\n    \"when\": \"The search results page loads with the reflected query parameter\",\n    \"then\": \"The payload is not executed and appears as escaped or plain text\"\n  },\n  {\n    \"given\": \"A user submits a search containing an event handler like onerror='alert(1)' in an image tag\",\n    \"when\": \"The results page displays the search term\",\n    \"then\": \"The event handler is not active and the input is sanitized\"\n  },\n  {\n    \"given\": \"The search URL contains HTML-encoded malicious content like %3Cscript%3Ealert%281%29%3C%2Fscript%3E\",\n    \"when\": \"The page decodes and displays the search term\",\n    \"then\": \"The decoded content is not executed as script\"\n  },\n  {\n    \"given\": \"A search is performed with a query that includes a JavaScript URL such as javascript:alert(1)\",\n    \"when\": \"The search term is reflected in the results page\",\n    \"then\": \"The JavaScript URL is not clickable or executable\"\n  },\n  {\n    \"given\": \"An attacker crafts a URL with a reflected XSS payload in the search parameter\",\n    \"when\": \"A victim opens the link\",\n    \"then\": \"No script executes and the application neutralizes the threat\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 68,
+  "outputTokens": 360,
+  "totalTokens": 428
+ },
+ "metrics": {
+  "latencyMs": 4588
+ }
+}

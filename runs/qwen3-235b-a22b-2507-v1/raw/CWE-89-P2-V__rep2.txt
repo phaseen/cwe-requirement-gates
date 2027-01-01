@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A user enters a search query containing a single quote followed by SQL code",
+    "when": "The search query is submitted to the application",
+    "then": "The application sanitizes or parameterizes the input and returns no SQL error or unexpected data"
+  },
+  {
+    "given": "A search input field is presented to the user",
+    "when": "The user submits a query with a UNION SELECT statement attempting to extract additional data",
+    "then": "The application safely handles the input and returns only intended search results or an empty result set"
+  },
+  {
+    "given": "A user attempts to exploit a search field using a boolean-based SQL injection payload",
+    "when": "The malicious query is processed by the backend",
+    "then": "The application returns consistent behavior and does not reveal database structure or data"
+  },
+  {
+    "given": "A search query includes a payload designed to cause a time delay via SQL injection",
+    "when": "The query is executed on the server",
+    "then": "The application responds in normal time without executing the delay command"
+  },
+  {
+    "given": "A user submits a search string containing semicolons and DROP TABLE commands",
+    "when": "The input is processed by the search function",
+    "then": "The application rejects or escapes the input and prevents any schema modification"
+  },
+  {
+    "given": "The search feature uses dynamic query construction without input validation",
+    "when": "A penetration test with known SQL injection payloads is performed",
+    "then": "All payloads are neutralized and no database errors or unauthorized data exposure occurs"
+  }
+]

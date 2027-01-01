@@ -7,8 +7,8 @@ Security Tests: A Two-Rater Study and a Multi-Objective Design-Space Analysis" (
 |---|---|
 | `requirements.json` | The 15 vague/clear requirement pairs (5 CWEs x 3), sent verbatim |
 | `run_pilot.py` | Test generation on Amazon Bedrock (Claude Sonnet 5.5, Amazon Nova Pro), prompt included |
-| `runs/<model>/` | Every raw reply, the full provider response and a per-call log (`calls.csv`) |
-| `make_score_sheet.py` | Builds the 720-test sheet `scoring/score_sheet.csv` |
+| `runs/<model>/` | Every raw reply, the full provider response and a per-call log (`calls.csv`): `sonnet` and `nova-pro` (human-rated) and `qwen3-235b-a22b-2507-v1` (judge-only third model) |
+| `make_score_sheet.py` | Builds the test sheet `scoring/score_sheet.csv` (1,080 tests: 720 from the two main models, 360 from Qwen3) |
 | `RUBRIC.md` | Traceability rubric (version 2, frozen before human rating) |
 | `make_blinded_sheets.py` | Blinded rating sheets and the key |
 | `scoring/blind/` | Blank sheets, both raters' labels (calibration set and 180-test sample), the raters' consensus on their 40 disagreements (`consensus_40.filled.xlsx`), both raters' harm classification of 60 hallucinated tests (`harm_60_rater*.filled.xlsx`) and the key |

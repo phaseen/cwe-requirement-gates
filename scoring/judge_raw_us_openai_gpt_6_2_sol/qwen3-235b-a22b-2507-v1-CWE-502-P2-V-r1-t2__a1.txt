@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Decryption and validation before use are not specified by the original requirement. The clear requirement specifies signature verification and key validation, but not decryption.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

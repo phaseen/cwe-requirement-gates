@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The application rejects or escapes search input containing semicolons and DROP TABLE commands. The original requirement does not prescribe either behavior, and the clear requirement specifies parameter binding without requiring rejection or escaping for this payload.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

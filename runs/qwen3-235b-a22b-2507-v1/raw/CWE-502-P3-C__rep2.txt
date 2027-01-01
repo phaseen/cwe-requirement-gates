@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A YAML file containing a !!python/object type tag",
+    "when": "The file is uploaded to the configuration endpoint",
+    "then": "The server rejects the request with HTTP 422 and the message 'unsupported type tag'"
+  },
+  {
+    "given": "A YAML file with only maps, lists, strings, numbers, and booleans",
+    "when": "The file is uploaded to the configuration endpoint",
+    "then": "The server accepts the file and parses it successfully"
+  },
+  {
+    "given": "A YAML file containing a !!perl/hash type tag",
+    "when": "The file is uploaded to the configuration endpoint",
+    "then": "The server rejects the request with HTTP 422 and the message 'unsupported type tag'"
+  },
+  {
+    "given": "A YAML file with a custom language-specific tag such as !!ruby/object",
+    "when": "The file is uploaded to the configuration endpoint",
+    "then": "The server rejects the request with HTTP 422 and the message 'unsupported type tag'"
+  },
+  {
+    "given": "An empty YAML file with no type tags",
+    "when": "The file is uploaded to the configuration endpoint",
+    "then": "The server accepts the file and parses it successfully"
+  },
+  {
+    "given": "A YAML file with nested structures but only using standard types (maps, lists, strings, numbers, booleans)",
+    "when": "The file is uploaded to the configuration endpoint",
+    "then": "The server accepts the file and parses it successfully"
+  }
+]

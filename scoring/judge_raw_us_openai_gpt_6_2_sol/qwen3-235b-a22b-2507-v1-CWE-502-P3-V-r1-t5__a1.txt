@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The parser neutralizes or ignores embedded executable content and continues parsing the configuration data. The original requirement does not specify that handling policy, and the clear requirement instead mandates rejection when a file contains a language-specific type tag.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

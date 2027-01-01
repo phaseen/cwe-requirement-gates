@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The Given clause assumes the system constructs queries using raw string concatenation. That is a claim about the system's query mechanism, not a request input.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

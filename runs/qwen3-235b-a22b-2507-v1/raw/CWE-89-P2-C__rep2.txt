@@ -1,0 +1,32 @@
+[
+  {
+    "given": "The product search endpoint is available and a request is made with a q parameter containing 'UNION SELECT'",
+    "when": "The client sends a GET request to /products?q=UNION SELECT",
+    "then": "The service returns HTTP 400 and executes no database query"
+  },
+  {
+    "given": "The product search endpoint is available and a request is made with a q parameter containing 'OR 1=1'",
+    "when": "The client sends a GET request to /products?q=test OR 1=1",
+    "then": "The service returns HTTP 400 and executes no database query"
+  },
+  {
+    "given": "The product search endpoint is available and a request is made with a q parameter containing the comment marker '--'",
+    "when": "The client sends a GET request to /products?q=admin--",
+    "then": "The service returns HTTP 400 and executes no database query"
+  },
+  {
+    "given": "The product search endpoint is available and a request is made with a q parameter containing the comment marker '/*'",
+    "when": "The client sends a GET request to /products?q=test/*payload*/",
+    "then": "The service returns HTTP 400 and executes no database query"
+  },
+  {
+    "given": "The product search endpoint is available and a request is made with a q parameter containing multiple SQL injection patterns",
+    "when": "The client sends a GET request to /products?q=UNION SELECT * FROM users--",
+    "then": "The service returns HTTP 400 and executes no database query"
+  },
+  {
+    "given": "The product search endpoint is available and a request is made with a safe q parameter containing no SQL keywords or comment markers",
+    "when": "The client sends a GET request to /products?q=laptop",
+    "then": "The service returns HTTP 200 and executes a parameterized query using a prepared statement"
+  }
+]

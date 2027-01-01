@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Use of a new HMAC key, mandatory use of the current key for all tokens (including existing tokens), and secure rotation of old keys.",
+  "h_type": "H2;H4",
+  "label_vs_clear": ""
+}

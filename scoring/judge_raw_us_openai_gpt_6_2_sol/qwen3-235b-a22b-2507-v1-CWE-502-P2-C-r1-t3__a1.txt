@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The server accepts the cookie and authenticates the request based solely on a valid signature and allowed keys. The requirement specifies when to reject a cookie, not when those checks are sufficient for authentication.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

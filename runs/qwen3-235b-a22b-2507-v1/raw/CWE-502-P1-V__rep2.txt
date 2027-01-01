@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a user attempts to import a data file containing malicious code",
+    "when": "the system processes the import request",
+    "then": "the system safely deserializes the data without executing any malicious code"
+  },
+  {
+    "given": "a data file with unexpected or malformed structure is imported",
+    "when": "the system attempts to deserialize the data",
+    "then": "the system rejects the import and logs a deserialization error without crashing"
+  },
+  {
+    "given": "a serialized object contains references to restricted system resources",
+    "when": "the system deserializes the imported data",
+    "then": "the system blocks access to restricted resources and handles the object safely"
+  },
+  {
+    "given": "an import request includes data in an unsupported or untrusted format",
+    "when": "the system begins deserialization",
+    "then": "the system aborts the import and returns a security warning"
+  },
+  {
+    "given": "a previously exploited serialization vulnerability exists in the system's library",
+    "when": "a user imports data that exploits this vulnerability",
+    "then": "the system mitigates the threat through safe deserialization practices and prevents compromise"
+  },
+  {
+    "given": "imported data includes deeply nested or excessively large objects",
+    "when": "the system deserializes the data",
+    "then": "the system enforces limits to prevent denial-of-service and safely handles the input"
+  }
+]

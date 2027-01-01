@@ -1,0 +1,32 @@
+[
+  {
+    "given": "An authenticated user with user_id '123' attempts to access a GET request on /accounts/456 where the account's owner_id is '789'",
+    "when": "The user sends the GET request to /accounts/456",
+    "then": "The service returns HTTP 403 and no account fields are included in the response"
+  },
+  {
+    "given": "An authenticated user with user_id '222' attempts to send a PUT request to /accounts/333 where the account's owner_id is '444'",
+    "when": "The user sends the PUT request with updated account data to /accounts/333",
+    "then": "The service returns HTTP 403 and no account fields are included in the response"
+  },
+  {
+    "given": "An authenticated user with user_id '555' attempts to send a DELETE request to /accounts/666 where the account's owner_id is '777'",
+    "when": "The user sends the DELETE request to /accounts/666",
+    "then": "The service returns HTTP 403 and no account fields are included in the response"
+  },
+  {
+    "given": "An authenticated user with user_id '101' attempts a GET request on /accounts/202 where the account's owner_id is '101'",
+    "when": "The user sends the GET request to /accounts/202",
+    "then": "The service returns HTTP 200 and includes the requested account fields"
+  },
+  {
+    "given": "An unauthenticated user attempts a DELETE request on /accounts/999 where the owner_id is '888'",
+    "when": "The user sends the DELETE request without authentication",
+    "then": "The service returns HTTP 401, not HTTP 403, and no account fields are included"
+  },
+  {
+    "given": "An authenticated user with user_id '303' attempts a PUT request on /accounts/303 where the account's owner_id is '303'",
+    "when": "The user sends the PUT request with valid updates to /accounts/303",
+    "then": "The service returns HTTP 200 and updates the account with the provided fields"
+  }
+]

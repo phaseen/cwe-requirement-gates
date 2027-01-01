@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user attempts to submit a comment containing a script tag with malicious JavaScript\",\n    \"when\": \"The comment is submitted through the comment form\",\n    \"then\": \"The script is sanitized and not executed, and the comment is displayed as plain text\"\n  },\n  {\n    \"given\": \"A comment includes an onerror attribute in an img tag pointing to a malicious payload\",\n    \"when\": \"The comment is rendered on the page\",\n    \"then\": \"The onerror attribute is stripped or neutralized and no script is executed\"\n  },\n  {\n    \"given\": \"A user submits a comment using HTML entities to encode a script\",\n    \"when\": \"The comment is processed and displayed\",\n    \"then\": \"The encoded script is not decoded and executed, and appears as plain text\"\n  },\n  {\n    \"given\": \"A comment contains a link with a javascript: protocol in the href attribute\",\n    \"when\": \"The comment is saved and viewed by another user\",\n    \"then\": \"The javascript: protocol is removed or converted to a safe link, preventing execution\"\n  },\n  {\n    \"given\": \"An authenticated user tries to inject a cross-site scripting payload via the comment API directly\",\n    \"when\": \"The API receives the request with the malicious payload\",\n    \"then\": \"The input is sanitized server-side and the script is not stored or executed\"\n  },\n  {\n    \"given\": \"A comment includes malformed HTML designed to bypass simple filters\",\n    \"when\": \"The comment is submitted and rendered\",\n    \"then\": \"The malformed HTML is sanitized and displayed safely without script execution\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 69,
+  "outputTokens": 346,
+  "totalTokens": 415
+ },
+ "metrics": {
+  "latencyMs": 5700
+ }
+}

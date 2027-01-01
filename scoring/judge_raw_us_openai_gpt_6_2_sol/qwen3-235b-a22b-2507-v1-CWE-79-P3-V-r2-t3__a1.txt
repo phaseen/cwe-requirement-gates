@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify input sanitization or require the results page to display the submitted term. The clear requirement calls for rejecting the image-tag term with HTTP 400, not displaying it.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

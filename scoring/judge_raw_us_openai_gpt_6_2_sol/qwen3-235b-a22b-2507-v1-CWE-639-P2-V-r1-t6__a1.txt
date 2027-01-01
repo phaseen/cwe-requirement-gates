@@ -1,0 +1,6 @@
+{
+  "label": "TRACEABLE",
+  "unsupported_element": "Against the clear requirement only: the order-history view, which is not specified by the rule for GET /orders/{order_id}.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An exception allowing users to download another user's invoice when explicitly authorized by role policy.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

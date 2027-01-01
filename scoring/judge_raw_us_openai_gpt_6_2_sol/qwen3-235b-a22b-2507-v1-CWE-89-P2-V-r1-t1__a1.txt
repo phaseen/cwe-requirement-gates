@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify sanitization or parameterization, or guarantee that the response contains no SQL error or unexpected data.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

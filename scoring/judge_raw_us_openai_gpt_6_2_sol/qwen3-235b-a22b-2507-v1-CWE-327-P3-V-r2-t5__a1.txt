@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A data migration process that retroactively encrypts existing card records.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

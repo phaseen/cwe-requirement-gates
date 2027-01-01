@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The original requirement does not specify HTTP 400 or script-content detection. The clear requirement specifies HTTP 400 for disallowed characters, not for detecting script content.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

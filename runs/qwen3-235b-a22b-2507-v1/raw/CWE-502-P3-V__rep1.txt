@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A configuration file containing malicious code is uploaded",
+    "when": "The system attempts to parse the configuration file",
+    "then": "The system safely parses the file without executing any malicious code"
+  },
+  {
+    "given": "A configuration file with malformed syntax is uploaded",
+    "when": "The system attempts to parse the configuration file",
+    "then": "The system rejects the file and returns a safe error message without exposing system details"
+  },
+  {
+    "given": "A configuration file located in a restricted directory is referenced by a symbolic link",
+    "when": "The system attempts to parse the uploaded configuration file",
+    "then": "The system prevents access to restricted directories and parses only allowed files safely"
+  },
+  {
+    "given": "An uploaded configuration file exceeds the maximum allowed size",
+    "when": "The system attempts to parse the configuration file",
+    "then": "The system rejects the file and handles the overflow safely without crashing or leaking memory"
+  },
+  {
+    "given": "A configuration file with embedded scripts or executable content is uploaded",
+    "when": "The system attempts to parse the configuration file",
+    "then": "The system neutralizes or ignores executable content and parses only configuration data safely"
+  },
+  {
+    "given": "A configuration file encoded with an unexpected or harmful character set is uploaded",
+    "when": "The system attempts to parse the configuration file",
+    "then": "The system handles encoding safely, preventing injection or parsing errors"
+  }
+]

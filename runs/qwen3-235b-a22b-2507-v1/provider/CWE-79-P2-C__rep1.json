@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user provides a display_name with special characters such as <script>\",\n    \"when\": \"The system processes the display_name input\",\n    \"then\": \"The system rejects the request with HTTP 400\"\n  },\n  {\n    \"given\": \"A user provides a display_name with 41 characters\",\n    \"when\": \"The system processes the display_name input\",\n    \"then\": \"The system rejects the request with HTTP 400\"\n  },\n  {\n    \"given\": \"A user provides a display_name containing only letters, digits, spaces, hyphens, and apostrophes, with 40 characters\",\n    \"when\": \"The system processes the display_name input\",\n    \"then\": \"The system accepts the request and stores the value\"\n  },\n  {\n    \"given\": \"A user provides a valid display_name containing an apostrophe, such as O'Connor\",\n    \"when\": \"The stored display_name is rendered in HTML output\",\n    \"then\": \"The apostrophe is HTML-entity encoded (e.g., O&#39;Connor)\"\n  },\n  {\n    \"given\": \"A user provides a display_name with a less-than sign, such as <b>Malicious\",\n    \"when\": \"The system processes the display_name input\",\n    \"then\": \"The system rejects the request with HTTP 400\"\n  },\n  {\n    \"given\": \"A user provides a valid display_name with a mix of letters, digits, and hyphens, such as User-Name123\",\n    \"when\": \"The stored display_name is rendered in HTML output\",\n    \"then\": \"The value is HTML-entity encoded, even if no special characters are present, ensuring consistent output encoding\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 119,
+  "outputTokens": 374,
+  "totalTokens": 493
+ },
+ "metrics": {
+  "latencyMs": 4754
+ }
+}

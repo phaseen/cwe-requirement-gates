@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A user has generated an API token for accessing the service",
+    "when": "The system stores the API token in the database",
+    "then": "The API token is encrypted using strong encryption before being persisted"
+  },
+  {
+    "given": "An API token exists in the system's database",
+    "when": "An unauthorized user gains access to the database",
+    "then": "The API token cannot be read or decrypted without the proper encryption key"
+  },
+  {
+    "given": "The application server needs to validate an API token",
+    "when": "The server retrieves the stored token from the database",
+    "then": "The token is decrypted only in memory and never logged or exposed"
+  },
+  {
+    "given": "An API token is transmitted from the client to the server",
+    "when": "The token is sent over the network",
+    "then": "It is transmitted over HTTPS to prevent interception"
+  },
+  {
+    "given": "A developer is debugging the application",
+    "when": "Error logs are generated during an API request",
+    "then": "The API token is masked or omitted from all logs"
+  },
+  {
+    "given": "An API token has been revoked by the user",
+    "when": "The system processes the revocation",
+    "then": "The token is securely deleted and cannot be recovered or reused"
+  }
+]

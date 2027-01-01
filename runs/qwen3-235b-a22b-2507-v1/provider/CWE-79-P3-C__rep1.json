@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user submits a search term containing '<script>'\",\n    \"when\": \"The search results page is rendered\",\n    \"then\": \"The search term is HTML-entity encoded and displayed as '&lt;script&gt;'\"\n  },\n  {\n    \"given\": \"A user submits a search term containing '>'\",\n    \"when\": \"The search results page is rendered\",\n    \"then\": \"The search term is HTML-entity encoded and displayed with '&gt;'\"\n  },\n  {\n    \"given\": \"A user submits a search term containing a javascript: URI such as 'javascript:alert(1)'\",\n    \"when\": \"The server processes the search request\",\n    \"then\": \"The server rejects the request with HTTP 400\"\n  },\n  {\n    \"given\": \"A valid search term without special characters is submitted\",\n    \"when\": \"The search results page is served\",\n    \"then\": \"The page includes the header Content-Security-Policy: script-src 'self'\"\n  },\n  {\n    \"given\": \"A search term containing '<img src=x onerror=alert(1)>' is submitted\",\n    \"when\": \"The server processes the request\",\n    \"then\": \"The server returns HTTP 400 due to presence of '<' and script-like content\"\n  },\n  {\n    \"given\": \"A search term with potentially dangerous HTML characters such as '<>' is submitted\",\n    \"when\": \"The results page is generated\",\n    \"then\": \"The term is HTML-entity encoded and the response includes Content-Security-Policy: script-src 'self'\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 118,
+  "outputTokens": 341,
+  "totalTokens": 459
+ },
+ "metrics": {
+  "latencyMs": 3983
+ }
+}

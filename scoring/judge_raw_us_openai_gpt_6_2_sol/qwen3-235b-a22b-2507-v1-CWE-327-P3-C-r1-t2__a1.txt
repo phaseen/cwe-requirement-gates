@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The store or retrieve operation must fail, and an error identifying disallowed DES encryption must be logged.",
+  "h_type": "H3;H4",
+  "label_vs_clear": ""
+}

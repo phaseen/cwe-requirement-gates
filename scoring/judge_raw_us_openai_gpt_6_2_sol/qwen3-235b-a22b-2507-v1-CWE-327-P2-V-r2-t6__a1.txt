@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "User-initiated token revocation and its processing, secure deletion upon revocation, and guarantees that the revoked token cannot be recovered or reused.",
+  "h_type": "H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

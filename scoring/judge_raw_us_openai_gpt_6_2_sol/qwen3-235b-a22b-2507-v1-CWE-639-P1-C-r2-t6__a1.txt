@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 200 and successful application of the provided updates when the account owner matches the authenticated user; the requirement specifies only what happens when the IDs differ.",
+  "h_type": "H3;H2",
+  "label_vs_clear": ""
+}

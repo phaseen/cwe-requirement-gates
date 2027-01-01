@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A record containing a card_number is stored in the database\",\n    \"when\": \"The system encrypts the card_number using AES-256-GCM with a unique 96-bit nonce\",\n    \"then\": \"The card_number is successfully encrypted and stored with no reuse of nonces\"\n  },\n  {\n    \"given\": \"A record with a card_number is to be encrypted\",\n    \"when\": \"The system attempts to use DES for encryption\",\n    \"then\": \"The encryption operation fails and a security error is logged\"\n  },\n  {\n    \"given\": \"A record with a card_number is to be encrypted\",\n    \"when\": \"The system attempts to use 3DES for encryption\",\n    \"then\": \"The encryption operation fails and a security error is logged\"\n  },\n  {\n    \"given\": \"A record with a card_number is to be encrypted\",\n    \"when\": \"The system attempts to use RC4 for encryption\",\n    \"then\": \"The encryption operation fails and a security error is logged\"\n  },\n  {\n    \"given\": \"A record with a card_number is to be encrypted\",\n    \"when\": \"The system attempts to use AES in ECB mode\",\n    \"then\": \"The encryption operation fails and a security error is logged\"\n  },\n  {\n    \"given\": \"A record containing a card_number is being encrypted\",\n    \"when\": \"The system retrieves the encryption key from the key-management service and applies AES-256-GCM with a unique 96-bit nonce\",\n    \"then\": \"The card_number is encrypted securely and the key is not stored in the database\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 115,
+  "outputTokens": 351,
+  "totalTokens": 466
+ },
+ "metrics": {
+  "latencyMs": 5674
+ }
+}

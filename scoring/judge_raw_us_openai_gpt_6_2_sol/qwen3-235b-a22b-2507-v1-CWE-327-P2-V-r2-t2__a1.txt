@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Database storage and reversible encryption requiring a decryption key are not specified. The clear requirement specifies HMAC digests, which cannot be decrypted.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

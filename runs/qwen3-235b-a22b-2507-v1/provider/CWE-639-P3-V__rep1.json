@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"User A is logged in and has access to their own invoice\",\n    \"when\": \"User A attempts to download their own invoice\",\n    \"then\": \"User A successfully downloads their own invoice\"\n  },\n  {\n    \"given\": \"User A is logged in and knows the invoice ID of User B\",\n    \"when\": \"User A attempts to download User B's invoice using the invoice ID\",\n    \"then\": \"User A is denied access and cannot download User B's invoice\"\n  },\n  {\n    \"given\": \"User B is logged in and has no access to User A's data\",\n    \"when\": \"User B tries to access the download endpoint with User A's invoice ID\",\n    \"then\": \"User B receives a 403 Forbidden error\"\n  },\n  {\n    \"given\": \"An unauthenticated user knows the URL to download a specific user's invoice\",\n    \"when\": \"The unauthenticated user attempts to access the download URL\",\n    \"then\": \"The system redirects to login or returns a 401 Unauthorized error\"\n  },\n  {\n    \"given\": \"User A is logged in and has administrative privileges but not ownership of User B's invoice\",\n    \"when\": \"User A attempts to download User B's invoice\",\n    \"then\": \"User A is denied access unless explicitly authorized by role policy\"\n  },\n  {\n    \"given\": \"User A logs in and tries to manipulate the invoice download API with another user's ID via script\",\n    \"when\": \"The system processes the request with mismatched user and invoice ownership\",\n    \"then\": \"The request is rejected and an access violation is logged\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 70,
+  "outputTokens": 354,
+  "totalTokens": 424
+ },
+ "metrics": {
+  "latencyMs": 5614
+ }
+}

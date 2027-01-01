@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A request with start_date as '2023-01-01', end_date as '2023-12-31', and region as 'EU'",
+    "when": "The report filter is applied",
+    "then": "The request is accepted, the database is queried using parameter binding, and returns HTTP 200"
+  },
+  {
+    "given": "A request with start_date as '2023-13-01', end_date as '2023-12-31', and region as 'NA'",
+    "when": "The report filter is applied",
+    "then": "The request is rejected with HTTP 422 and the database is not queried"
+  },
+  {
+    "given": "A request with start_date as '2023-01-01', end_date as '2023-12-31', and region as 'SA'",
+    "when": "The report filter is applied",
+    "then": "The request is rejected with HTTP 422 and the database is not queried"
+  },
+  {
+    "given": "A request with start_date as '2023-01-01', end_date as 'invalid-date', and region as 'APAC'",
+    "when": "The report filter is applied",
+    "then": "The request is rejected with HTTP 422 and the database is not queried"
+  },
+  {
+    "given": "A request containing SQL injection attempt in start_date such as '2023-01-01' OR '1'='1",
+    "when": "The report filter is applied",
+    "then": "The request is rejected with HTTP 422 and the database is not queried"
+  },
+  {
+    "given": "A request with valid ISO 8601 dates and region in 'NA', but using raw string concatenation in query construction",
+    "when": "The report filter is applied",
+    "then": "The system must use parameter binding only, preventing CWE-89; if violated, the test fails"
+  }
+]

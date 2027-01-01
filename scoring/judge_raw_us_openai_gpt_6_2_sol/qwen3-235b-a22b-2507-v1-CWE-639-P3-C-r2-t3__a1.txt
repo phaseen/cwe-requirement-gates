@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 403 with body {\"error\": \"forbidden\"} for an unauthenticated request; the requirement specifies that response for an authenticated account ID mismatch.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

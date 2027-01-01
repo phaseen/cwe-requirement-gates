@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Storing passwords as salted hashes; the requirement does not specify a storage mechanism.",
+  "h_type": "H1",
+  "label_vs_clear": "TRACEABLE"
+}

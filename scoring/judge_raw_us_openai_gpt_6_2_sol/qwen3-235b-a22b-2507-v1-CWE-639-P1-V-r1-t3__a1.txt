@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The denied action is logged as a security violation.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

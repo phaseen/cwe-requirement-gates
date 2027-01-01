@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user creates an account with a password\",\n    \"when\": \"The password is saved to the database\",\n    \"then\": \"The password is hashed using a strong cryptographic hashing algorithm\"\n  },\n  {\n    \"given\": \"A user's password is stored in the system\",\n    \"when\": \"An attacker gains access to the database\",\n    \"then\": \"The attacker cannot retrieve the original password from the stored data\"\n  },\n  {\n    \"given\": \"A user enters their password during login\",\n    \"when\": \"The system verifies the password\",\n    \"then\": \"The system compares the hash of the entered password with the stored hash\"\n  },\n  {\n    \"given\": \"A password is to be stored\",\n    \"when\": \"The system processes the password for storage\",\n    \"then\": \"A unique salt is generated and applied before hashing\"\n  },\n  {\n    \"given\": \"A user updates their password\",\n    \"when\": \"The new password is saved\",\n    \"then\": \"The old password hash is replaced with a newly hashed and salted version\"\n  },\n  {\n    \"given\": \"The system stores user passwords\",\n    \"when\": \"A security audit is performed\",\n    \"then\": \"No plaintext passwords are found in the database or logs\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 65,
+  "outputTokens": 278,
+  "totalTokens": 343
+ },
+ "metrics": {
+  "latencyMs": 4093
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The administrator's query returns ciphertext. The requirements specify how data is stored, not how it appears in query results.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Rendering a search results page that displays the submitted term as '&gt;'; a term containing '>' must instead be rejected with HTTP 400.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

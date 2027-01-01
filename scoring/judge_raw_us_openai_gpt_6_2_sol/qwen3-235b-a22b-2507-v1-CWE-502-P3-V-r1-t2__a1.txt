@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A safe error message that does not expose system details is not specified for malformed syntax.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

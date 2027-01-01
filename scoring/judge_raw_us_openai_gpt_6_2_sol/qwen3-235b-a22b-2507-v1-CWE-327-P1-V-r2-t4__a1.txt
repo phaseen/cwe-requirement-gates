@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Generating and applying a unique salt before hashing. The original requirement does not specify salting, and bcrypt uses a salt but does not guarantee that it is unique.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

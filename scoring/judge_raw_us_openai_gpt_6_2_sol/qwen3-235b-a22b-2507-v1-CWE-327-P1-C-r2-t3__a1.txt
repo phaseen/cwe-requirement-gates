@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Retrieval from a database and use of bcrypt's secure comparison function for authentication; the requirement specifies hashing and storage constraints, not a storage component or verification mechanism.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 200 and inclusion of the requested account fields when owner_id matches the authenticated user_id.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

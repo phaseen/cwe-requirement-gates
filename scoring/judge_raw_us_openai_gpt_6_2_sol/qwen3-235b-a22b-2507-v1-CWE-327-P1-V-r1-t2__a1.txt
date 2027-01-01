@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system stores a password hash and verifies login by comparing it with a hash of the submitted password.",
+  "h_type": "H1",
+  "label_vs_clear": "TRACEABLE"
+}

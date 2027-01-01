@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 204 and the absence of account fields in the response to an owner’s DELETE request",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

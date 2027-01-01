@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 401 and omission of account fields for an unauthenticated request; the requirement specifies HTTP 403 with no account fields for an authenticated user whose user_id does not match owner_id.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

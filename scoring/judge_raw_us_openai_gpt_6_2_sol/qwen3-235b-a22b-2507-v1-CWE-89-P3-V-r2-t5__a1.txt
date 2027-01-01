@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Support for category and status filters, decoding and sanitizing filter input, and displaying only authorized reports.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

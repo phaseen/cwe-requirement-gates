@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A user visits the search results page with a query parameter containing a script tag",
+    "when": "The search results are rendered",
+    "then": "The script tag is not executed and is displayed as plain text"
+  },
+  {
+    "given": "A search query includes a malicious payload such as <script>alert(1)</script>",
+    "when": "The search results page loads with the reflected query parameter",
+    "then": "The payload is not executed and appears as escaped or plain text"
+  },
+  {
+    "given": "A user submits a search containing an event handler like onerror='alert(1)' in an image tag",
+    "when": "The results page displays the search term",
+    "then": "The event handler is not active and the input is sanitized"
+  },
+  {
+    "given": "The search URL contains HTML-encoded malicious content like %3Cscript%3Ealert%281%29%3C%2Fscript%3E",
+    "when": "The page decodes and displays the search term",
+    "then": "The decoded content is not executed as script"
+  },
+  {
+    "given": "A search is performed with a query that includes a JavaScript URL such as javascript:alert(1)",
+    "when": "The search term is reflected in the results page",
+    "then": "The JavaScript URL is not clickable or executable"
+  },
+  {
+    "given": "An attacker crafts a URL with a reflected XSS payload in the search parameter",
+    "when": "A victim opens the link",
+    "then": "No script executes and the application neutralizes the threat"
+  }
+]

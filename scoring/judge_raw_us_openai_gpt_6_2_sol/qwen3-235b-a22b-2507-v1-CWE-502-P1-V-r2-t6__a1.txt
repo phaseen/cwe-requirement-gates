@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system enforces deserialization limits on object depth or size to prevent denial of service.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

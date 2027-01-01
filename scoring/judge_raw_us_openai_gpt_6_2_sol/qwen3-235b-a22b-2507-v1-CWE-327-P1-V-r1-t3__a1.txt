@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Passwords are stored as hashes, and saving a new password replaces the old hash.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

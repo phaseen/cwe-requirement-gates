@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Cookie encryption and session invalidation. The clear requirement specifies signing, not encryption, and discarding the cookie does not imply invalidating the session.",
+  "h_type": "H1;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

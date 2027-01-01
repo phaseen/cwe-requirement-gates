@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The guarantee that an excessively large upload is rejected or parsed without causing denial of service or memory exhaustion.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

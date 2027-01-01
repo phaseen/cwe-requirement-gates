@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The original requirement does not specify an API; neither requirement specifies HTTP 401 Unauthorized for unauthenticated requests.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

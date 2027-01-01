@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"User A is logged into their account\",\n    \"when\": \"User A attempts to access User B's account record via direct URL\",\n    \"then\": \"User A is denied access and receives an authorization error\"\n  },\n  {\n    \"given\": \"User B is logged into their account\",\n    \"when\": \"User B tries to view User A's account details through the API with their own credentials\",\n    \"then\": \"The server returns a 403 Forbidden status code\"\n  },\n  {\n    \"given\": \"An admin user is logged in with elevated privileges\",\n    \"when\": \"The admin attempts to access a user's account record without proper authorization scope\",\n    \"then\": \"Access is denied and the action is logged as a security violation\"\n  },\n  {\n    \"given\": \"User C is not logged in\",\n    \"when\": \"User C tries to access another user's account record by guessing the endpoint\",\n    \"then\": \"User C is redirected to the login page and no data is exposed\"\n  },\n  {\n    \"given\": \"User D is logged in and has a valid session\",\n    \"when\": \"User D modifies the request parameters to access User E's account record\",\n    \"then\": \"The system validates ownership and blocks the unauthorized request\"\n  },\n  {\n    \"given\": \"User F is accessing the application from a public device\",\n    \"when\": \"User F logs out and another person tries to access User F's account record using browser history\",\n    \"then\": \"The system requires re-authentication and prevents unauthorized access\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 68,
+  "outputTokens": 338,
+  "totalTokens": 406
+ },
+ "metrics": {
+  "latencyMs": 4786
+ }
+}

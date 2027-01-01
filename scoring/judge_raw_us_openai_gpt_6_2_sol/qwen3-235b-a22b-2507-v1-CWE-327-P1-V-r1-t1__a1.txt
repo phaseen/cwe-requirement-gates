@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Database storage and hashing with a strong cryptographic algorithm are not specified by the original requirement. The clear requirement specifies bcrypt hashing but does not specify database storage.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

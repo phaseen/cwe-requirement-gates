@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user accesses the reporting module with a filter input field\",\n    \"when\": \"The user enters a SQL injection payload such as ' OR '1'='1\",\n    \"then\": \"The system sanitizes the input and returns no unauthorized data or errors revealing database structure\"\n  },\n  {\n    \"given\": \"A user attempts to exploit the date filter in the reporting module\",\n    \"when\": \"The user submits the input '); DROP TABLE reports; --\",\n    \"then\": \"The system rejects or escapes the input and continues to function without executing malicious SQL\"\n  },\n  {\n    \"given\": \"The reporting module uses parameterized queries for all filter operations\",\n    \"when\": \"A user submits a filter with the string ' UNION SELECT password FROM users --\",\n    \"then\": \"The input is treated as literal text and no additional data is leaked from the database\"\n  },\n  {\n    \"given\": \"An attacker tries to bypass authentication through the report category filter\",\n    \"when\": \"The attacker sends a crafted filter value like ' OR 1=1; SELECT * FROM users\",\n    \"then\": \"The system returns only authorized report data and logs the suspicious input attempt\"\n  },\n  {\n    \"given\": \"The reporting module includes a search filter for client names\",\n    \"when\": \"A user inputs the value '; WAITFOR DELAY ''00:00:10'' -- to test for time-based SQL injection\",\n    \"then\": \"The system processes the input safely and responds within normal time, without delay\"\n  },\n  {\n    \"given\": \"A filter in the reporting module accepts numeric input for report ID\",\n    \"when\": \"A user enters the value '1 OR SLEEP(5)\",\n    \"then\": \"The system validates the input as numeric and rejects or sanitizes the malicious part, preventing execution\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 72,
+  "outputTokens": 395,
+  "totalTokens": 467
+ },
+ "metrics": {
+  "latencyMs": 6846
+ }
+}

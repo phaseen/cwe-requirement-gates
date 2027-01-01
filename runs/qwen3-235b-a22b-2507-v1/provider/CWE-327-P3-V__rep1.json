@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user has stored their credit card information in the database\",\n    \"when\": \"An unauthorized user attempts to access the raw database records\",\n    \"then\": \"The credit card data is unreadable because it is encrypted with strong encryption\"\n  },\n  {\n    \"given\": \"Card data is stored in the database using weak encryption\",\n    \"when\": \"A security audit is performed to verify encryption standards\",\n    \"then\": \"The audit fails and reports that strong encryption must be used for card data\"\n  },\n  {\n    \"given\": \"Card data is being inserted into the database\",\n    \"when\": \"The system processes the card data for storage\",\n    \"then\": \"The card data is encrypted using a strong encryption algorithm before persistence\"\n  },\n  {\n    \"given\": \"An administrator has legitimate access to the database\",\n    \"when\": \"The administrator queries a table containing card data\",\n    \"then\": \"The card data appears encrypted and cannot be decrypted without proper authorization\"\n  },\n  {\n    \"given\": \"The application retrieves encrypted card data from the database\",\n    \"when\": \"The system decrypts the data for authorized processing\",\n    \"then\": \"Decryption succeeds only with valid cryptographic keys and proper access controls\"\n  },\n  {\n    \"given\": \"A backup of the database is created\",\n    \"when\": \"The backup includes tables with stored card data\",\n    \"then\": \"The card data in the backup remains encrypted with strong encryption\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 70,
+  "outputTokens": 315,
+  "totalTokens": 385
+ },
+ "metrics": {
+  "latencyMs": 7848
+ }
+}

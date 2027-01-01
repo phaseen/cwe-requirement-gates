@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test expects HTTP 403 with body {\"error\": \"forbidden\"} for a malformed path. The requirement specifies that response for an invoice whose account_id does not match the authenticated account_id, not for malformed paths.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

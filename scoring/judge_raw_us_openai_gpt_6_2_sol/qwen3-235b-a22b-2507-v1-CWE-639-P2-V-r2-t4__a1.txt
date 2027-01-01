@@ -1,0 +1,6 @@
+{
+  "label": "TRACEABLE",
+  "unsupported_element": "Against the clear requirement only: the customer-facing order list and the assertion that it excludes other customers' orders. The clear requirement governs individual order lookups, not list responses.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

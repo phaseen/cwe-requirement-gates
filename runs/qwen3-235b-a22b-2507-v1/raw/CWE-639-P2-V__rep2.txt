@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A customer is logged into their account",
+    "when": "They request to view their order history",
+    "then": "They see only orders associated with their account"
+  },
+  {
+    "given": "A customer is logged into their account",
+    "when": "They attempt to access another customer's order using a direct URL or ID",
+    "then": "They receive an access denied error or are redirected"
+  },
+  {
+    "given": "An unauthenticated user attempts to view order details",
+    "when": "They enter an order URL or ID",
+    "then": "They are prompted to log in and still cannot access orders after login unless it is their own"
+  },
+  {
+    "given": "A customer has placed multiple orders",
+    "when": "They view their order list",
+    "then": "No orders from other customers appear in the list"
+  },
+  {
+    "given": "An administrator is logged in",
+    "when": "They access a customer's order through an admin interface",
+    "then": "The system logs the access and does not allow the administrator to impersonate the customer"
+  },
+  {
+    "given": "A customer logs out and another customer logs in on the same device",
+    "when": "The second customer views their order history",
+    "then": "They only see their own orders and not the previous customer's orders"
+  }
+]

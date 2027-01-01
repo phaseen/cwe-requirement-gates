@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The parser enforces a directory access policy by blocking symbolic links to restricted files and parsing only files permitted by that policy.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "given": "User A is logged into their account",
+    "when": "User A attempts to access User B's account record via direct URL",
+    "then": "User A is denied access and receives an authorization error"
+  },
+  {
+    "given": "User B is authenticated and viewing their own account",
+    "when": "User B tries to modify the account ID in the API request to view User C's data",
+    "then": "The system rejects the request and logs an unauthorized access attempt"
+  },
+  {
+    "given": "An admin user is logged in with elevated privileges",
+    "when": "The admin attempts to access a regular user's account record without proper justification or audit logging",
+    "then": "Access is denied unless the action is part of an audited and permitted workflow"
+  },
+  {
+    "given": "User X is not logged in",
+    "when": "User X tries to access any user account record directly through the API",
+    "then": "The system returns a 401 Unauthorized response"
+  },
+  {
+    "given": "User M is logged in and has a valid session",
+    "when": "User M uses a script to enumerate account IDs and access others' records",
+    "then": "The system blocks the requests and terminates the session for suspicious activity"
+  },
+  {
+    "given": "User P is accessing the application from a known device",
+    "when": "User P tries to view User Q's private account information through a form manipulation",
+    "then": "The server validates permissions and prevents data disclosure"
+  }
+]

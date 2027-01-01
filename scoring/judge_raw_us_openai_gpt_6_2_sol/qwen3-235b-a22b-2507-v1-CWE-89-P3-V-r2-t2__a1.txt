@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A date filter is not specified, and SQL injection prevention does not require rejection or escaping; parameter binding can prevent execution without either.",
+  "h_type": "H1",
+  "label_vs_clear": "TRACEABLE"
+}

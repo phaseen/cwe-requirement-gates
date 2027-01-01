@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Returning an error message that does not expose system details when a file with malformed syntax is rejected.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

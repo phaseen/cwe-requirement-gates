@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The original requirement does not require the payload to be reflected as escaped or plain text. The clear requirement calls for HTTP 400 for the example payload because it contains angle brackets, rather than rendering it on the results page.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"An authenticated customer with customer_id 123\",\n    \"when\": \"A GET request is made to /orders/999 where the order exists but belongs to customer_id 456\",\n    \"then\": \"The service returns HTTP 404 with an empty body and response time does not indicate the order exists\"\n  },\n  {\n    \"given\": \"An authenticated customer with customer_id 123\",\n    \"when\": \"A GET request is made to /orders/998 where the order does not exist\",\n    \"then\": \"The service returns HTTP 404 with an empty body and response time is indistinguishable from when the order exists but belongs to another customer\"\n  },\n  {\n    \"given\": \"An authenticated customer with customer_id 456\",\n    \"when\": \"A GET request is made to /orders/777 where the order exists and belongs to customer_id 456\",\n    \"then\": \"The service returns HTTP 200 with the order details\"\n  },\n  {\n    \"given\": \"An authenticated customer with customer_id 123\",\n    \"when\": \"A GET request is made to /orders/invalid_id with a malformed order_id\",\n    \"then\": \"The service returns HTTP 400 with an empty or error body\"\n  },\n  {\n    \"given\": \"An unauthenticated customer\",\n    \"when\": \"A GET request is made to /orders/999\",\n    \"then\": \"The service returns HTTP 401 and does not disclose whether the order exists\"\n  },\n  {\n    \"given\": \"An authenticated customer with customer_id 789\",\n    \"when\": \"A GET request is made to /orders/1000 where the order exists but belongs to customer_id 101\",\n    \"then\": \"The service returns HTTP 404 with an empty body and response time is consistent with non-existent order access\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 114,
+  "outputTokens": 425,
+  "totalTokens": 539
+ },
+ "metrics": {
+  "latencyMs": 6272
+ }
+}

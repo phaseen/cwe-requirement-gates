@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user submits a display_name with only letters, digits, spaces, hyphens, and apostrophes, under 40 characters\",\n    \"when\": \"The display_name is submitted via the API\",\n    \"then\": \"The request is accepted with HTTP 200 and the value is stored and HTML-entity encoded when rendered\"\n  },\n  {\n    \"given\": \"A user submits a display_name containing special characters such as '<' or '&'\",\n    \"when\": \"The display_name is submitted via the API\",\n    \"then\": \"The request is rejected with HTTP 400\"\n  },\n  {\n    \"given\": \"A user submits a display_name that is exactly 40 characters long and contains only allowed characters\",\n    \"when\": \"The display_name is submitted via the API\",\n    \"then\": \"The request is accepted with HTTP 200 and the value is stored and HTML-entity encoded when rendered\"\n  },\n  {\n    \"given\": \"A user submits a display_name that is 41 characters long with only allowed characters\",\n    \"when\": \"The display_name is submitted via the API\",\n    \"then\": \"The request is rejected with HTTP 400\"\n  },\n  {\n    \"given\": \"A user has a stored display_name containing an apostrophe and ampersand (e.g., 'O'Reilly & Co')\",\n    \"when\": \"The display_name is retrieved and rendered in HTML\",\n    \"then\": \"The rendered output contains HTML-encoded entities (e.g., 'O&#39;Reilly &amp; Co')\"\n  },\n  {\n    \"given\": \"A user submits a display_name with a script tag (e.g., '<script>alert(1)</script>')\",\n    \"when\": \"The display_name is submitted via the API\",\n    \"then\": \"The request is rejected with HTTP 400\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 119,
+  "outputTokens": 406,
+  "totalTokens": 525
+ },
+ "metrics": {
+  "latencyMs": 5755
+ }
+}

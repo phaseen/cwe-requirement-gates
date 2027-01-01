@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The API as the access mechanism and the HTTP 403 Forbidden response status.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "TRACEABLE"
+}

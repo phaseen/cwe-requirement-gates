@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Refusing session restoration solely because the cookie contains sensitive plaintext data, and logging a security warning.",
+  "h_type": "H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

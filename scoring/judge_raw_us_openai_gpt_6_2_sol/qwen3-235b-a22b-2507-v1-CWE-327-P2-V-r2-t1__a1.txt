@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Database storage and strong encryption before persistence are not specified by the original requirement. The clear requirement does not specify database storage and requires HMAC digests rather than encryption.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

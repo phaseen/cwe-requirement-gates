@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An administrator role and admin interface for accessing customer orders, logging of that access, and a policy preventing administrators from impersonating customers.",
+  "h_type": "H1;H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

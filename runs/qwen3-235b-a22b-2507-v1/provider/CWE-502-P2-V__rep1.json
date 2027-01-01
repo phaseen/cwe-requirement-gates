@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user's session data is stored in an encrypted cookie\",\n    \"when\": \"The user presents a modified cookie with tampered session data\",\n    \"then\": \"The system rejects the session data and creates a new session\"\n  },\n  {\n    \"given\": \"A user's session cookie contains valid, unexpired session data\",\n    \"when\": \"The system attempts to restore the session from the cookie\",\n    \"then\": \"The session data is decrypted and validated before use\"\n  },\n  {\n    \"given\": \"A user's session cookie has expired\",\n    \"when\": \"The user sends the expired cookie in a request\",\n    \"then\": \"The system invalidates the session and prompts re-authentication\"\n  },\n  {\n    \"given\": \"An attacker intercepts a session cookie over an insecure channel\",\n    \"when\": \"The attacker attempts to replay the cookie to gain access\",\n    \"then\": \"The system detects the invalid origin or replay and blocks the request\"\n  },\n  {\n    \"given\": \"A session cookie includes sensitive user data in plaintext\",\n    \"when\": \"The system processes the cookie for session restoration\",\n    \"then\": \"The system refuses to restore the session and logs a security warning\"\n  },\n  {\n    \"given\": \"A user logs out of the application\",\n    \"when\": \"The session cookie is still present and used in a subsequent request\",\n    \"then\": \"The system recognizes the invalidated session and denies access\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 68,
+  "outputTokens": 316,
+  "totalTokens": 384
+ },
+ "metrics": {
+  "latencyMs": 4705
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"a user attempts to set their profile name to '<script>alert('XSS')</script>'\",\n    \"when\": \"the profile name is saved to the system\",\n    \"then\": \"the script tags are sanitized and the profile name is stored as plain text without executable code\"\n  },\n  {\n    \"given\": \"a user attempts to set their profile name to '<img src=x onerror=alert(1)>'\",\n    \"when\": \"the profile name is processed by the application\",\n    \"then\": \"the onerror attribute is removed or neutralized to prevent script execution\"\n  },\n  {\n    \"given\": \"a user has a profile name containing '<svg onload=alert(2)>'\",\n    \"when\": \"the profile name is rendered on a webpage\",\n    \"then\": \"the SVG tag is displayed as plain text and no script is executed\"\n  },\n  {\n    \"given\": \"a user tries to use '<a href=\\\"javascript:alert(3)\\\">click me</a>' as their profile name\",\n    \"when\": \"the input is submitted through the profile edit form\",\n    \"then\": \"the javascript: URL is stripped or encoded to prevent execution\"\n  },\n  {\n    \"given\": \"a profile name includes HTML entities such as '&lt;script&gt;alert(&#39;test&#39;)&lt;/script&gt;'\",\n    \"when\": \"the profile name is displayed to other users\",\n    \"then\": \"the entities are rendered as safe text and not interpreted as executable code\"\n  },\n  {\n    \"given\": \"an API request sends a profile name with '<body onload=alert(4)>'\",\n    \"when\": \"the server processes the request\",\n    \"then\": \"the input is validated and sanitized to remove or escape potentially harmful content\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 67,
+  "outputTokens": 389,
+  "totalTokens": 456
+ },
+ "metrics": {
+  "latencyMs": 4168
+ }
+}

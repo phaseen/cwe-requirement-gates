@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system retrieves the encryption key from the key-management service, and the key is not stored in the database. The requirement specifies that the service holds the keys, but does not require key retrieval or explicitly prohibit a database copy.",
+  "h_type": "H2;H4",
+  "label_vs_clear": ""
+}

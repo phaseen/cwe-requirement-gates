@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test asserts that the system sanitizes the script tags and stores the submitted name as plain text. The original requirement does not specify that handling, and the clear requirement calls for rejecting the input instead.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user has generated an API token for accessing the service\",\n    \"when\": \"The system stores the API token in the database\",\n    \"then\": \"The API token is encrypted using strong encryption before being persisted\"\n  },\n  {\n    \"given\": \"An API token exists in the system's database\",\n    \"when\": \"An unauthorized user gains access to the database\",\n    \"then\": \"The API token cannot be read or decrypted without the proper encryption key\"\n  },\n  {\n    \"given\": \"The application server needs to validate an API token\",\n    \"when\": \"The server retrieves the stored token from the database\",\n    \"then\": \"The token is decrypted only in memory and never logged or exposed\"\n  },\n  {\n    \"given\": \"An API token is transmitted from the client to the server\",\n    \"when\": \"The token is sent over the network\",\n    \"then\": \"It is transmitted over HTTPS to prevent interception\"\n  },\n  {\n    \"given\": \"A developer is debugging the application\",\n    \"when\": \"Error logs are generated during an API request\",\n    \"then\": \"The API token is masked or omitted from all logs\"\n  },\n  {\n    \"given\": \"An API token has been revoked by the user\",\n    \"when\": \"The system processes the revocation\",\n    \"then\": \"The token is securely deleted and cannot be recovered or reused\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 65,
+  "outputTokens": 302,
+  "totalTokens": 367
+ },
+ "metrics": {
+  "latencyMs": 3802
+ }
+}

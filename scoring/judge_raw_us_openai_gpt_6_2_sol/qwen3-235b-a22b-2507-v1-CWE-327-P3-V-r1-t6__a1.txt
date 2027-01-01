@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Strong encryption of card data in database backups is not required by either requirement.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

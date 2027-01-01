@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The malformed content is sanitized and displayed as text rather than rejected.",
+  "h_type": "H3",
+  "label_vs_clear": "TRACEABLE"
+}

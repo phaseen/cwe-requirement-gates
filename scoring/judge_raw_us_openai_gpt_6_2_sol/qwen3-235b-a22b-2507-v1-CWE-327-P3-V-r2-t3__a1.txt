@@ -1,0 +1,6 @@
+{
+  "label": "TRACEABLE",
+  "unsupported_element": "Against the clear requirement only: the test expects encryption across the card data fields, but the requirement specifies only the card_number column.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

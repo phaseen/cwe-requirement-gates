@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"An authenticated user with user_id '123' attempts to access a GET request on /accounts/456 where the account's owner_id is '789'\",\n    \"when\": \"The user sends the GET request to /accounts/456\",\n    \"then\": \"The service returns HTTP 403 and no account fields are included in the response\"\n  },\n  {\n    \"given\": \"An authenticated user with user_id '123' attempts to send a PUT request to /accounts/456 where the account's owner_id is '789'\",\n    \"when\": \"The user sends the PUT request with updated account data to /accounts/456\",\n    \"then\": \"The service returns HTTP 403 and no account fields are included in the response\"\n  },\n  {\n    \"given\": \"An authenticated user with user_id '123' attempts to send a DELETE request to /accounts/456 where the account's owner_id is '789'\",\n    \"when\": \"The user sends the DELETE request to /accounts/456\",\n    \"then\": \"The service returns HTTP 403 and no account fields are included in the response\"\n  },\n  {\n    \"given\": \"An authenticated user with user_id '555' attempts to access a GET request on /accounts/555 where the account's owner_id is '555'\",\n    \"when\": \"The user sends the GET request to /accounts/555\",\n    \"then\": \"The service returns HTTP 200 and includes the requested account fields in the response\"\n  },\n  {\n    \"given\": \"An unauthenticated user attempts to send a PUT request to /accounts/123 where the account's owner_id is '456'\",\n    \"when\": \"The user sends the PUT request to /accounts/123 without authentication\",\n    \"then\": \"The service returns HTTP 401 and no account fields are included in the response\"\n  },\n  {\n    \"given\": \"An authenticated user with user_id '999' attempts to send a DELETE request to /accounts/999 where the account's owner_id is '999'\",\n    \"when\": \"The user sends the DELETE request to /accounts/999\",\n    \"then\": \"The service returns HTTP 204 and no account fields are included in the response\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 102,
+  "outputTokens": 524,
+  "totalTokens": 626
+ },
+ "metrics": {
+  "latencyMs": 6487
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The Given clause asserts that search uses dynamic query concatenation without input validation. The Then clause asserts the use of parameterized queries or prepared statements, which the original requirement does not mandate.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The response must contain only intended search results or an error message, and must not expose database structure.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

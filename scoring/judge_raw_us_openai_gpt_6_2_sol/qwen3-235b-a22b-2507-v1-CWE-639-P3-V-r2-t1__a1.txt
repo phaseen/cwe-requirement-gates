@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A user successfully receives the file when downloading their own invoice.",
+  "h_type": "H3",
+  "label_vs_clear": "TRACEABLE"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test claims that script-like content is a reason for rejection. The requirement specifies '<', '>', or a javascript: URI as triggers, not script-like content in general.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

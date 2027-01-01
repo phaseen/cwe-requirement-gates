@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An API for submitting display_name; HTTP 400 specifies the rejection status but does not establish that submissions use an API.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

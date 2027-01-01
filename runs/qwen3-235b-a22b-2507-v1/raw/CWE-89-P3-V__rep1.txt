@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A user accesses the reporting module with a filter input field",
+    "when": "The user enters a SQL injection payload such as ' OR '1'='1",
+    "then": "The system sanitizes the input and returns no unauthorized data or errors revealing database structure"
+  },
+  {
+    "given": "A user attempts to exploit the date filter in the reporting module",
+    "when": "The user submits the input '); DROP TABLE reports; --",
+    "then": "The system rejects or escapes the input and continues to function without executing malicious SQL"
+  },
+  {
+    "given": "The reporting module uses parameterized queries for all filter operations",
+    "when": "A user submits a filter with the string ' UNION SELECT password FROM users --",
+    "then": "The input is treated as literal text and no additional data is leaked from the database"
+  },
+  {
+    "given": "An attacker tries to bypass authentication through the report category filter",
+    "when": "The attacker sends a crafted filter value like ' OR 1=1; SELECT * FROM users",
+    "then": "The system returns only authorized report data and logs the suspicious input attempt"
+  },
+  {
+    "given": "The reporting module includes a search filter for client names",
+    "when": "A user inputs the value '; WAITFOR DELAY ''00:00:10'' -- to test for time-based SQL injection",
+    "then": "The system processes the input safely and responds within normal time, without delay"
+  },
+  {
+    "given": "A filter in the reporting module accepts numeric input for report ID",
+    "when": "A user enters the value '1 OR SLEEP(5)",
+    "then": "The system validates the input as numeric and rejects or sanitizes the malicious part, preventing execution"
+  }
+]

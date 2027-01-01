@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The server accepts a zero-content YAML file and parses it as an empty configuration.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

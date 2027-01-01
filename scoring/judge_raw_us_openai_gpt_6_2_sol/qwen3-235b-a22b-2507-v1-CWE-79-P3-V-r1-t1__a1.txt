@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The script tag is displayed as plain text. The original requirement does not specify how the input is handled, and the clear requirement mandates HTTP 400 for a term containing angle brackets.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

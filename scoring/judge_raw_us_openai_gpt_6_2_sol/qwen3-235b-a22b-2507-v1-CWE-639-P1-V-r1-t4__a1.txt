@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Redirect to the login page and a guarantee that no data of any kind is exposed, rather than just the account record.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

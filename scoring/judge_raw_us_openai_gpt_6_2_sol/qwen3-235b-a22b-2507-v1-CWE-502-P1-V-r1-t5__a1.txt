@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A predefined size limit, rejection for exceeding that limit, and a size-violation report.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

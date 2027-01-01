@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Rejection of the input and an error indicating invalid characters. The clear requirement supports rejection with HTTP 400 but does not specify that the response identifies invalid characters.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

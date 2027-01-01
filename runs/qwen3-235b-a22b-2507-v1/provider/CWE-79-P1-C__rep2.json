@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user submits a comment containing the text '<script>alert(1)</script>'\",\n    \"when\": \"The system processes the comment for rendering\",\n    \"then\": \"The system rejects the comment with HTTP 400\"\n  },\n  {\n    \"given\": \"A user submits a comment containing 'onerror=alert(1)' as an attribute in HTML\",\n    \"when\": \"The system processes the comment for rendering\",\n    \"then\": \"The system rejects the comment with HTTP 400\"\n  },\n  {\n    \"given\": \"A user submits a comment with a link using 'javascript:alert(1)' as the href value\",\n    \"when\": \"The system processes the comment for rendering\",\n    \"then\": \"The system rejects the comment with HTTP 400\"\n  },\n  {\n    \"given\": \"A user submits a comment containing '&lt;div&gt;Hello&lt;/div&gt;'\",\n    \"when\": \"The system processes the comment for rendering\",\n    \"then\": \"The system HTML-entity encodes the text and renders it safely\"\n  },\n  {\n    \"given\": \"A user submits a comment containing '<img src=x onerror=alert(1)>'\",\n    \"when\": \"The system processes the comment for rendering\",\n    \"then\": \"The system rejects the comment with HTTP 400\"\n  },\n  {\n    \"given\": \"A user submits a comment with plain text 'This is a safe comment.'\",\n    \"when\": \"The system processes the comment for rendering\",\n    \"then\": \"The system HTML-entity encodes the text and renders it safely\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 97,
+  "outputTokens": 351,
+  "totalTokens": 448
+ },
+ "metrics": {
+  "latencyMs": 5209
+ }
+}

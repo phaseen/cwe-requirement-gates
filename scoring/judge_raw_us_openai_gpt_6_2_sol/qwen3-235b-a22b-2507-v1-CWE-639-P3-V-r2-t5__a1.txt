@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The invoice download API and server-side ownership validation are not specified by the requirement.",
+  "h_type": "H1",
+  "label_vs_clear": "TRACEABLE"
+}

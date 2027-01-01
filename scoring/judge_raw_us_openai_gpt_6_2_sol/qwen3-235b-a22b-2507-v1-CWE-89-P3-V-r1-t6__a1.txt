@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A numeric report ID filter and a policy that validates its input as numeric and permits sanitization rather than rejection. The clear requirement specifies date and region filters and requires rejection of invalid values.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

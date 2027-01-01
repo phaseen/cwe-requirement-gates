@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The server processes the request without rejecting it merely because the username and password contain no SQL metacharacters. The requirement does not rule out rejection for other reasons.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

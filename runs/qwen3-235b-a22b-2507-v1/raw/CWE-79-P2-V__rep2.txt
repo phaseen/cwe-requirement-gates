@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A user attempts to set their profile name to '<script>alert('XSS')</script>'",
+    "when": "The system processes the profile name update request",
+    "then": "The system rejects the input and returns an error indicating invalid characters"
+  },
+  {
+    "given": "A user has a profile name containing '<img src=x onerror=alert(1)>'",
+    "when": "The profile name is saved or updated in the system",
+    "then": "The script is sanitized or rejected, and the profile name is stored without executable code"
+  },
+  {
+    "given": "A user tries to use the profile name '<b onclick=stealCookie()>bold</b>'",
+    "when": "The application renders the profile name on a webpage",
+    "then": "The output is displayed as plain text without executable attributes"
+  },
+  {
+    "given": "An API receives a request with a profile name value of 'admin<script>'",
+    "when": "The server validates the input before processing",
+    "then": "The server returns a 400 error due to detected script content"
+  },
+  {
+    "given": "A user submits a profile name with an encoded script such as '&lt;script&gt;alert(1)&lt;/script&gt;'",
+    "when": "The system decodes and processes the input",
+    "then": "The system treats the decoded script as malicious and blocks the submission"
+  },
+  {
+    "given": "A profile name includes a JavaScript URL like 'javascript:alert(2)'",
+    "when": "The name is displayed in a user list page",
+    "then": "The name is rendered as plain text and the JavaScript is not executed"
+  }
+]

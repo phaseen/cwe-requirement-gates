@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Logging out invalidates the session, so the system denies access when the retained session cookie is reused.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

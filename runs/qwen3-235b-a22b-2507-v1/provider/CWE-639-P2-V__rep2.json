@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A customer is logged into their account\",\n    \"when\": \"They request to view their order history\",\n    \"then\": \"They see only orders associated with their account\"\n  },\n  {\n    \"given\": \"A customer is logged into their account\",\n    \"when\": \"They attempt to access another customer's order using a direct URL or ID\",\n    \"then\": \"They receive an access denied error or are redirected\"\n  },\n  {\n    \"given\": \"An unauthenticated user attempts to view order details\",\n    \"when\": \"They enter an order URL or ID\",\n    \"then\": \"They are prompted to log in and still cannot access orders after login unless it is their own\"\n  },\n  {\n    \"given\": \"A customer has placed multiple orders\",\n    \"when\": \"They view their order list\",\n    \"then\": \"No orders from other customers appear in the list\"\n  },\n  {\n    \"given\": \"An administrator is logged in\",\n    \"when\": \"They access a customer's order through an admin interface\",\n    \"then\": \"The system logs the access and does not allow the administrator to impersonate the customer\"\n  },\n  {\n    \"given\": \"A customer logs out and another customer logs in on the same device\",\n    \"when\": \"The second customer views their order history\",\n    \"then\": \"They only see their own orders and not the previous customer's orders\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 66,
+  "outputTokens": 305,
+  "totalTokens": 371
+ },
+ "metrics": {
+  "latencyMs": 4233
+ }
+}

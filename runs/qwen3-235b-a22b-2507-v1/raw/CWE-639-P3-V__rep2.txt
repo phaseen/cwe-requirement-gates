@@ -1,0 +1,32 @@
+[
+  {
+    "given": "User A is logged in and has access to their own invoice",
+    "when": "User A attempts to download their own invoice",
+    "then": "User A successfully downloads their own invoice"
+  },
+  {
+    "given": "User A is logged in and knows the invoice ID of User B",
+    "when": "User A attempts to download User B's invoice using the invoice ID",
+    "then": "User A is denied access and receives an error message"
+  },
+  {
+    "given": "User B is logged in and has no administrative privileges",
+    "when": "User B tries to access the invoice download endpoint with another user's invoice ID",
+    "then": "The system blocks the request and returns a 403 Forbidden error"
+  },
+  {
+    "given": "An unauthenticated user tries to access an invoice download URL",
+    "when": "The user enters a direct link to a specific invoice",
+    "then": "The system redirects to the login page and does not allow download"
+  },
+  {
+    "given": "User C is logged in and has a valid session",
+    "when": "User C modifies the invoice download request to target another user's invoice via API call",
+    "then": "The server validates ownership and rejects the request"
+  },
+  {
+    "given": "User D is an administrator with audit permissions but not invoice ownership",
+    "when": "User D attempts to download a regular user's invoice for review",
+    "then": "The system denies the download unless explicit access controls allow it"
+  }
+]

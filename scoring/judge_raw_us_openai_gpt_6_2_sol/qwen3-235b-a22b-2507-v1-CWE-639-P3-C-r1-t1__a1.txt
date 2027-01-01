@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 200 and a guaranteed PDF response when the account IDs match; the requirement makes a match necessary, not sufficient, for returning the file.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

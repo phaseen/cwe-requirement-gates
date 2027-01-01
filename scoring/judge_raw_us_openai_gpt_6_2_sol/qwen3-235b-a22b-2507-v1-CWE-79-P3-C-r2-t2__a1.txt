@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The search results page is rendered for a request containing '>', although that request must be rejected.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

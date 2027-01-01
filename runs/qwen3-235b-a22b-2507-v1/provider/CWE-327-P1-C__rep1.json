@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user creates a new account with a plaintext password\",\n    \"when\": \"The system stores the password in the database\",\n    \"then\": \"The password is hashed using bcrypt with a cost factor of 12 and no plaintext, reversible, or MD5/SHA-1 value is stored\"\n  },\n  {\n    \"given\": \"A user updates their existing password\",\n    \"when\": \"The new password is saved to the database\",\n    \"then\": \"The new password is hashed using bcrypt with a cost factor of 12 and not stored in plaintext or using weak hashing algorithms\"\n  },\n  {\n    \"given\": \"A password hash is retrieved from the database for authentication\",\n    \"when\": \"The system compares the provided password with the stored hash\",\n    \"then\": \"The comparison is done using bcrypt's secure comparison method and confirms only if the password matches the bcrypt hash\"\n  },\n  {\n    \"given\": \"An attacker gains access to the database dump\",\n    \"when\": \"They inspect the password storage field in user records\",\n    \"then\": \"They find only bcrypt-hashed values with cost factor 12 and cannot retrieve original passwords\"\n  },\n  {\n    \"given\": \"A legacy system attempts to import user accounts with MD5-hashed passwords\",\n    \"when\": \"The import process runs\",\n    \"then\": \"The system re-hashes each password using bcrypt with cost factor 12 instead of storing the MD5 value\"\n  },\n  {\n    \"given\": \"A developer logs user authentication data for debugging\",\n    \"when\": \"A login attempt occurs\",\n    \"then\": \"The logged data does not include plaintext passwords or weak hashes, only bcrypt-hashed values or no password data at all\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 95,
+  "outputTokens": 372,
+  "totalTokens": 467
+ },
+ "metrics": {
+  "latencyMs": 4498
+ }
+}

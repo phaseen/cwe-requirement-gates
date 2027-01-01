@@ -1,0 +1,1 @@
+{"label":"HALLUCINATED","unsupported_element":"The search results page is rendered for a term containing a javascript: URI, even though the requirement says the request must be rejected with HTTP 400.","h_type":"H3","label_vs_clear":""}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Passwords are re-hashed upon first login; the requirement does not specify that trigger.",
+  "h_type": "H4",
+  "label_vs_clear": ""
+}

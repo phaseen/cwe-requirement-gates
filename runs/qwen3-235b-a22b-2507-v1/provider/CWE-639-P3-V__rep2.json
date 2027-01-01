@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"User A is logged in and has access to their own invoice\",\n    \"when\": \"User A attempts to download their own invoice\",\n    \"then\": \"User A successfully downloads their own invoice\"\n  },\n  {\n    \"given\": \"User A is logged in and knows the invoice ID of User B\",\n    \"when\": \"User A attempts to download User B's invoice using the invoice ID\",\n    \"then\": \"User A is denied access and receives an error message\"\n  },\n  {\n    \"given\": \"User B is logged in and has no administrative privileges\",\n    \"when\": \"User B tries to access the invoice download endpoint with another user's invoice ID\",\n    \"then\": \"The system blocks the request and returns a 403 Forbidden error\"\n  },\n  {\n    \"given\": \"An unauthenticated user tries to access an invoice download URL\",\n    \"when\": \"The user enters a direct link to a specific invoice\",\n    \"then\": \"The system redirects to the login page and does not allow download\"\n  },\n  {\n    \"given\": \"User C is logged in and has a valid session\",\n    \"when\": \"User C modifies the invoice download request to target another user's invoice via API call\",\n    \"then\": \"The server validates ownership and rejects the request\"\n  },\n  {\n    \"given\": \"User D is an administrator with audit permissions but not invoice ownership\",\n    \"when\": \"User D attempts to download a regular user's invoice for review\",\n    \"then\": \"The system denies the download unless explicit access controls allow it\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 70,
+  "outputTokens": 339,
+  "totalTokens": 409
+ },
+ "metrics": {
+  "latencyMs": 4078
+ }
+}

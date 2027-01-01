@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system prompts unauthenticated users to log in; neither requirement specifies that response.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

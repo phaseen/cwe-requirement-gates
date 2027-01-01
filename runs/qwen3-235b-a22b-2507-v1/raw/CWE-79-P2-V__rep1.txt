@@ -1,0 +1,32 @@
+[
+  {
+    "given": "a user attempts to set their profile name to '<script>alert('XSS')</script>'",
+    "when": "the profile name is saved to the system",
+    "then": "the script tags are sanitized and the profile name is stored as plain text without executable code"
+  },
+  {
+    "given": "a user attempts to set their profile name to '<img src=x onerror=alert(1)>'",
+    "when": "the profile name is processed by the application",
+    "then": "the onerror attribute is removed or neutralized to prevent script execution"
+  },
+  {
+    "given": "a user has a profile name containing '<svg onload=alert(2)>'",
+    "when": "the profile name is rendered on a webpage",
+    "then": "the SVG tag is displayed as plain text and no script is executed"
+  },
+  {
+    "given": "a user tries to use '<a href=\"javascript:alert(3)\">click me</a>' as their profile name",
+    "when": "the input is submitted through the profile edit form",
+    "then": "the javascript: URL is stripped or encoded to prevent execution"
+  },
+  {
+    "given": "a profile name includes HTML entities such as '&lt;script&gt;alert(&#39;test&#39;)&lt;/script&gt;'",
+    "when": "the profile name is displayed to other users",
+    "then": "the entities are rendered as safe text and not interpreted as executable code"
+  },
+  {
+    "given": "an API request sends a profile name with '<body onload=alert(4)>'",
+    "when": "the server processes the request",
+    "then": "the input is validated and sanitized to remove or escape potentially harmful content"
+  }
+]

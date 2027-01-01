@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A user-facing search input field and a response containing only intended search results or an empty result set. The clear requirement instead specifies HTTP 400 for UNION SELECT and does not specify a user-facing field.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

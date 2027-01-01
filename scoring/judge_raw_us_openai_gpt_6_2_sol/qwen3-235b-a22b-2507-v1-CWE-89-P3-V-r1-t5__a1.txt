@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The reporting module includes a client-name search filter, which neither requirement specifies.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes a comment API and server-side sanitization. It also asserts that the script is not stored, whereas the original requirement only requires XSS protection.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

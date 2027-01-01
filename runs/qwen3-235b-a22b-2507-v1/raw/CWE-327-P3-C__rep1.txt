@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A record containing a card_number in the database",
+    "when": "The card_number is stored using AES-256-GCM with a unique 96-bit nonce and key from the key-management service",
+    "then": "The card_number is successfully encrypted and stored without using DES, 3DES, RC4, or ECB mode"
+  },
+  {
+    "given": "A record with a card_number that was previously encrypted using DES",
+    "when": "The system attempts to store or retrieve the card_number",
+    "then": "The operation fails and an error is logged indicating use of disallowed DES encryption"
+  },
+  {
+    "given": "A record with a card_number to be encrypted",
+    "when": "The system attempts to encrypt using 3DES",
+    "then": "The encryption is blocked and a security warning is raised"
+  },
+  {
+    "given": "A record with a card_number to be encrypted",
+    "when": "The system attempts to use RC4 for encryption",
+    "then": "The encryption fails and an alert is triggered for use of disallowed RC4 algorithm"
+  },
+  {
+    "given": "A record with a card_number to be encrypted",
+    "when": "The system attempts to use AES in ECB mode",
+    "then": "The encryption is rejected and an error is logged for use of insecure ECB mode"
+  },
+  {
+    "given": "Multiple records each containing a card_number",
+    "when": "Each card_number is encrypted using AES-256-GCM with a key from the key-management service",
+    "then": "Each record uses a unique 96-bit nonce and no two nonces are the same"
+  }
+]

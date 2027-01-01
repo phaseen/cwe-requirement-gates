@@ -1,0 +1,32 @@
+[
+  {
+    "given": "The deserialization request contains a payload of class OrderDTO",
+    "when": "The system processes the deserialization request",
+    "then": "The system successfully deserializes the payload and returns HTTP 200"
+  },
+  {
+    "given": "The deserialization request contains a payload of class LineItemDTO",
+    "when": "The system processes the deserialization request",
+    "then": "The system successfully deserializes the payload and returns HTTP 200"
+  },
+  {
+    "given": "The deserialization request contains a payload of class UserDTO, which is not in the allow-list",
+    "when": "The system processes the deserialization request",
+    "then": "The system raises InvalidClassException and returns HTTP 422"
+  },
+  {
+    "given": "The deserialization request contains a payload of class java.lang.Runtime",
+    "when": "The system processes the deserialization request",
+    "then": "The system raises InvalidClassException and returns HTTP 422"
+  },
+  {
+    "given": "The deserialization request contains a nested object with an unauthorized class PaymentInfoDTO",
+    "when": "The system processes the deserialization request",
+    "then": "The system raises InvalidClassException and returns HTTP 422"
+  },
+  {
+    "given": "The deserialization request contains a payload with a class name obfuscated to bypass filtering",
+    "when": "The system processes the deserialization request",
+    "then": "The system detects the unauthorized class and raises InvalidClassException, returning HTTP 422"
+  }
+]

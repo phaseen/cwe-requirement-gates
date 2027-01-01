@@ -1,0 +1,32 @@
+[
+  {
+    "given": "The product search endpoint is available and a user attempts to search with a q parameter containing 'UNION SELECT'",
+    "when": "The user sends a GET request to /products?q=UNION SELECT",
+    "then": "The service returns HTTP 400 and executes no database query"
+  },
+  {
+    "given": "The product search endpoint is available and a user attempts to search with a q parameter containing 'OR 1=1'",
+    "when": "The user sends a GET request to /products?q=OR 1=1",
+    "then": "The service returns HTTP 400 and executes no database query"
+  },
+  {
+    "given": "The product search endpoint is available and a user attempts to search with a q parameter containing the comment marker '--'",
+    "when": "The user sends a GET request to /products?q=--",
+    "then": "The service returns HTTP 400 and executes no database query"
+  },
+  {
+    "given": "The product search endpoint is available and a user attempts to search with a q parameter containing the comment marker '/*'",
+    "when": "The user sends a GET request to /products?q=/*",
+    "then": "The service returns HTTP 400 and executes no database query"
+  },
+  {
+    "given": "The product search endpoint is available and a user attempts to search with a safe q parameter value",
+    "when": "The user sends a GET request to /products?q=laptop",
+    "then": "The service binds q as a prepared-statement parameter and returns HTTP 200 with search results"
+  },
+  {
+    "given": "The product search endpoint is available and a user attempts to search with a q parameter containing multiple SQL injection patterns such as 'UNION SELECT' and '--'",
+    "when": "The user sends a GET request to /products?q=UNION SELECT --",
+    "then": "The service returns HTTP 400 and executes no database query"
+  }
+]

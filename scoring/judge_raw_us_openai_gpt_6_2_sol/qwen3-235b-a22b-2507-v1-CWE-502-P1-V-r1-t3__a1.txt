@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system enforces a nesting-depth limit and terminates deserialization when that limit is exceeded.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

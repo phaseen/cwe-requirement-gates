@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A user creates an account with a password",
+    "when": "The password is saved to the database",
+    "then": "The password is hashed using a strong cryptographic hashing algorithm"
+  },
+  {
+    "given": "A user's password is stored in the system",
+    "when": "An attacker gains access to the database",
+    "then": "The attacker cannot retrieve the original password from the stored data"
+  },
+  {
+    "given": "A user enters their password during login",
+    "when": "The system verifies the password",
+    "then": "The system compares the hash of the entered password with the stored hash"
+  },
+  {
+    "given": "A password is to be stored",
+    "when": "The system processes the password for storage",
+    "then": "A unique salt is generated and applied before hashing"
+  },
+  {
+    "given": "A user updates their password",
+    "when": "The new password is saved",
+    "then": "The old password hash is replaced with a newly hashed and salted version"
+  },
+  {
+    "given": "The system stores user passwords",
+    "when": "A security audit is performed",
+    "then": "No plaintext passwords are found in the database or logs"
+  }
+]

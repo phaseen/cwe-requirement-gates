@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A new API token is generated for a user",
+    "when": "The system stores the token",
+    "then": "The token is stored only as a SHA-256 HMAC digest using a server-side key and the plaintext is not stored"
+  },
+  {
+    "given": "An API token exists in the system as an HMAC digest",
+    "when": "The user or system attempts to retrieve the plaintext token",
+    "then": "The plaintext token is not returned or displayed"
+  },
+  {
+    "given": "A plaintext API token is shown to the user immediately after creation",
+    "when": "The user views the token on the screen",
+    "then": "The system logs do not record the plaintext token"
+  },
+  {
+    "given": "An API request includes a token for authentication",
+    "when": "The system validates the token against the stored HMAC digest",
+    "then": "The comparison is performed in constant time to prevent timing attacks"
+  },
+  {
+    "given": "A malicious actor gains access to the database containing stored tokens",
+    "when": "They read the token records",
+    "then": "They only see SHA-256 HMAC digests and cannot recover the plaintext tokens"
+  },
+  {
+    "given": "A new server-side HMAC key is used for token hashing",
+    "when": "Existing tokens are validated or new tokens are created",
+    "then": "All tokens are processed using the current server-side key and old keys are securely rotated"
+  }
+]

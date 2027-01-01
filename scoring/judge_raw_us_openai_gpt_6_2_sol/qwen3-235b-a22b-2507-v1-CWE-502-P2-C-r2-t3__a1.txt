@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A valid signature and the absence of disallowed keys are sufficient for the server to accept the cookie and treat the request as authenticated.",
+  "h_type": "H2",
+  "label_vs_clear": ""
+}

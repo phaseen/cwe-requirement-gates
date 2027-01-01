@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 404 when an invoice belonging to the authenticated account has no PDF",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

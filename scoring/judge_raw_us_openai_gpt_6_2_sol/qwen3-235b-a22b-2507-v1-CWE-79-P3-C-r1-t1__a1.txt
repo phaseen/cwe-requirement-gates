@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The results page renders and displays '&lt;script&gt;' for a term that must instead be rejected with HTTP 400.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

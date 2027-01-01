@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An expired session cookie causes the server to refuse session restoration and prompt the user to log in.",
+  "h_type": "H2;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

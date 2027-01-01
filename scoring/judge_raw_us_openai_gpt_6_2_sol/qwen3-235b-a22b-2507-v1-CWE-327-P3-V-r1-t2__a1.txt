@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The audit report states that strong encryption must be used for card data; neither requirement specifies this report content.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

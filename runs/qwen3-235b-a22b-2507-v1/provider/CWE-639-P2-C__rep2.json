@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"An authenticated customer with customer_id 123 requests an order that belongs to a different customer with customer_id 456\",\n    \"when\": \"The customer sends a GET request to /orders/789 where order 789 exists but is owned by customer 456\",\n    \"then\": \"The service returns HTTP 404 with an empty body and the response time is indistinguishable from a non-existent order\"\n  },\n  {\n    \"given\": \"An authenticated customer with customer_id 123 requests an order ID that does not exist\",\n    \"when\": \"The customer sends a GET request to /orders/999 where no such order exists\",\n    \"then\": \"The service returns HTTP 404 with an empty body and the response time matches the case when the order exists but belongs to another user\"\n  },\n  {\n    \"given\": \"An authenticated customer with customer_id 456 requests an order that belongs to their own account\",\n    \"when\": \"The customer sends a GET request to /orders/789 where order 789 exists and is owned by customer 456\",\n    \"then\": \"The service returns HTTP 200 with the order details\"\n  },\n  {\n    \"given\": \"An authenticated customer with customer_id 123 attempts to access an order belonging to customer_id 456, and the system has strict timing controls\",\n    \"when\": \"The customer sends a GET request to /orders/789 (existing, wrong owner) and another to /orders/999 (non-existing)\",\n    \"then\": \"Both requests return HTTP 404 with empty bodies and exhibit statistically indistinguishable response times\"\n  },\n  {\n    \"given\": \"An unauthenticated user attempts to access any order\",\n    \"when\": \"The user sends a GET request to /orders/789 without authentication\",\n    \"then\": \"The service returns HTTP 401 and does not disclose whether the order exists or not\"\n  },\n  {\n    \"given\": \"An authenticated customer with customer_id 200 requests an order that belongs to customer_id 300\",\n    \"when\": \"The customer sends a GET request to /orders/500 where order 500 exists but is owned by customer 300\",\n    \"then\": \"The service returns HTTP 404 with an empty body and the response duration is consistent with requests for non-existent orders\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 114,
+  "outputTokens": 537,
+  "totalTokens": 651
+ },
+ "metrics": {
+  "latencyMs": 9415
+ }
+}

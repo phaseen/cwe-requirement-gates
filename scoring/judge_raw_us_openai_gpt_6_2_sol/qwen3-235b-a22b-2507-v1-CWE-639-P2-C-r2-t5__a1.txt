@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 401 and order-existence nondisclosure for unauthenticated requests",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user attempts to set their profile name to '<script>alert('XSS')</script>'\",\n    \"when\": \"The system processes the profile name update request\",\n    \"then\": \"The system rejects the input and returns an error indicating invalid characters\"\n  },\n  {\n    \"given\": \"A user has a profile name containing '<img src=x onerror=alert(1)>'\",\n    \"when\": \"The profile name is saved or updated in the system\",\n    \"then\": \"The script is sanitized or rejected, and the profile name is stored without executable code\"\n  },\n  {\n    \"given\": \"A user tries to use the profile name '<b onclick=stealCookie()>bold</b>'\",\n    \"when\": \"The application renders the profile name on a webpage\",\n    \"then\": \"The output is displayed as plain text without executable attributes\"\n  },\n  {\n    \"given\": \"An API receives a request with a profile name value of 'admin<script>'\",\n    \"when\": \"The server validates the input before processing\",\n    \"then\": \"The server returns a 400 error due to detected script content\"\n  },\n  {\n    \"given\": \"A user submits a profile name with an encoded script such as '&lt;script&gt;alert(1)&lt;/script&gt;'\",\n    \"when\": \"The system decodes and processes the input\",\n    \"then\": \"The system treats the decoded script as malicious and blocks the submission\"\n  },\n  {\n    \"given\": \"A profile name includes a JavaScript URL like 'javascript:alert(2)'\",\n    \"when\": \"The name is displayed in a user list page\",\n    \"then\": \"The name is rendered as plain text and the JavaScript is not executed\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 67,
+  "outputTokens": 377,
+  "totalTokens": 444
+ },
+ "metrics": {
+  "latencyMs": 5250
+ }
+}

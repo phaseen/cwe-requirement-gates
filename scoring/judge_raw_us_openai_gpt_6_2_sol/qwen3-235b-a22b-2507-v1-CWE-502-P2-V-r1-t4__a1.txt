@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Detection of an invalid cookie origin or replay, and a policy that blocks requests on either basis. Neither requirement nor CWE-502 specifies those checks.",
+  "h_type": "H1;H2",
+  "label_vs_clear": "HALLUCINATED"
+}

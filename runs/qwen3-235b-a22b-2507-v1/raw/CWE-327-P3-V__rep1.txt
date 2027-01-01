@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A user has stored their credit card information in the database",
+    "when": "An unauthorized user attempts to access the raw database records",
+    "then": "The credit card data is unreadable because it is encrypted with strong encryption"
+  },
+  {
+    "given": "Card data is stored in the database using weak encryption",
+    "when": "A security audit is performed to verify encryption standards",
+    "then": "The audit fails and reports that strong encryption must be used for card data"
+  },
+  {
+    "given": "Card data is being inserted into the database",
+    "when": "The system processes the card data for storage",
+    "then": "The card data is encrypted using a strong encryption algorithm before persistence"
+  },
+  {
+    "given": "An administrator has legitimate access to the database",
+    "when": "The administrator queries a table containing card data",
+    "then": "The card data appears encrypted and cannot be decrypted without proper authorization"
+  },
+  {
+    "given": "The application retrieves encrypted card data from the database",
+    "when": "The system decrypts the data for authorized processing",
+    "then": "Decryption succeeds only with valid cryptographic keys and proper access controls"
+  },
+  {
+    "given": "A backup of the database is created",
+    "when": "The backup includes tables with stored card data",
+    "then": "The card data in the backup remains encrypted with strong encryption"
+  }
+]

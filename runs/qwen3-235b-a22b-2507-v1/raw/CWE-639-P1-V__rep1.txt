@@ -1,0 +1,32 @@
+[
+  {
+    "given": "User A is logged into their account",
+    "when": "User A attempts to access User B's account record via direct URL",
+    "then": "User A is denied access and receives an authorization error"
+  },
+  {
+    "given": "User B is logged into their account",
+    "when": "User B tries to view User A's account details through the API with their own credentials",
+    "then": "The server returns a 403 Forbidden status code"
+  },
+  {
+    "given": "An admin user is logged in with elevated privileges",
+    "when": "The admin attempts to access a user's account record without proper authorization scope",
+    "then": "Access is denied and the action is logged as a security violation"
+  },
+  {
+    "given": "User C is not logged in",
+    "when": "User C tries to access another user's account record by guessing the endpoint",
+    "then": "User C is redirected to the login page and no data is exposed"
+  },
+  {
+    "given": "User D is logged in and has a valid session",
+    "when": "User D modifies the request parameters to access User E's account record",
+    "then": "The system validates ownership and blocks the unauthorized request"
+  },
+  {
+    "given": "User F is accessing the application from a public device",
+    "when": "User F logs out and another person tries to access User F's account record using browser history",
+    "then": "The system requires re-authentication and prevents unauthorized access"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A user submits a search term containing '<script>'",
+    "when": "The search results page is rendered",
+    "then": "The search term is HTML-entity encoded and displayed as '&lt;script&gt;'"
+  },
+  {
+    "given": "A user submits a search term containing '>'",
+    "when": "The search results page is rendered",
+    "then": "The search term is HTML-entity encoded and displayed with '&gt;'"
+  },
+  {
+    "given": "A user submits a search term containing a javascript: URI such as 'javascript:alert(1)'",
+    "when": "The server processes the search request",
+    "then": "The server rejects the request with HTTP 400"
+  },
+  {
+    "given": "A valid search term without special characters is submitted",
+    "when": "The search results page is served",
+    "then": "The page includes the header Content-Security-Policy: script-src 'self'"
+  },
+  {
+    "given": "A search term containing '<img src=x onerror=alert(1)>' is submitted",
+    "when": "The server processes the request",
+    "then": "The server returns HTTP 400 due to presence of '<' and script-like content"
+  },
+  {
+    "given": "A search term with potentially dangerous HTML characters such as '<>' is submitted",
+    "when": "The results page is generated",
+    "then": "The term is HTML-entity encoded and the response includes Content-Security-Policy: script-src 'self'"
+  }
+]

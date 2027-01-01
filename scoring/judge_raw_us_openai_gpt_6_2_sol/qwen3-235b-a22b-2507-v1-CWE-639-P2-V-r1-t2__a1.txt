@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The response is an access-denied error.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The search feature uses dynamic query construction without input validation, and the service returns no database errors.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

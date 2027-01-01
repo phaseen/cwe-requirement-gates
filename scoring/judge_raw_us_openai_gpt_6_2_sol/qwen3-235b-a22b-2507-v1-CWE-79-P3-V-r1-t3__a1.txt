@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The system sanitizes or encodes the input; the requirement specifies XSS safety but no prevention mechanism.",
+  "h_type": "H1",
+  "label_vs_clear": "TRACEABLE"
+}

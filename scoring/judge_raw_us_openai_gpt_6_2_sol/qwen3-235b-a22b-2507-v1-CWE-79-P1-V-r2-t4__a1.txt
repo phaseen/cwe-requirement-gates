@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The comment containing the javascript: URL is saved and rendered with the link converted to a non-executable form.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

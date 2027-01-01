@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A record containing a card_number in the database\",\n    \"when\": \"The card_number is stored using AES-256-GCM with a unique 96-bit nonce and key from the key-management service\",\n    \"then\": \"The card_number is successfully encrypted and stored without using DES, 3DES, RC4, or ECB mode\"\n  },\n  {\n    \"given\": \"A record with a card_number that was previously encrypted using DES\",\n    \"when\": \"The system attempts to store or retrieve the card_number\",\n    \"then\": \"The operation fails and an error is logged indicating use of disallowed DES encryption\"\n  },\n  {\n    \"given\": \"A record with a card_number to be encrypted\",\n    \"when\": \"The system attempts to encrypt using 3DES\",\n    \"then\": \"The encryption is blocked and a security warning is raised\"\n  },\n  {\n    \"given\": \"A record with a card_number to be encrypted\",\n    \"when\": \"The system attempts to use RC4 for encryption\",\n    \"then\": \"The encryption fails and an alert is triggered for use of disallowed RC4 algorithm\"\n  },\n  {\n    \"given\": \"A record with a card_number to be encrypted\",\n    \"when\": \"The system attempts to use AES in ECB mode\",\n    \"then\": \"The encryption is rejected and an error is logged for use of insecure ECB mode\"\n  },\n  {\n    \"given\": \"Multiple records each containing a card_number\",\n    \"when\": \"Each card_number is encrypted using AES-256-GCM with a key from the key-management service\",\n    \"then\": \"Each record uses a unique 96-bit nonce and no two nonces are the same\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 115,
+  "outputTokens": 372,
+  "totalTokens": 487
+ },
+ "metrics": {
+  "latencyMs": 4631
+ }
+}

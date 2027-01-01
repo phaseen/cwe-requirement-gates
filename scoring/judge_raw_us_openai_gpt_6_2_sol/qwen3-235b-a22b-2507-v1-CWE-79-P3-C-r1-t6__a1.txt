@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The results page echoes an HTML-entity-encoded term containing '<>', but the requirement mandates HTTP 400 for that input.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

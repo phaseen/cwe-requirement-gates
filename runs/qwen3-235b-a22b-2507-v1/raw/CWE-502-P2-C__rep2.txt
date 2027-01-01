@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A request with a session cookie that has an invalid HMAC-SHA256 signature",
+    "when": "The server receives the request and attempts to verify the cookie's signature",
+    "then": "The server discards the cookie and returns HTTP 401 Unauthorized"
+  },
+  {
+    "given": "A request with a session cookie containing an additional key 'admin' besides user_id, roles, and expires_at",
+    "when": "The server receives the request and inspects the cookie contents",
+    "then": "The server discards the cookie and returns HTTP 401 Unauthorized"
+  },
+  {
+    "given": "A request with a session cookie that is properly signed with HMAC-SHA256 and contains only user_id, roles, and expires_at",
+    "when": "The server receives the request and verifies the signature and structure",
+    "then": "The server accepts the cookie and processes the request as authenticated"
+  },
+  {
+    "given": "A request with a session cookie missing the 'roles' key but otherwise valid",
+    "when": "The server receives the request and validates the cookie structure",
+    "then": "The server discards the cookie and returns HTTP 401 Unauthorized"
+  },
+  {
+    "given": "A request with a session cookie that has a valid signature but has been tampered with to include a 'token' field",
+    "when": "The server receives the request and checks the allowed keys in the cookie",
+    "then": "The server discards the cookie and returns HTTP 401 Unauthorized"
+  },
+  {
+    "given": "A request with no session cookie present",
+    "when": "The server receives the request and checks for authentication",
+    "then": "The server treats the request as unauthenticated and returns HTTP 401 Unauthorized"
+  }
+]

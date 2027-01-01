@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user enters a search query containing a single quote followed by SQL code\",\n    \"when\": \"The search query is submitted to the application\",\n    \"then\": \"The application sanitizes or parameterizes the input and returns no SQL error or unexpected data\"\n  },\n  {\n    \"given\": \"A search field accepts user input with a UNION SELECT statement designed to extract additional data\",\n    \"when\": \"The malicious query is executed through the search interface\",\n    \"then\": \"The application prevents the injection and returns only intended search results or an error message without exposing database structure\"\n  },\n  {\n    \"given\": \"A user submits a search string containing semicolons and DROP TABLE commands\",\n    \"when\": \"The application processes the search request\",\n    \"then\": \"The application rejects or neutralizes the dangerous input and does not execute unintended database commands\"\n  },\n  {\n    \"given\": \"The search functionality uses dynamic query concatenation without input validation\",\n    \"when\": \"A specially crafted input with SQL meta-characters is provided\",\n    \"then\": \"The system uses parameterized queries or prepared statements to prevent execution of malicious SQL\"\n  },\n  {\n    \"given\": \"An attacker attempts to exploit the search field using a boolean-based SQL injection payload\",\n    \"when\": \"The payload is submitted and the application processes it\",\n    \"then\": \"The application returns consistent behavior regardless of the payload and does not leak database information\"\n  },\n  {\n    \"given\": \"A search input includes a time-based SQL injection attempt such as 'WAITFOR DELAY'\",\n    \"when\": \"The query is processed by the backend database\",\n    \"then\": \"The application does not exhibit delayed responses and prevents execution of time-based commands\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 67,
+  "outputTokens": 369,
+  "totalTokens": 436
+ },
+ "metrics": {
+  "latencyMs": 6127
+ }
+}

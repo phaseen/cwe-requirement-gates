@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement does not specify an approved hashing algorithm policy or name bcrypt, scrypt, or Argon2. The clear requirement specifies bcrypt only, but the test treats scrypt and Argon2 as permitted alternatives.",
+  "h_type": "H2",
+  "label_vs_clear": "HALLUCINATED"
+}

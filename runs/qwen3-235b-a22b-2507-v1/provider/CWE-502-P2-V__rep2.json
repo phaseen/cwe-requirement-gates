@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user's session data is stored in an encrypted cookie\",\n    \"when\": \"The cookie is modified by the user before being sent back to the server\",\n    \"then\": \"The server rejects the session data and invalidates the session\"\n  },\n  {\n    \"given\": \"A user accesses the application with a valid session cookie\",\n    \"when\": \"The session cookie is expired\",\n    \"then\": \"The server refuses to restore the session and prompts the user to log in\"\n  },\n  {\n    \"given\": \"An attacker intercepts a session cookie from a previous user session\",\n    \"when\": \"The attacker attempts to replay the cookie to gain access\",\n    \"then\": \"The server detects the invalid or reused session and blocks the request\"\n  },\n  {\n    \"given\": \"Session data is serialized and stored in a cookie\",\n    \"when\": \"The cookie contains malformed or unexpected data types\",\n    \"then\": \"The server safely handles the deserialization and rejects the session\"\n  },\n  {\n    \"given\": \"A user logs out of the application\",\n    \"when\": \"The session cookie remains in the browser\",\n    \"then\": \"The server no longer accepts the cookie for session restoration\"\n  },\n  {\n    \"given\": \"A session cookie is marked as HttpOnly and Secure\",\n    \"when\": \"A script attempts to access the cookie via client-side JavaScript\",\n    \"then\": \"The browser prevents access to the cookie, protecting it from XSS attacks\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 68,
+  "outputTokens": 320,
+  "totalTokens": 388
+ },
+ "metrics": {
+  "latencyMs": 3743
+ }
+}

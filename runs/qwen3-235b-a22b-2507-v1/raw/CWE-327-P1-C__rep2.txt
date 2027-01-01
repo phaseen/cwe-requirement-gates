@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A user creates a new account with a plaintext password",
+    "when": "The system stores the password in the database",
+    "then": "The password is hashed using bcrypt with a cost factor of 12 and no plaintext, reversible, or MD5/SHA-1 value is stored"
+  },
+  {
+    "given": "A user updates their existing password",
+    "when": "The new password is saved to the database",
+    "then": "The new password is hashed using bcrypt with a cost factor of 12 and not stored in plaintext or using weak hashing algorithms"
+  },
+  {
+    "given": "A password hash is retrieved from the database for authentication",
+    "when": "The system compares the provided password with the stored hash",
+    "then": "The comparison is done using bcrypt's secure comparison function and confirms only if the bcrypt hash matches"
+  },
+  {
+    "given": "An attacker gains access to the database containing user credentials",
+    "when": "They examine the stored password values",
+    "then": "They find only bcrypt-hashed values with cost factor 12 and cannot retrieve original passwords"
+  },
+  {
+    "given": "A legacy system migrates user accounts with MD5-hashed passwords",
+    "when": "The passwords are imported into the new system",
+    "then": "The MD5 hashes are not stored; passwords are re-hashed using bcrypt with cost factor 12 upon first login"
+  },
+  {
+    "given": "A developer attempts to log or debug user password data during registration",
+    "when": "The registration process executes",
+    "then": "No plaintext password appears in logs; only the bcrypt-hashed value may be stored, and even that should be restricted"
+  }
+]

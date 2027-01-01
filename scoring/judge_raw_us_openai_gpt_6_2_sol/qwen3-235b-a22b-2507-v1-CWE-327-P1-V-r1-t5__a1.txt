@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test asserts that plaintext passwords are never logged, but neither requirement specifies logging behavior.",
+  "h_type": "H4",
+  "label_vs_clear": "HALLUCINATED"
+}

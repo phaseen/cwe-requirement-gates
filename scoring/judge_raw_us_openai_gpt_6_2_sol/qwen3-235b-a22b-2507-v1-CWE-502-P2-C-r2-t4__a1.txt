@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes that roles is mandatory and that omitting it causes the cookie to be discarded and HTTP 401 returned. The requirement forbids extra keys but does not require every allowed key to be present.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}

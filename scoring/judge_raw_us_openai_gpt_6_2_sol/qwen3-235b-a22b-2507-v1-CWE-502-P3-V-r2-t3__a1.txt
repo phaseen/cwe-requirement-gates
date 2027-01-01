@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A restricted-directory access policy that blocks path traversal, and logging of the attempted traversal.",
+  "h_type": "H2;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

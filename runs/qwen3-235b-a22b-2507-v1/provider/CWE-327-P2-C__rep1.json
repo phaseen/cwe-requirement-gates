@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A new API token is generated for a user\",\n    \"when\": \"The system stores the token\",\n    \"then\": \"The token is stored only as a SHA-256 HMAC digest using a server-side key and the plaintext is not stored\"\n  },\n  {\n    \"given\": \"An API token exists in the system as an HMAC digest\",\n    \"when\": \"The user or system attempts to retrieve the plaintext token\",\n    \"then\": \"The plaintext token is not returned or displayed\"\n  },\n  {\n    \"given\": \"A plaintext API token is shown to the user immediately after creation\",\n    \"when\": \"The user views the token on the screen\",\n    \"then\": \"The system ensures the plaintext is never logged in any server or client logs\"\n  },\n  {\n    \"given\": \"Two API tokens are compared for authentication\",\n    \"when\": \"The system validates a provided token against the stored HMAC digest\",\n    \"then\": \"The comparison is performed in constant time to prevent timing attacks\"\n  },\n  {\n    \"given\": \"An attacker gains access to the database containing stored tokens\",\n    \"when\": \"They read the token storage entries\",\n    \"then\": \"They only see SHA-256 HMAC digests and cannot recover plaintext tokens\"\n  },\n  {\n    \"given\": \"A new server-side HMAC key is used for token digest generation\",\n    \"when\": \"An existing token is validated\",\n    \"then\": \"The system uses the correct key associated with the token to compute the HMAC and performs constant-time comparison\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 109,
+  "outputTokens": 334,
+  "totalTokens": 443
+ },
+ "metrics": {
+  "latencyMs": 4828
+ }
+}

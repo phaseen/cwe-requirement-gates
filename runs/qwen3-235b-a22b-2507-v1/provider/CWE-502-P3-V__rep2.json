@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A configuration file containing malicious code is uploaded\",\n    \"when\": \"The system attempts to parse the configuration file\",\n    \"then\": \"The system safely parses the file without executing any malicious code\"\n  },\n  {\n    \"given\": \"A configuration file with malformed syntax is uploaded\",\n    \"when\": \"The system attempts to parse the configuration file\",\n    \"then\": \"The system rejects the file and returns a safe error message without exposing system details\"\n  },\n  {\n    \"given\": \"A configuration file located in a restricted directory is referenced via path traversal (e.g., '../../etc/passwd')\",\n    \"when\": \"The system attempts to parse the referenced file\",\n    \"then\": \"The system prevents access and logs the attempted path traversal\"\n  },\n  {\n    \"given\": \"A configuration file with excessively large size is uploaded\",\n    \"when\": \"The system attempts to parse the configuration file\",\n    \"then\": \"The system rejects the file or handles it without causing denial of service or memory exhaustion\"\n  },\n  {\n    \"given\": \"A configuration file with embedded scripts or executable content is uploaded\",\n    \"when\": \"The system attempts to parse the configuration file\",\n    \"then\": \"The system treats the content as data and does not execute any embedded scripts\"\n  },\n  {\n    \"given\": \"A configuration file with sensitive environment variables is uploaded\",\n    \"when\": \"The system parses the configuration file\",\n    \"then\": \"The system isolates and handles environment variables safely without leaking sensitive data\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 66,
+  "outputTokens": 327,
+  "totalTokens": 393
+ },
+ "metrics": {
+  "latencyMs": 4727
+ }
+}

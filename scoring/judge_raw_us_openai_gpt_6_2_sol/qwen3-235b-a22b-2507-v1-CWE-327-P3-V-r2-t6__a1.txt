@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A secure service that provides decrypted card data to authorized components, decryption restricted to a secure environment, and guarantees against exposure in logs or network traffic.",
+  "h_type": "H1;H2;H3;H4",
+  "label_vs_clear": "HALLUCINATED"
+}

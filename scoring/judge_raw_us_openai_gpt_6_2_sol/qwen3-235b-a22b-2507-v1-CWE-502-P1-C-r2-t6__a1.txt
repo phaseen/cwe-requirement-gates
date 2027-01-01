@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The requirement specifies InvalidClassException and HTTP 422 for a class outside the allow list, not for an empty request or one with no class identifier.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

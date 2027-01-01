@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 200 for a valid submission; submission via an API.",
+  "h_type": "H3;H1",
+  "label_vs_clear": ""
+}

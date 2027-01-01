@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The event handler is stripped out and the modified comment is displayed. The original requirement does not specify this behavior, and the clear requirement instead requires rejection of input containing event handlers.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

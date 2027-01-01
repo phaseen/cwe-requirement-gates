@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The search results page is rendered for the rejected search term.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

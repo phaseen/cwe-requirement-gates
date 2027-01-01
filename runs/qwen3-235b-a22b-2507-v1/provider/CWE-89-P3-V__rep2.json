@@ -1,0 +1,21 @@
+{
+ "output": {
+  "message": {
+   "role": "assistant",
+   "content": [
+    {
+     "text": "[\n  {\n    \"given\": \"A user accesses the reporting module with a filter input field\",\n    \"when\": \"The user enters a SQL injection payload such as ' OR '1'='1\",\n    \"then\": \"The system sanitizes the input and returns no unauthorized data or error messages revealing database structure\"\n  },\n  {\n    \"given\": \"A user attempts to exploit the date filter in the reporting module\",\n    \"when\": \"The user submits the input '); DROP TABLE reports; --\",\n    \"then\": \"The system rejects or escapes the input and continues to function without executing malicious SQL\"\n  },\n  {\n    \"given\": \"The reporting module accepts a numeric filter for report ID\",\n    \"when\": \"The user inputs a string with SQL meta-characters like '1; WAITFOR DELAY ''00:00:10'' --\",\n    \"then\": \"The system validates the input type and blocks or sanitizes the request to prevent time-based SQL injection\"\n  },\n  {\n    \"given\": \"A filter in the reporting module allows text search on customer names\",\n    \"when\": \"The user enters a UNION SELECT attack string to extract database schema: ' UNION SELECT table_name FROM information_schema.tables --\",\n    \"then\": \"The application uses parameterized queries and returns only legitimate customer results or an empty result set\"\n  },\n  {\n    \"given\": \"The reporting module supports multiple filter parameters including category and status\",\n    \"when\": \"An attacker manipulates the query string with encoded SQL injection: %27%20OR%201=1--\",\n    \"then\": \"The system decodes and sanitizes the input, preventing SQL injection and displaying only authorized reports\"\n  },\n  {\n    \"given\": \"A user has administrative access to the reporting module\",\n    \"when\": \"The user accidentally pastes a malicious filter value containing SQL commands from a compromised source\",\n    \"then\": \"The system treats the input as untrusted and applies input validation or prepared statements to prevent execution\"\n  }\n]"
+    }
+   ]
+  }
+ },
+ "stopReason": "end_turn",
+ "usage": {
+  "inputTokens": 72,
+  "outputTokens": 425,
+  "totalTokens": 497
+ },
+ "metrics": {
+  "latencyMs": 4841
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "API tokens must be transmitted over HTTPS.",
+  "h_type": "H1",
+  "label_vs_clear": "HALLUCINATED"
+}

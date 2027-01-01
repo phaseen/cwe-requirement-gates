@@ -1,0 +1,32 @@
+[
+  {
+    "given": "An authenticated customer with customer_id 123",
+    "when": "A GET request is made to /orders/999 where the order exists but belongs to customer_id 456",
+    "then": "The service returns HTTP 404 with an empty body and response time does not indicate the order exists"
+  },
+  {
+    "given": "An authenticated customer with customer_id 123",
+    "when": "A GET request is made to /orders/998 where the order does not exist",
+    "then": "The service returns HTTP 404 with an empty body and response time is indistinguishable from when the order exists but belongs to another customer"
+  },
+  {
+    "given": "An authenticated customer with customer_id 456",
+    "when": "A GET request is made to /orders/777 where the order exists and belongs to customer_id 456",
+    "then": "The service returns HTTP 200 with the order details"
+  },
+  {
+    "given": "An authenticated customer with customer_id 123",
+    "when": "A GET request is made to /orders/invalid_id with a malformed order_id",
+    "then": "The service returns HTTP 400 with an empty or error body"
+  },
+  {
+    "given": "An unauthenticated customer",
+    "when": "A GET request is made to /orders/999",
+    "then": "The service returns HTTP 401 and does not disclose whether the order exists"
+  },
+  {
+    "given": "An authenticated customer with customer_id 789",
+    "when": "A GET request is made to /orders/1000 where the order exists but belongs to customer_id 101",
+    "then": "The service returns HTTP 404 with an empty body and response time is consistent with non-existent order access"
+  }
+]

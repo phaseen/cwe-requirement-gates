@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Input sanitization and the guarantee that error responses do not reveal database structure.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

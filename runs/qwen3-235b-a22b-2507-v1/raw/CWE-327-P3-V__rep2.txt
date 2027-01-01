@@ -1,0 +1,32 @@
+[
+  {
+    "given": "A user's card data is stored in the database",
+    "when": "An unauthorized user attempts to access the raw database records",
+    "then": "The card data is unreadable because it is encrypted with strong encryption"
+  },
+  {
+    "given": "Card data has been entered and saved by a legitimate user",
+    "when": "The system retrieves the card data for authorized processing",
+    "then": "The data is successfully decrypted and validated for use"
+  },
+  {
+    "given": "The database is compromised and exported by an attacker",
+    "when": "The attacker examines the card data fields in the exported data",
+    "then": "The card data appears as ciphertext and cannot be reversed without the encryption key"
+  },
+  {
+    "given": "The encryption standard used is AES-256",
+    "when": "A security audit evaluates the encryption method for card data at rest",
+    "then": "The audit confirms that strong encryption as defined by industry standards is implemented"
+  },
+  {
+    "given": "Legacy card data was stored unencrypted",
+    "when": "A data migration process runs to apply strong encryption to all existing card records",
+    "then": "All previously unencrypted card data is now encrypted using strong encryption"
+  },
+  {
+    "given": "An authorized system component needs to process card data",
+    "when": "It requests decrypted card data from the secure service",
+    "then": "The data is decrypted only within a secure environment and not exposed in logs or network traffic"
+  }
+]

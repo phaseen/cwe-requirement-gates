@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "An access-denied error or redirect is not specified by the original requirement. The clear requirement specifies HTTP 404 with an empty body, not an access-denied error or redirect.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

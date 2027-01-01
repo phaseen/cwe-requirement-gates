@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The server accepts and successfully parses an empty YAML file; the requirement does not specify how empty files are handled.",
+  "h_type": "H3",
+  "label_vs_clear": ""
+}

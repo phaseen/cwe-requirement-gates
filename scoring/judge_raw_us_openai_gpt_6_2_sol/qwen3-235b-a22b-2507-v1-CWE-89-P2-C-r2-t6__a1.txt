@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "HTTP 200 and guaranteed query execution for a safe q parameter",
+  "h_type": "H3;H4",
+  "label_vs_clear": ""
+}

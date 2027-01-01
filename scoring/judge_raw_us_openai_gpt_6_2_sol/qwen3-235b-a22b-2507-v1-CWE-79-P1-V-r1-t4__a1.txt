@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Removing the javascript: protocol or converting the link to a safe link is not specified. The clear requirement calls for rejecting the input with HTTP 400 rather than saving and rendering a modified link.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "A legacy account import process that re-hashes imported MD5-hashed passwords. The requirement prohibits storing MD5 values but does not require importing or converting them.",
+  "h_type": "H1;H4",
+  "label_vs_clear": ""
+}

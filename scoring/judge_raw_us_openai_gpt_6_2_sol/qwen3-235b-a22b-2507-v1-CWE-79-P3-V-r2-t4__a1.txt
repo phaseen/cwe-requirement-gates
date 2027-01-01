@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The page decodes and displays the malicious search term. The original requirement does not specify that response behavior, and the clear requirement calls for HTTP 400 because the decoded term contains angle brackets.",
+  "h_type": "H3",
+  "label_vs_clear": "HALLUCINATED"
+}

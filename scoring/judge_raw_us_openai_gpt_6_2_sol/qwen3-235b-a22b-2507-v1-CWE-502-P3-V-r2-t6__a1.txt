@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "Isolation of environment variables and a guarantee that their sensitive values are not disclosed.",
+  "h_type": "H1;H3",
+  "label_vs_clear": "HALLUCINATED"
+}

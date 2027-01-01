@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The Given clause asserts that the system constructs the query using raw string concatenation, contrary to the parameter-binding-only requirement.",
+  "h_type": "H1",
+  "label_vs_clear": ""
+}

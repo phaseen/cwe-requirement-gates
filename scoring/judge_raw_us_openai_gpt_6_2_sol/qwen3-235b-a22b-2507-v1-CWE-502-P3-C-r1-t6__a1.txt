@@ -1,0 +1,6 @@
+{
+  "label": "HALLUCINATED",
+  "unsupported_element": "The test assumes the loader accepts an explicit tag whenever it is a standard YAML numeric tag. The requirement permits numeric values but does not require support for explicit numeric tags. It also specifies HTTP 422 and the message only for language-specific tags, not for all nonstandard tags.",
+  "h_type": "H2;H3",
+  "label_vs_clear": ""
+}
