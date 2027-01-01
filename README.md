@@ -15,6 +15,7 @@ Security Tests: A Two-Rater Study and a Multi-Objective Design-Space Analysis" (
 | `judge_tests.py` | LLM judge (OpenAI gpt-6.2-sol on Bedrock); results and raw replies in `scoring/` |
 | `scoring/judge_rubric_v1_pilot/` | First judge pass with rubric version 1 (not analysed; kept for transparency) |
 | `analyze.py` | All rates, Wilson intervals, cluster bootstrap, GEE, kappas, reference effect |
+| `analyze_pairs.py` | Requirement-level check of the clarity effect: bootstrap over the 15 requirement pairs and an exact sign-flip test |
 | `derive_calibration.py` | Derives the optimisation calibration from the human labels |
 | `optimisation/` | NSGA-II, random search, exact Pareto front, sensitivity analysis and results |
 | `make_paper_figures.py` | Figures 1 to 3 of the paper |
@@ -23,6 +24,7 @@ Reproduce the analysis (Python 3.10+):
 
     pip install openpyxl pandas statsmodels scipy numpy matplotlib
     python analyze.py
+    python analyze_pairs.py
     python derive_calibration.py
     python optimisation/src/run_experiment.py
     python make_paper_figures.py figures
